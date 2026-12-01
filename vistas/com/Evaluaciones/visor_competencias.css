@@ -1,0 +1,344 @@
+/* Visor de la evaluacion de competencias en los reportes (visor_competencias.js). Prefijo vc-. */
+
+.vc-modal .modal-body {
+    background: #fff;
+}
+
+.vc-colaborador {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 12px 14px;
+    border: 1px solid var(--mx-borde, #e3e8f0);
+    border-radius: 10px;
+    background: #fafbfd;
+}
+
+.vc-avatar {
+    width: 44px;
+    height: 44px;
+    flex: 0 0 44px;
+    border-radius: 50%;
+    background: var(--mx-primario, #1f6feb);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+}
+
+.vc-colaborador b {
+    display: block;
+    color: var(--mx-texto, #13213c);
+}
+
+.vc-colaborador small {
+    color: var(--mx-tenue, #8a94a6);
+}
+
+.vc-dato {
+    margin-left: auto;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--mx-texto, #13213c);
+}
+
+/* Pestanas: jefe / evaluador asignado */
+.vc-pestanas {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    margin: 16px 0 12px;
+    border-bottom: 1px solid var(--mx-borde, #e3e8f0);
+}
+
+.vc-pestana {
+    border: 0;
+    background: none;
+    padding: 8px 12px;
+    margin-bottom: -1px;
+    border-bottom: 2px solid transparent;
+    color: var(--mx-tenue, #8a94a6);
+    font-weight: 600;
+    font-size: 13px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.vc-pestana.activa {
+    color: var(--mx-primario, #1f6feb);
+    border-bottom-color: var(--mx-primario, #1f6feb);
+}
+
+.vc-pestana .mx-chip {
+    font-size: 10.5px;
+}
+
+.vc-pendiente {
+    border: 1px dashed var(--mx-borde, #e3e8f0);
+    border-radius: 10px;
+    padding: 18px;
+    text-align: center;
+    color: var(--mx-tenue, #8a94a6);
+}
+
+/* Resultado del evaluador */
+.vc-resultado {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 6px 16px;
+    align-items: center;
+    padding: 12px 14px;
+    border: 1px solid var(--mx-borde, #e3e8f0);
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+.vc-resultado b {
+    display: block;
+    color: var(--mx-texto, #13213c);
+}
+
+.vc-resultado small {
+    color: var(--mx-tenue, #8a94a6);
+}
+
+.vc-resultado-valor {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--mx-texto, #13213c);
+    text-align: right;
+}
+
+.vc-resultado-valor small {
+    display: block;
+    font-size: 11px;
+    font-weight: 400;
+}
+
+.vc-resultado .mx-progreso {
+    grid-column: 1 / -1;
+}
+
+/* Competencias */
+.vc-competencia {
+    border: 1px solid var(--mx-borde, #e3e8f0);
+    border-left: 4px solid var(--mx-primario, #1f6feb);
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin-bottom: 10px;
+    background: #fff;
+}
+
+.vc-competencia-titulo {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+}
+
+.vc-competencia-titulo b {
+    color: var(--mx-texto, #13213c);
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+.vc-competencia-titulo .mx-chip {
+    margin-left: auto;
+    flex: 0 0 auto;
+}
+
+.vc-numero {
+    width: 26px;
+    height: 26px;
+    flex: 0 0 26px;
+    border-radius: 50%;
+    background: var(--mx-primario-suave, #e8f0fe);
+    color: var(--mx-primario, #1f6feb);
+    font-weight: 700;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.vc-niveles {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 10px 0 0 36px;
+}
+
+.vc-nivel {
+    border: 1px solid var(--mx-borde, #e3e8f0);
+    background: #fff;
+    color: var(--mx-tenue, #8a94a6);
+    border-radius: 999px;
+    padding: 5px 12px;
+    font-size: 12.5px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.vc-nivel.activo {
+    color: #fff;
+    font-weight: 600;
+}
+
+.vc-punto {
+    display: inline-block;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+}
+
+.vc-nivel.activo .vc-punto {
+    background: #fff !important;
+}
+
+/* Definición de la competencia, texto del nivel elegido y comentario por competencia */
+.vc-definicion {
+    margin: 6px 0 0 36px;
+    font-size: 12.5px;
+    line-height: 1.45;
+    color: var(--mx-tenue, #8a94a6);
+    overflow-wrap: anywhere;
+}
+
+.vc-nivel-detalle,
+.vc-comentario-competencia {
+    margin: 8px 0 0 36px;
+    font-size: 12.5px;
+    line-height: 1.45;
+    color: var(--mx-texto, #13213c);
+    overflow-wrap: anywhere;
+}
+
+.vc-nivel-detalle:empty {
+    display: none;
+}
+
+.vc-comentario-competencia {
+    white-space: pre-line;
+    padding: 8px 10px;
+    border-radius: 8px;
+    background: #fafbfd;
+    border: 1px solid #eef1f6;
+}
+
+.vc-comentario-competencia i {
+    color: var(--mx-tenue, #8a94a6);
+}
+
+/* Archivos de sustento */
+.vc-archivos {
+    border: 1px solid var(--mx-borde, #e3e8f0);
+    border-radius: 10px;
+    padding: 4px 12px;
+    background: #fff;
+}
+
+.vc-archivo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 7px 0;
+    border-bottom: 1px solid #eef1f6;
+    font-size: 12px;
+    color: var(--mx-tenue, #8a94a6);
+}
+
+.vc-archivo:last-child {
+    border-bottom: 0;
+}
+
+.vc-archivo > i {
+    font-size: 20px;
+    width: 20px;
+}
+
+.vc-archivo a,
+.vc-archivo b {
+    display: block;
+    font-weight: 600;
+    color: var(--mx-texto, #13213c);
+    cursor: pointer;
+    overflow-wrap: anywhere;
+}
+
+.vc-archivo small {
+    display: block;
+}
+
+.vc-archivo .mx-btn-icono {
+    margin-left: auto;
+}
+
+.vc-seccion {
+    font-weight: 700;
+    font-size: 13.5px;
+    color: var(--mx-texto, #13213c);
+    margin: 14px 0 6px;
+}
+
+.vc-texto-libre {
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+    border: 1px solid var(--mx-borde, #e3e8f0);
+    border-radius: 10px;
+    padding: 10px 12px;
+    background: #fafbfd;
+    font-size: 13px;
+    color: var(--mx-texto, #13213c);
+}
+
+.vc-texto-libre.vacio {
+    color: var(--mx-tenue, #8a94a6);
+}
+
+.vc-leyenda {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 14px;
+    align-items: center;
+    margin-top: 16px;
+    padding-top: 12px;
+    border-top: 1px solid #eef1f6;
+    font-size: 12px;
+    color: var(--mx-texto, #13213c);
+}
+
+.vc-leyenda span {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.vc-leyenda small {
+    color: var(--mx-tenue, #8a94a6);
+}
+
+@media (max-width: 767px) {
+    .vc-dato {
+        margin-left: 0;
+        flex: 1 1 100%;
+    }
+
+    .vc-niveles {
+        margin-left: 0;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .vc-nivel {
+        justify-content: center;
+    }
+
+    .vc-definicion,
+    .vc-nivel-detalle,
+    .vc-comentario-competencia {
+        margin-left: 0;
+    }
+}

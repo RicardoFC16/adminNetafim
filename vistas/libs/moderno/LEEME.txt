@@ -1,0 +1,11 @@
+Librerias JS modernas usadas por las pantallas con el kit visual (vistas/com/util/moderno.css / moderno.js).
+Se guardan localmente (sin CDN) con version fija:
+
+  sweetalert2  11.14.5  confirmaciones y avisos (Swal). Cargar ANTES de sweetalert v1 para que
+                        "swal" siga siendo la version 1 que usa el resto del sistema.
+  tom-select   2.3.1    combos con buscador
+  flatpickr    4.6.13   calendarios (idioma es)
+  sortablejs   1.15.2   ordenar arrastrando
+  tippy        6.3.7    tooltips (requiere popper 2.11.8)
+
+Origen: https://cdn.jsdelivr.net/npm/<paquete>@<version>/

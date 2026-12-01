@@ -1,0 +1,283 @@
+/*
+ * Tema global 9Box: moderniza los componentes del tema anterior (Bootstrap 3 + velonic) en TODAS las
+ * pantallas, para que coincidan con el kit moderno (moderno.css). Solo cambia colores, bordes, radios
+ * y tipografia; no cambia tamaños ni posiciones, para no alterar el funcionamiento de las pantallas.
+ * Se carga al final de vistas/com/template/partHeadBase.php.
+ */
+
+/* Marca de la barra lateral (partBodyBrand.php) -------------------------------------
+ * El nombre de la plataforma (Configuraciones::NOMBRE_PLATAFORMA) se muestra tal como esta escrito (el tema
+ * anterior lo pasaba a mayusculas) y en una sola linea. Con el icono al lado (ICONO_9BOX_EN_LOGO) hay menos
+ * espacio: a 20px "EDD - Individual" se partia en dos. */
+.logo-expanded #nombreEmpresa {
+    letter-spacing: 0;
+    text-transform: none;
+    white-space: nowrap;
+}
+
+.logo-expanded img + #nombreEmpresa {
+    font-size: 17px;
+}
+
+/* Fondo y titulos ------------------------------------------------------------- */
+.wraper,
+.content-page,
+#wrapper > .content {
+    background-color: var(--mx-fondo, #f5f7fb);
+}
+
+.page-title .title,
+.page-title h3 {
+    color: var(--mx-texto, #13213c);
+    font-weight: 700;
+    letter-spacing: -.2px;
+}
+
+/* Paneles ------------------------------------------------------------------------ */
+.panel {
+    border: 1px solid var(--mx-borde, #e3e8f0);
+    border-radius: 12px;
+    box-shadow: none;
+}
+
+.panel > .panel-heading {
+    border-radius: 12px 12px 0 0;
+    border-bottom: 1px solid var(--mx-borde, #e3e8f0);
+    background: #fff;
+    color: var(--mx-texto, #13213c);
+}
+
+.panel-title {
+    font-weight: 700;
+    color: var(--mx-texto, #13213c);
+}
+
+/* Botones ---------------------------------------------------------------------- */
+.btn {
+    border-radius: 7px !important;
+    font-weight: 600;
+    transition: background-color .15s, border-color .15s, box-shadow .15s;
+}
+
+.btn:focus-visible {
+    box-shadow: 0 0 0 3px rgba(29, 106, 229, .25);
+}
+
+.btn-info,
+.btn-primary {
+    background-color: var(--mx-primario, #1d6ae5) !important;
+    border-color: var(--mx-primario, #1d6ae5) !important;
+    color: #fff !important;
+}
+
+.btn-info:hover,
+.btn-info:focus,
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: var(--mx-primario-oscuro, #1557c4) !important;
+    border-color: var(--mx-primario-oscuro, #1557c4) !important;
+}
+
+.btn-success {
+    background-color: var(--mx-verde, #16a34a) !important;
+    border-color: var(--mx-verde, #16a34a) !important;
+    color: #fff !important;
+}
+
+.btn-danger {
+    background-color: #fff !important;
+    border-color: var(--mx-rojo, #dc2626) !important;
+    color: var(--mx-rojo, #dc2626) !important;
+}
+
+.btn-danger:hover,
+.btn-danger:focus {
+    background-color: var(--mx-rojo-suave, #fdecec) !important;
+}
+
+.btn-default,
+.btn-white {
+    background-color: #fff;
+    border-color: var(--mx-borde, #e3e8f0);
+    color: var(--mx-texto-2, #4a5872);
+}
+
+/* Formularios -------------------------------------------------------------------- */
+.form-control {
+    border-radius: 7px;
+    border-color: var(--mx-borde, #e3e8f0);
+    box-shadow: none;
+    color: var(--mx-texto, #13213c);
+}
+
+.form-control:focus {
+    border-color: var(--mx-primario, #1d6ae5);
+    box-shadow: 0 0 0 3px rgba(29, 106, 229, .15);
+}
+
+label {
+    color: var(--mx-texto-2, #4a5872);
+    font-weight: 600;
+}
+
+.select2-container .select2-choice,
+.select2-container-multi .select2-choices {
+    border-radius: 7px;
+    border-color: var(--mx-borde, #e3e8f0);
+    background-image: none;
+}
+
+/* Tablas ------------------------------------------------------------------------------- */
+.table > thead > tr > th {
+    background: #f8fafd;
+    color: var(--mx-texto, #13213c);
+    font-weight: 700;
+    border-bottom: 1px solid var(--mx-borde, #e3e8f0);
+}
+
+.table > tbody > tr > td {
+    color: var(--mx-texto-2, #4a5872);
+    border-top-color: #eef1f6;
+}
+
+.table-bordered,
+.table-bordered > thead > tr > th,
+.table-bordered > tbody > tr > td {
+    border-color: #eef1f6;
+}
+
+.table-striped > tbody > tr:nth-child(odd) > td {
+    background-color: #fbfcfe;
+}
+
+.table-hover > tbody > tr:hover > td {
+    background-color: #f3f8ff;
+}
+
+/* Paginacion (DataTables y Bootstrap) ---------------------------------------------------- */
+.pagination > li > a,
+.pagination > li > span {
+    border-radius: 6px !important;
+    margin: 0 2px;
+    border-color: var(--mx-borde, #e3e8f0);
+    color: var(--mx-texto-2, #4a5872);
+}
+
+.pagination > .active > a,
+.pagination > .active > a:hover,
+.pagination > .active > span {
+    background-color: var(--mx-primario, #1d6ae5);
+    border-color: var(--mx-primario, #1d6ae5);
+    color: #fff;
+}
+
+/* Modales ------------------------------------------------------------------------------------ */
+.modal-content {
+    border-radius: 12px;
+    border: 0;
+    box-shadow: 0 20px 50px rgba(15, 30, 60, .25);
+}
+
+.modal-header {
+    border-bottom-color: var(--mx-borde, #e3e8f0);
+}
+
+.modal-header .modal-title {
+    font-weight: 700;
+    color: var(--mx-texto, #13213c);
+}
+
+.modal-footer {
+    border-top-color: var(--mx-borde, #e3e8f0);
+}
+
+/* Pestañas y etiquetas ------------------------------------------------------------------------ */
+.nav-tabs > li.active > a,
+.nav-tabs > li.active > a:hover,
+.nav-tabs > li.active > a:focus {
+    color: var(--mx-primario, #1d6ae5);
+    border-bottom-color: transparent;
+    font-weight: 600;
+}
+
+.label,
+.badge {
+    border-radius: 999px;
+    font-weight: 600;
+}
+
+.label-info,
+.badge-info {
+    background-color: var(--mx-primario, #1d6ae5);
+}
+
+.label-success,
+.badge-success {
+    background-color: var(--mx-verde, #16a34a);
+}
+
+.label-danger,
+.badge-danger {
+    background-color: var(--mx-rojo, #dc2626);
+}
+
+.label-warning,
+.badge-warning {
+    background-color: var(--mx-ambar, #d97706);
+}
+
+/* Barras de filtro plegables (a.text-white > .bg-info) y portlets del tema anterior ------------------ */
+a.text-white > .bg-info,
+.bg-info {
+    background-color: var(--mx-primario-suave, #eaf2fe) !important;
+    color: var(--mx-primario-oscuro, #1557c4) !important;
+    border: 1px solid #c8dcfb;
+    border-radius: 8px;
+}
+
+a.text-white > .bg-info h5,
+.bg-info h5 {
+    color: var(--mx-primario-oscuro, #1557c4) !important;
+    font-weight: 600;
+    margin: 0;
+    padding: 8px 4px !important;
+}
+
+.portlet {
+    border: 1px solid var(--mx-borde, #e3e8f0);
+    border-radius: 12px;
+    box-shadow: none;
+}
+
+.portlet .portlet-heading {
+    border-radius: 12px 12px 0 0;
+    background: #fff;
+    color: var(--mx-texto, #13213c);
+    border-bottom: 1px solid var(--mx-borde, #e3e8f0);
+}
+
+.portlet .portlet-heading .portlet-title {
+    color: var(--mx-texto, #13213c);
+    font-weight: 700;
+}
+
+/* Textos largos sin espacios (URLs, comentarios pegados) ---------------------------------------------
+ * Se cortan dentro de su contenedor en todas las pantallas. En tablas solo se corta el texto libre
+ * (clase mx-celda-texto), para no angostar las demas columnas ni romper sus palabras. */
+body {
+    overflow-wrap: break-word;
+}
+
+p, small, label, li, span, blockquote, textarea,
+.mx-aviso, .mx-ayuda, .modal-body, .swal2-html-container, .sweet-alert p, .tippy-content {
+    overflow-wrap: anywhere;
+}
+
+table th, table td, table td span, table td small, table td label {
+    overflow-wrap: break-word;
+}
+
+table td.mx-celda-texto, table td.mx-celda-texto * {
+    overflow-wrap: anywhere;
+    min-width: 160px;
+}

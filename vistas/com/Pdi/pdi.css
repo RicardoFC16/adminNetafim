@@ -1,0 +1,1240 @@
+/* PDI 70-20-10: plan, seguimiento y configuración. Prefijo pd-. */
+
+/* Comunes ------------------------------------------------------------------------------------------ */
+.pd-cabecera {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 20px;
+    margin-bottom: 16px;
+}
+
+/* El espacio con los indicadores lo pone la cabecera (el recuadro de disponibilidad puede ser más alto que el título) */
+.pd-cabecera .mx-subtitulo {
+    margin-bottom: 0;
+}
+
+.pd-cabecera > div:first-child {
+    flex: 1 1 320px;
+    min-width: 0;
+}
+
+.pd-disponible {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    border: 1px solid #b7e4c7;
+    background: #effaf3;
+    color: #1d6b43;
+    border-radius: 12px;
+    padding: 10px 14px;
+    font-size: 12.5px;
+    max-width: 460px;
+    line-height: 1.4;
+}
+
+.pd-disponible > i {
+    font-size: 22px;
+}
+
+.pd-disponible b {
+    display: block;
+    font-size: 13.5px;
+}
+
+.pd-disponible.apagado {
+    border-color: var(--mx-borde);
+    background: #fafbfd;
+    color: var(--mx-tenue);
+}
+
+.pd-barra {
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.pd-barra-periodo {
+    margin-left: auto;
+    min-width: 220px;
+}
+
+.pd-btn-destacado {
+    box-shadow: 0 0 0 3px rgba(245, 197, 24, .45);
+}
+
+.pd-tarjeta-titulo {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--mx-texto);
+    margin: 0 0 12px;
+}
+
+.pd-tarjeta-titulo > i {
+    color: var(--mx-primario);
+}
+
+.pd-tarjeta-titulo .mx-enlace {
+    margin-left: auto;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.pd-vacio {
+    font-size: 12.5px;
+    color: var(--mx-tenue);
+    margin: 0;
+}
+
+.pd-chip-resultado {
+    color: #13213c;
+    border-color: transparent;
+    font-weight: 600;
+}
+
+.pd-celda-persona {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.pd-avatar {
+    width: 34px;
+    height: 34px;
+    flex: 0 0 34px;
+    border-radius: 50%;
+    background: var(--mx-primario-suave);
+    color: var(--mx-primario);
+    font-weight: 700;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pd-avatar.grande {
+    width: 46px;
+    height: 46px;
+    flex-basis: 46px;
+    font-size: 15px;
+    background: var(--mx-primario);
+    color: #fff;
+}
+
+.pd-progreso {
+    min-width: 110px;
+}
+
+.pd-progreso small {
+    display: block;
+    margin-top: 3px;
+    color: var(--mx-tenue);
+}
+
+/* Plan: espacio de trabajo ------------------------------------------------------------------------- */
+.pd-espacio {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 320px;
+    gap: 16px;
+    align-items: start;
+    margin-bottom: 16px;
+}
+
+.pd-espacio > div,
+.pd-espacio > aside {
+    min-width: 0;
+}
+
+.pd-espacio aside .mx-tarjeta {
+    margin-bottom: 12px;
+}
+
+.pd-totales {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.pd-total {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid var(--mx-borde);
+    border-radius: 10px;
+    padding: 10px 14px;
+    background: #f7f9fe;
+    font-size: 12px;
+    color: var(--mx-tenue);
+}
+
+.pd-total b {
+    display: block;
+    color: var(--mx-texto);
+    font-size: 13px;
+}
+
+.pd-total .pd-total-valor {
+    margin-left: auto;
+    font-size: 16px;
+    font-weight: 800;
+    color: #1d6b43;
+    background: #e6f6ec;
+    border-radius: 8px;
+    padding: 4px 12px;
+}
+
+.pd-total .pd-total-valor.mal {
+    color: #a33a2a;
+    background: #fdecea;
+}
+
+.pd-total .mx-progreso {
+    flex: 1 1 auto;
+}
+
+.pd-aprobaciones {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.pd-aprobacion {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid var(--mx-borde);
+    border-radius: 10px;
+    padding: 10px 14px;
+    font-size: 12px;
+    color: var(--mx-tenue);
+}
+
+.pd-aprobacion > i:first-child {
+    font-size: 18px;
+    color: var(--mx-primario);
+}
+
+.pd-aprobacion b {
+    display: block;
+    color: var(--mx-texto);
+    font-size: 12.5px;
+}
+
+.pd-aprobacion .pd-firma {
+    margin-left: auto;
+    text-align: right;
+    font-size: 11.5px;
+}
+
+.pd-aprobacion .pd-firma i {
+    font-size: 18px;
+    color: #2e9e6a;
+    margin-left: 6px;
+    vertical-align: middle;
+}
+
+.pd-aviso-flujo {
+    margin-bottom: 12px;
+}
+
+/* Ficha del colaborador: nombre y puesto + datos en grilla adaptable (pasa a filas en pantallas angostas) */
+.pd-colaborador {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 24px;
+    border: 1px solid var(--mx-borde);
+    border-radius: 10px;
+    padding: 14px 16px;
+    background: #fafbfd;
+    margin-bottom: 14px;
+}
+
+.pd-colaborador-nombre {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1 1 240px;
+    max-width: 340px;
+    min-width: 0;
+}
+
+.pd-colaborador-nombre b {
+    display: block;
+    font-size: 14px;
+    color: var(--mx-texto);
+    line-height: 1.3;
+}
+
+.pd-colaborador-nombre small {
+    display: block;
+    margin-top: 2px;
+    font-size: 11.5px;
+    color: var(--mx-tenue);
+    line-height: 1.35;
+}
+
+.pd-colaborador-datos {
+    flex: 999 1 420px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 10px 20px;
+    align-items: start;
+    min-width: 0;
+}
+
+.pd-dato {
+    font-size: 11.5px;
+    color: var(--mx-tenue);
+    min-width: 0;
+    line-height: 1.35;
+}
+
+.pd-dato b {
+    display: block;
+    margin-top: 3px;
+    font-size: 12.5px;
+    color: var(--mx-texto);
+    overflow-wrap: break-word;
+}
+
+.pd-dato .mx-chip {
+    margin-top: 3px;
+}
+
+/* Dimensiones 70-20-10 */
+.pd-dimension {
+    border: 1px solid var(--mx-borde);
+    border-radius: 12px;
+    margin-bottom: 14px;
+    overflow: hidden;
+}
+
+.pd-dimension-cabecera {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 14px;
+    background: var(--pd-color-suave, #eef3fe);
+}
+
+.pd-dimension-icono {
+    width: 34px;
+    height: 34px;
+    flex: 0 0 34px;
+    border-radius: 8px;
+    background: #fff;
+    color: var(--pd-color, #1f6feb);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+}
+
+.pd-dimension-porcentaje {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    font-size: 22px;
+    font-weight: 800;
+    color: var(--pd-color, #1f6feb);
+}
+
+.pd-dimension-cabecera b {
+    display: block;
+    color: var(--pd-color, #1f6feb);
+    font-size: 14px;
+}
+
+.pd-dimension-cabecera small {
+    color: var(--mx-tenue);
+}
+
+.pd-dimension-peso {
+    margin-left: auto;
+    text-align: right;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--mx-texto);
+    white-space: nowrap;
+}
+
+.pd-dimension-peso small {
+    display: block;
+    font-weight: 400;
+}
+
+.pd-dimension-peso.mal small {
+    color: #c0392b;
+}
+
+.pd-tabla-actividades {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12.5px;
+}
+
+.pd-tabla-actividades th {
+    text-align: left;
+    font-size: 11.5px;
+    color: var(--mx-tenue);
+    font-weight: 600;
+    padding: 8px 6px;
+    border-bottom: 1px solid var(--mx-borde);
+    background: #fff;
+}
+
+.pd-tabla-actividades td {
+    padding: 6px;
+    border-bottom: 1px solid #eef1f6;
+    vertical-align: top;
+    color: var(--mx-texto);
+    overflow-wrap: anywhere;
+}
+
+.pd-tabla-actividades td.pd-num {
+    width: 26px;
+    color: var(--mx-tenue);
+    padding-top: 12px;
+}
+
+.pd-tabla-actividades .mx-control {
+    font-size: 12.5px;
+    padding: 6px 8px;
+    min-height: 34px;
+}
+
+.pd-tabla-actividades textarea.mx-control {
+    resize: vertical;
+}
+
+.pd-tabla-actividades .pd-peso {
+    width: 74px;
+}
+
+.pd-tabla-actividades .pd-fecha {
+    width: 116px;
+}
+
+.pd-tabla-actividades td.pd-acciones {
+    width: 40px;
+    text-align: center;
+}
+
+.pd-agregar {
+    margin: 10px 14px;
+}
+
+/* Llenado de actividades: una tarjeta por actividad */
+.pd-dimension.editable {
+    overflow: visible;
+}
+
+.pd-dimension.editable .pd-dimension-cabecera {
+    border-radius: 12px 12px 0 0;
+}
+
+.pd-dimension-barra {
+    height: 4px;
+    background: #eef1f6;
+}
+
+.pd-dimension-barra span {
+    display: block;
+    height: 100%;
+    width: 0;
+    background: var(--pd-color, #1f6feb);
+    transition: width .2s;
+}
+
+.pd-dimension-barra.completa span {
+    background: #2e9e6a;
+}
+
+.pd-dimension-barra.excede span {
+    background: #c0392b;
+}
+
+.pd-lista-actividades {
+    padding: 12px 14px 0;
+}
+
+.pd-tarjeta-actividad {
+    border: 1px solid var(--mx-borde);
+    border-left: 4px solid var(--pd-color, #1f6feb);
+    border-radius: 10px;
+    background: #fff;
+    padding: 12px 14px 4px;
+    margin-bottom: 12px;
+    transition: box-shadow .15s;
+}
+
+.pd-tarjeta-actividad:focus-within {
+    box-shadow: 0 4px 16px rgba(15, 30, 60, .08);
+}
+
+.pd-tarjeta-cabecera {
+    display: grid;
+    grid-template-columns: 28px minmax(220px, 1fr) 110px 170px auto 32px;
+    gap: 10px 14px;
+    align-items: end;
+}
+
+.pd-tarjeta-cabecera .mx-campo,
+.pd-tarjeta-cuerpo .mx-campo {
+    margin-bottom: 0;
+    min-width: 0;
+}
+
+.pd-tarjeta-cabecera label,
+.pd-tarjeta-cuerpo label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--mx-texto-2, #5b6475);
+    margin-bottom: 4px;
+}
+
+.pd-tarjeta-actividad .pd-num {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--pd-color-suave, #eef3fe);
+    color: var(--pd-color, #1f6feb);
+    font-weight: 700;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 6px;
+}
+
+.pd-tarjeta-estado {
+    padding-bottom: 7px;
+    white-space: nowrap;
+}
+
+.pd-tarjeta-cabecera .pd-quitar {
+    margin-bottom: 4px;
+}
+
+.pd-con-sufijo,
+.pd-con-icono {
+    position: relative;
+}
+
+.mx-page .pd-con-sufijo input.mx-control {
+    padding-right: 28px;
+}
+
+.pd-con-sufijo span {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--mx-tenue);
+    font-weight: 600;
+    pointer-events: none;
+}
+
+.pd-con-icono > i {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--mx-tenue);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.mx-page .pd-con-icono input.mx-control {
+    padding-left: 30px;
+}
+
+.pd-tarjeta-cuerpo {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    gap: 10px 14px;
+    margin: 12px 0 0 42px;
+}
+
+.pd-tarjeta-cuerpo textarea.mx-control {
+    resize: vertical;
+    min-height: 74px;
+}
+
+.pd-contador {
+    font-size: 11px;
+    color: var(--mx-tenue);
+}
+
+.pd-sin-actividades {
+    margin: 12px 14px 0;
+    padding: 14px;
+    border: 1px dashed var(--mx-borde);
+    border-radius: 10px;
+    color: var(--mx-tenue);
+    font-size: 12.5px;
+    text-align: center;
+}
+
+.pd-sin-actividades i {
+    color: #f5a623;
+}
+
+@media (max-width: 900px) {
+    .pd-tarjeta-cabecera {
+        grid-template-columns: 28px minmax(0, 1fr) 32px;
+    }
+
+    .pd-tarjeta-cabecera .pd-campo-grupo-competencia {
+        grid-column: 2 / 3;
+    }
+
+    .pd-tarjeta-cabecera .pd-quitar {
+        grid-column: 3;
+        grid-row: 1;
+    }
+
+    .pd-tarjeta-cabecera .pd-campo-grupo-peso,
+    .pd-tarjeta-cabecera .pd-campo-grupo-fecha,
+    .pd-tarjeta-cabecera .pd-tarjeta-estado {
+        grid-column: 2 / 4;
+    }
+
+    .pd-tarjeta-cuerpo {
+        grid-template-columns: minmax(0, 1fr);
+        margin-left: 0;
+    }
+}
+
+.pd-pie-plan {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    border-top: 1px solid var(--mx-borde);
+    padding-top: 14px;
+}
+
+.pd-espaciador {
+    flex: 1 1 auto;
+}
+
+/* Panel lateral */
+.pd-dona {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.pd-dona-grafico {
+    width: 118px;
+    height: 118px;
+    flex: 0 0 118px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pd-dona-centro {
+    width: 84px;
+    height: 84px;
+    border-radius: 50%;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.pd-dona-centro b {
+    font-size: 22px;
+    color: var(--mx-texto);
+    line-height: 1.1;
+}
+
+.pd-dona-centro small {
+    font-size: 10px;
+    color: var(--mx-tenue);
+}
+
+.pd-leyenda {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    font-size: 12px;
+    flex: 1 1 auto;
+}
+
+.pd-leyenda li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 4px 0;
+}
+
+.pd-leyenda li span:last-child {
+    margin-left: auto;
+    font-weight: 700;
+}
+
+.pd-leyenda .pd-punto {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.pd-leyenda li.total {
+    border-top: 1px solid #eef1f6;
+    margin-top: 4px;
+    padding-top: 8px;
+    color: var(--mx-tenue);
+}
+
+/* Historial del PDI: línea de tiempo de las acciones del plan */
+.pd-historial {
+    list-style: none;
+    margin: 0;
+    padding: 2px 4px 0 0;
+    max-height: 460px;
+    overflow-y: auto;
+}
+
+.pd-historial li {
+    position: relative;
+    padding: 0 0 14px 30px;
+    font-size: 12px;
+    color: var(--mx-tenue);
+}
+
+.pd-historial li::before {
+    content: '';
+    position: absolute;
+    left: 9px;
+    top: 20px;
+    bottom: 0;
+    width: 2px;
+    background: #e3e8f0;
+}
+
+.pd-historial li:last-child::before {
+    display: none;
+}
+
+.pd-historial .pd-historial-marca {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: var(--pd-marca, #8a94a6);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+}
+
+.pd-historial b {
+    display: block;
+    color: var(--mx-texto);
+    font-size: 12.5px;
+}
+
+.pd-historial .pd-historial-estados {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin: 4px 0 2px;
+}
+
+.pd-historial .pd-historial-estados .mx-chip {
+    font-size: 10.5px;
+}
+
+.pd-historial .pd-historial-detalle {
+    margin-top: 2px;
+    color: var(--mx-texto);
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+}
+
+.pd-historial .pd-historial-avance {
+    margin-top: 4px;
+    max-width: 180px;
+}
+
+.pd-historial small {
+    display: block;
+    margin-top: 3px;
+}
+
+/* Grafico del plan: aporte de cada grupo al avance */
+.pd-leyenda .pd-aporte {
+    margin-left: 6px;
+    color: var(--mx-tenue);
+    font-size: 11px;
+}
+
+.pd-nota-avance {
+    margin: 10px 0 0;
+    font-size: 11.5px;
+    color: var(--mx-tenue);
+}
+
+/* Alerta de perdida de clasificacion en las listas */
+.pd-aviso-lista .mx-aviso {
+    margin: 0 16px 12px;
+}
+
+.mx-aviso.pd-aviso-perdida {
+    background: #fdeeee;
+}
+
+.mx-aviso.pd-aviso-perdida > i,
+.mx-aviso.pd-aviso-perdida b {
+    color: #c0392b;
+}
+
+.pd-chip-perdida {
+    margin-top: 4px;
+    font-size: 10.5px;
+}
+
+/* Lista de colaboradores y plazo de seguimiento */
+.pd-ayuda-lista {
+    margin: 2px 16px 0;
+    font-size: 12.5px;
+}
+
+.pd-plazo {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    min-height: 36px;
+}
+
+.pd-plazo small {
+    color: var(--mx-tenue);
+}
+
+.pd-aviso-evidencias {
+    display: block;
+    margin-top: 4px;
+}
+
+.pd-recordatorios .pd-recordatorio {
+    display: flex;
+    gap: 10px;
+    padding: 8px 0;
+    border-bottom: 1px solid #eef1f6;
+    font-size: 12px;
+    color: var(--mx-tenue);
+}
+
+.pd-recordatorios .pd-recordatorio:last-child {
+    border-bottom: 0;
+}
+
+.pd-recordatorio > i {
+    font-size: 16px;
+    color: #f5a623;
+    width: 18px;
+}
+
+.pd-recordatorio b {
+    display: block;
+    color: var(--mx-texto);
+}
+
+.pd-recordatorio .pd-fecha-recordatorio {
+    margin-left: auto;
+    white-space: nowrap;
+}
+
+.pd-recordatorio .vencido {
+    color: #c0392b;
+    font-weight: 600;
+}
+
+.pd-documento {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 7px 0;
+    border-bottom: 1px solid #eef1f6;
+    font-size: 12px;
+    color: var(--mx-tenue);
+}
+
+.pd-documento:last-child {
+    border-bottom: 0;
+}
+
+.pd-documento > i {
+    font-size: 20px;
+    width: 20px;
+}
+
+.pd-documento a {
+    display: block;
+    font-weight: 600;
+    color: var(--mx-texto);
+    cursor: pointer;
+    overflow-wrap: anywhere;
+}
+
+.pd-documento .mx-btn-icono {
+    margin-left: auto;
+}
+
+/* Seguimientos registrados (pdSeguimientosHtml) */
+.pd-seguimientos {
+    max-height: 520px;
+    overflow-y: auto;
+    padding-right: 4px;
+}
+
+.pd-seg-registro {
+    padding: 10px 0;
+    border-bottom: 1px solid #eef1f6;
+    font-size: 12px;
+}
+
+.pd-seg-registro:first-child {
+    padding-top: 0;
+}
+
+.pd-seg-registro:last-child {
+    border-bottom: 0;
+}
+
+.pd-seg-cabecera {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    color: var(--mx-texto);
+}
+
+.pd-seg-cabecera .pd-progreso {
+    min-width: 110px;
+}
+
+.pd-seg-comentario {
+    margin: 6px 0 0;
+    color: var(--mx-texto);
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+}
+
+.pd-seg-detalle {
+    margin-top: 6px;
+}
+
+.pd-seg-detalle summary {
+    cursor: pointer;
+    color: var(--mx-primario, #1f6feb);
+    font-weight: 600;
+}
+
+.pd-seg-detalle ul {
+    list-style: none;
+    margin: 6px 0 0;
+    padding: 0;
+}
+
+.pd-seg-detalle li {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto 42px;
+    gap: 6px;
+    align-items: center;
+    padding: 4px 0;
+    border-top: 1px dashed #eef1f6;
+}
+
+.pd-seg-detalle li span:first-child {
+    overflow-wrap: anywhere;
+    color: var(--mx-texto);
+}
+
+.pd-seg-detalle li b {
+    text-align: right;
+}
+
+.pd-seg-detalle li small {
+    grid-column: 1 / -1;
+    color: var(--mx-tenue);
+}
+
+.pd-seg-evidencias {
+    margin-top: 6px;
+}
+
+.pd-seg-subtitulo {
+    display: block;
+    font-weight: 600;
+    color: var(--mx-tenue);
+}
+
+/* Seguimiento: actividades */
+.pd-seguimiento-fila {
+    display: grid;
+    grid-template-columns: minmax(0, 1.6fr) 150px 110px minmax(0, 1fr);
+    gap: 10px;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #eef1f6;
+}
+
+.pd-seguimiento-fila b {
+    display: block;
+    font-size: 12.5px;
+    color: var(--mx-texto);
+}
+
+.pd-seguimiento-fila small {
+    color: var(--mx-tenue);
+}
+
+/* Actividad completada (bloqueada) o avance mínimo del seguimiento */
+.pd-seguimiento-fila .pd-seg-nota {
+    display: inline-block;
+    margin-top: 4px;
+    font-size: 11.5px;
+}
+
+/* Configuración --------------------------------------------------------------------------------------- */
+.pd-criterios {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.pd-criterio {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    border: 1px solid var(--mx-borde);
+    border-radius: 10px;
+    padding: 12px;
+    cursor: pointer;
+}
+
+.pd-criterio.seleccionado {
+    border-color: var(--mx-primario);
+    background: var(--mx-primario-suave);
+}
+
+.pd-criterio b {
+    display: block;
+    color: var(--mx-texto);
+}
+
+.pd-criterio small {
+    color: var(--mx-tenue);
+}
+
+.pd-valores {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.pd-valor {
+    border: 2px solid transparent;
+    border-radius: 10px;
+    padding: 8px 12px;
+    font-size: 12.5px;
+    color: #13213c;
+    cursor: pointer;
+    opacity: .55;
+    min-width: 120px;
+    text-align: left;
+}
+
+.pd-valor b {
+    display: block;
+}
+
+.pd-valor.seleccionado {
+    opacity: 1;
+    border-color: #13213c;
+}
+
+.pd-dimensiones-config td {
+    vertical-align: middle;
+}
+
+.pd-total-config {
+    font-weight: 700;
+}
+
+.pd-total-config.mal {
+    color: #c0392b;
+}
+
+/* Responsive ------------------------------------------------------------------------------------------- */
+@media (max-width: 1100px) {
+    .pd-espacio {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 900px) {
+    /* Tabla de actividades: cada actividad como una tarjeta */
+    .pd-tabla-actividades thead {
+        display: none;
+    }
+
+    .pd-tabla-actividades,
+    .pd-tabla-actividades tbody,
+    .pd-tabla-actividades tr,
+    .pd-tabla-actividades td {
+        display: block;
+        width: 100% !important;
+    }
+
+    .pd-tabla-actividades tr {
+        padding: 8px 12px;
+        border-bottom: 1px solid var(--mx-borde);
+    }
+
+    .pd-tabla-actividades td {
+        border: 0;
+        padding: 3px 0;
+    }
+
+    .pd-tabla-actividades td[data-label]::before {
+        content: attr(data-label);
+        display: block;
+        font-size: 11px;
+        font-weight: 600;
+        color: var(--mx-tenue);
+    }
+
+    .pd-tabla-actividades td.pd-num,
+    .pd-tabla-actividades td.pd-acciones {
+        text-align: left;
+        padding-top: 3px;
+    }
+
+    .pd-seguimiento-fila {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    }
+
+    .pd-seguimiento-fila > div:first-child {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 767px) {
+    .pd-barra-periodo {
+        margin-left: 0;
+        flex: 1 1 100%;
+    }
+
+    .pd-barra .mx-btn {
+        flex: 1 1 calc(50% - 8px);
+        justify-content: center;
+    }
+
+    .pd-totales,
+    .pd-aprobaciones,
+    .pd-criterios {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .pd-colaborador-nombre {
+        max-width: none;
+    }
+
+    .pd-disponible {
+        max-width: none;
+        flex: 1 1 100%;
+    }
+
+    .pd-dimension-cabecera {
+        flex-wrap: wrap;
+    }
+
+    .pd-dimension-cabecera > div:not(.pd-dimension-peso) {
+        flex: 1 1 160px;
+        min-width: 0;
+    }
+
+    .pd-pie-plan .mx-btn {
+        flex: 1 1 100%;
+        justify-content: center;
+    }
+
+    .pd-espaciador {
+        display: none;
+    }
+}
+
+/* Filtro de avance por rango libre (desde / hasta %) */
+.pd-filtro-rango {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex: 0 0 auto;
+    padding: 0 10px;
+    height: 36px;
+    border: 1px solid var(--mx-borde);
+    border-radius: 7px;
+    background: #fff;
+    font-size: 13px;
+    color: var(--mx-tenue);
+}
+
+.pd-filtro-rango:focus-within {
+    border-color: var(--mx-primario);
+    box-shadow: 0 0 0 3px rgba(29, 106, 229, .15);
+}
+
+.pd-filtro-rango span {
+    flex: 0 0 auto;
+    white-space: nowrap;
+}
+
+.mx-page .pd-filtro-rango input.mx-control {
+    flex: 0 0 58px;
+    width: 58px;
+    height: 26px;
+    padding: 2px 6px;
+    text-align: center;
+    border-color: #eef1f6;
+    background: #f7f8fb;
+}
+
+.mx-page .pd-filtro-rango input.mx-control:focus {
+    box-shadow: none;
+}
+
+@media (max-width: 767px) {
+    .pd-filtro-rango {
+        flex: 1 1 100%;
+    }
+}
+
+/* Campo obligatorio vacío al guardar el plan (validarActividadesPantalla) */
+.pd-campo-con-error > label {
+    color: var(--mx-rojo);
+}
+
+.pd-campo-con-error .mx-control,
+.pd-campo-con-error .ts-control {
+    border-color: var(--mx-rojo) !important;
+    box-shadow: 0 0 0 3px var(--mx-rojo-suave) !important;
+}

@@ -1,0 +1,836 @@
+/*
+ * Indicadores y Tablero de Seguimiento (Indicadores > Tablero de seguimiento).
+ * Usa el kit moderno (moderno.css); las clases propias llevan el prefijo tb-.
+ */
+.tb-cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.tb-actualizado {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--mx-tenue);
+    font-size: 12px;
+    padding-top: 8px;
+    white-space: nowrap;
+}
+
+.tb-tenue {
+    color: var(--mx-tenue);
+    font-size: 12px;
+    margin: 0 0 10px;
+}
+
+/* Filtros --------------------------------------------------------------------- */
+.tb-filtros {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.tb-filtro {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #fff;
+    border: 1px solid var(--mx-borde);
+    border-radius: 12px;
+    padding: 10px 14px;
+    margin: 0;
+    font-weight: 400;
+    min-width: 0;
+}
+
+.tb-filtro > i {
+    font-size: 20px;
+    color: var(--mx-texto-2);
+    flex: 0 0 22px;
+    text-align: center;
+}
+
+.tb-filtro > span {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+    min-width: 0;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--mx-texto);
+}
+
+.tb-filtro .ts-wrapper,
+.tb-filtro .mx-control {
+    width: 100%;
+}
+
+/* Etiqueta con ayuda en una sola línea */
+.tb-filtro > span > span {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Indicadores principales ----------------------------------------------------------- */
+.tb-kpis {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.tb-kpi {
+    background: #fff;
+    border: 1px solid var(--mx-borde);
+    border-radius: 12px;
+    padding: 16px 18px 14px;
+    display: grid;
+    grid-template-columns: 52px minmax(0, 1fr);
+    gap: 4px 14px;
+    align-items: center;
+}
+
+.tb-kpi-icono {
+    grid-row: span 2;
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+}
+
+.tb-kpi-etiqueta {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--mx-texto);
+}
+
+.tb-kpi-valor {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.tb-kpi-pie {
+    grid-column: 2;
+    font-size: 12px;
+    color: var(--mx-tenue);
+}
+
+.tb-kpi .mx-progreso {
+    grid-column: 1 / -1;
+    margin-top: 8px;
+    height: 7px;
+    align-self: end;
+}
+
+.tb-kpi.clic {
+    cursor: pointer;
+    transition: box-shadow .12s, border-color .12s;
+}
+
+.tb-kpi.clic:hover {
+    border-color: #f5c2c2;
+    box-shadow: 0 6px 16px rgba(19, 33, 60, .08);
+}
+
+.tb-ayuda {
+    color: var(--mx-tenue);
+    font-size: 12.5px;
+    cursor: help;
+}
+
+.tb-kpi-extra {
+    display: block;
+    margin-top: 3px;
+    font-size: 11.5px;
+    color: var(--mx-texto-2);
+    font-weight: 600;
+}
+
+/* Tooltips con varias líneas (definición de los indicadores) */
+.tippy-box[data-theme~='mx'] .tippy-content {
+    white-space: pre-line;
+}
+
+.tb-tendencia {
+    font-size: 11.5px;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 6px;
+    cursor: default;
+}
+
+.tb-tendencia.bien { background: var(--mx-verde-suave); color: var(--mx-verde); }
+.tb-tendencia.mal { background: var(--mx-rojo-suave); color: var(--mx-rojo); }
+.tb-tendencia.igual { background: var(--mx-fondo); color: var(--mx-tenue); }
+
+/* Tarjetas ---------------------------------------------------------------------------- */
+.tb-fila {
+    display: grid;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.tb-fila-3 { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr) minmax(0, 0.95fr); }
+.tb-fila-3b { grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr) minmax(0, 0.95fr); }
+.tb-fila-2 { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); }
+/* Sin comparativo por empresa (una empresa o filtrada) la campana ocupa la fila */
+.tb-fila-2.unica { grid-template-columns: minmax(0, 1fr); }
+
+.tb-tarjeta.oculto {
+    display: none;
+}
+
+.tb-tarjeta {
+    background: #fff;
+    border: 1px solid var(--mx-borde);
+    border-radius: 12px;
+    padding: 14px 16px 16px;
+    min-width: 0;
+}
+
+.tb-tarjeta > header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.tb-tarjeta h2 {
+    font-size: 15px;
+    font-weight: 700;
+    margin: 0;
+    color: var(--mx-texto);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.tb-tarjeta h2 .fa-info-circle {
+    color: var(--mx-tenue);
+    font-size: 13px;
+    cursor: help;
+}
+
+.tb-icono-titulo {
+    color: var(--mx-texto-2);
+}
+
+.tb-enlace {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--mx-primario);
+    cursor: pointer;
+    white-space: nowrap;
+    text-decoration: none;
+}
+
+.tb-enlace:hover {
+    color: var(--mx-primario-oscuro);
+    text-decoration: none;
+}
+
+.tb-enlace.oculto {
+    display: none;
+}
+
+.tb-vacio {
+    color: var(--mx-tenue);
+    font-size: 12.5px;
+    text-align: center;
+    padding: 30px 10px;
+}
+
+/* Matriz 9Box ---------------------------------------------------------------------------- */
+.tb-matriz {
+    display: grid;
+    grid-template-columns: 22px 46px repeat(3, minmax(0, 1fr));
+    grid-template-rows: repeat(3, 74px) auto auto;
+    gap: 5px;
+}
+
+.tb-matriz-eje-y {
+    grid-row: 1 / 4;
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    text-align: center;
+    font-size: 11.5px;
+    color: var(--mx-texto-2);
+}
+
+.tb-matriz-nivel {
+    font-size: 12px;
+    color: var(--mx-texto-2);
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.tb-matriz-nivel.x {
+    justify-content: center;
+}
+
+.tb-celda {
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: default;
+    transition: transform .12s, box-shadow .12s;
+}
+
+.tb-celda:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(19, 33, 60, .12);
+}
+
+.tb-celda b {
+    font-size: 17px;
+    line-height: 1.1;
+}
+
+.tb-celda small {
+    font-size: 11px;
+    opacity: .85;
+}
+
+/* Nombre del cuadrante ("6. Profesional Alto"), hasta dos líneas */
+.tb-celda-titulo {
+    font-size: 10.5px;
+    font-weight: 600;
+    line-height: 1.15;
+    text-align: center;
+    padding: 0 4px;
+    margin-bottom: 2px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.tb-matriz-eje-x {
+    grid-column: 3 / 6;
+    text-align: center;
+    font-size: 11.5px;
+    color: var(--mx-texto-2);
+}
+
+/* Dona y leyenda ------------------------------------------------------------------------------ */
+.tb-dona-bloque {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.tb-dona {
+    flex: 0 0 170px;
+    position: relative;
+}
+
+.tb-dona svg {
+    display: block;
+    width: 170px;
+    height: 170px;
+}
+
+.tb-dona circle.segmento {
+    transition: stroke-width .12s;
+    cursor: default;
+}
+
+.tb-dona circle.segmento:hover {
+    stroke-width: 23;
+}
+
+.tb-dona-centro {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+}
+
+.tb-dona-centro b {
+    font-size: 24px;
+    line-height: 1.1;
+}
+
+.tb-dona-centro small {
+    font-size: 11px;
+    color: var(--mx-tenue);
+}
+
+.tb-leyenda {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    flex: 1;
+    min-width: 0;
+}
+
+.tb-leyenda li {
+    display: grid;
+    grid-template-columns: 12px minmax(0, 1fr) auto;
+    gap: 8px;
+    align-items: center;
+    font-size: 12px;
+    padding: 4px 0;
+}
+
+.tb-leyenda .punto {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+}
+
+.tb-leyenda .nombre {
+    color: var(--mx-texto-2);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.tb-leyenda .valor {
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.tb-leyenda .valor small {
+    font-weight: 400;
+    color: var(--mx-tenue);
+}
+
+.tb-leyenda.vertical li {
+    grid-template-columns: 12px minmax(0, 1fr);
+}
+
+.tb-leyenda.vertical .valor {
+    grid-column: 2;
+}
+
+/* Avance por evaluación (debajo del gráfico de estados) ---------------------------------------- */
+.tb-evaluaciones {
+    border-top: 1px solid var(--mx-borde);
+    margin-top: 10px;
+    padding-top: 10px;
+}
+
+.tb-evaluaciones-titulo {
+    font-size: 12.5px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.tb-evaluaciones-titulo small {
+    font-weight: 400;
+    color: var(--mx-tenue);
+    margin-left: 4px;
+}
+
+.tb-evaluacion {
+    padding: 5px 0;
+    cursor: default;
+}
+
+.tb-evaluacion-nombre {
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+    font-size: 12px;
+    margin-bottom: 4px;
+}
+
+.tb-evaluacion-nombre small {
+    color: var(--mx-tenue);
+    white-space: nowrap;
+}
+
+.tb-evaluacion-nombre span {
+    margin-left: auto;
+    white-space: nowrap;
+    color: var(--mx-texto-2);
+}
+
+/* Graficos SVG -------------------------------------------------------------------------------- */
+.tb-grafico svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 250px;
+    margin: 0 auto;
+    overflow: visible;
+}
+
+.tb-grafico text {
+    font-family: inherit;
+    fill: var(--mx-texto-2);
+}
+
+.tb-grafico .eje {
+    font-size: 11px;
+    fill: var(--mx-tenue);
+}
+
+.tb-grafico .linea-guia {
+    stroke: #edf1f7;
+    stroke-width: 1;
+}
+
+.tb-grafico rect.barra {
+    transition: opacity .12s;
+}
+
+.tb-grafico rect.barra:hover {
+    opacity: .8;
+}
+
+.tb-nota {
+    font-size: 11px;
+    color: var(--mx-tenue);
+    text-align: center;
+    margin: 4px 0 0;
+}
+
+.tb-grafico-leyenda {
+    display: flex;
+    gap: 18px;
+    justify-content: center;
+    font-size: 12px;
+    color: var(--mx-texto-2);
+    margin-bottom: 6px;
+}
+
+.tb-grafico-leyenda span::before {
+    content: "";
+    display: inline-block;
+    width: 11px;
+    height: 11px;
+    border-radius: 3px;
+    margin-right: 6px;
+    vertical-align: -1px;
+    background: var(--color);
+}
+
+.tb-grafico-leyenda span.linea::before {
+    height: 3px;
+    width: 18px;
+    border-radius: 2px;
+    vertical-align: 3px;
+}
+
+.tb-grafico-leyenda span.punteada::before {
+    background: repeating-linear-gradient(90deg, var(--color) 0 5px, transparent 5px 8px);
+}
+
+.tb-grafico path.barra {
+    transition: opacity .12s;
+}
+
+/* Zona de hover de cada columna (más grande que la barra) */
+.tb-grafico rect.tb-zona {
+    cursor: default;
+}
+
+.tb-grafico rect.tb-zona:hover {
+    fill: rgba(19, 33, 60, .04);
+}
+
+/* Campana de Gauss y comparativo por empresa -------------------------------------------------------- */
+.tb-cabecera-dato {
+    margin: 0;
+    text-align: right;
+}
+
+.tb-gauss-cuerpo .tb-tabla-scroll {
+    margin-top: 8px;
+}
+
+/* Pie de la campana: "Post calibración N+1 - Distribución forzada" con cuántos están calibrados */
+.tb-gauss-pie {
+    margin: 2px 0 0;
+    text-align: center;
+    font-size: 13.5px;
+    color: var(--mx-texto);
+    cursor: help;
+}
+
+.tb-gauss-pie span {
+    font-size: 12px;
+    color: var(--mx-tenue);
+}
+
+/* A todo el ancho: gráfico y tabla lado a lado */
+.tb-fila-2.unica .tb-gauss-cuerpo {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    gap: 18px;
+    align-items: center;
+}
+
+.tb-tabla-gauss td,
+.tb-tabla-gauss th {
+    padding: 5px 7px;
+}
+
+.tb-punto {
+    display: inline-block;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    margin-right: 6px;
+}
+
+.tb-tenue-chico {
+    color: var(--mx-tenue);
+    font-size: 11px;
+}
+
+/* Aviso de colaboradores sin nivel, debajo de la dona */
+.tb-aviso-chico {
+    margin: 10px 0 0;
+    font-size: 12px;
+    padding: 8px 10px;
+}
+
+/* Integracion de datos -------------------------------------------------------------------------- */
+.tb-integracion {
+    border: 1px solid var(--mx-borde);
+    border-radius: 10px;
+    padding: 14px;
+    display: grid;
+    grid-template-columns: 48px minmax(0, 1fr);
+    gap: 4px 14px;
+    margin-bottom: 12px;
+}
+
+.tb-integracion-icono {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: var(--mx-primario-suave);
+    color: var(--mx-primario);
+    font-size: 21px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.tb-integracion b.grande {
+    font-size: 22px;
+    line-height: 1.15;
+}
+
+.tb-integracion .detalle {
+    grid-column: 2;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-top: 8px;
+    font-size: 12px;
+    color: var(--mx-texto-2);
+}
+
+.tb-integracion .detalle i {
+    font-size: 20px;
+}
+
+.tb-btn-bloque {
+    width: 100%;
+    justify-content: center;
+}
+
+/* Tablas del tablero ------------------------------------------------------------------------------ */
+.tb-tabla {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12.5px;
+}
+
+.tb-tabla th {
+    background: #f8fafd;
+    color: var(--mx-texto);
+    font-weight: 600;
+    font-size: 12px;
+    padding: 8px;
+    text-align: left;
+    border-bottom: 1px solid var(--mx-borde);
+}
+
+.tb-tabla td {
+    padding: 7px 8px;
+    border-bottom: 1px solid #f0f3f8;
+    vertical-align: middle;
+}
+
+/* Las tablas de las tarjetas se desplazan si la tarjeta es angosta (no se salen ni se cortan) */
+.tb-tabla-scroll {
+    overflow-x: auto;
+    max-width: 100%;
+}
+
+.tb-tabla .num {
+    text-align: center;
+    white-space: nowrap;
+}
+
+.tb-tabla tr.clic {
+    cursor: pointer;
+}
+
+.tb-tabla tr.clic:hover td {
+    background: #f8fafd;
+}
+
+.tb-avance {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 90px;
+}
+
+.tb-avance b {
+    width: 40px;
+    font-size: 12px;
+}
+
+.tb-avance .mx-progreso {
+    flex: 1;
+}
+
+.tb-alerta-icono {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+}
+
+.tb-alerta-icono.alta { background: var(--mx-rojo); }
+.tb-alerta-icono.media { background: #f59e0b; }
+
+.tb-cantidad {
+    font-weight: 700;
+}
+
+.tb-cantidad.alta { color: var(--mx-rojo); }
+.tb-cantidad.media { color: var(--mx-ambar); }
+.tb-cantidad.cero { color: var(--mx-tenue); }
+
+/* Descargas -------------------------------------------------------------------------------------- */
+.tb-descargas {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.tb-descarga {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    background: #fff;
+    border: 1px solid #c8dcfb;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--mx-primario-oscuro);
+    text-align: left;
+    transition: background .12s, border-color .12s;
+}
+
+.tb-descarga:hover:not(:disabled) {
+    background: var(--mx-primario-suave);
+    border-color: var(--mx-primario);
+}
+
+.tb-descarga i {
+    font-size: 16px;
+}
+
+.tb-descarga i.pdf { color: #dc2626; }
+.tb-descarga i.excel { color: #16a34a; }
+
+/* Detalle (modal) ------------------------------------------------------------------------------------ */
+.tb-detalle-alerta + .tb-detalle-alerta {
+    margin-top: 18px;
+}
+
+.tb-detalle-alerta h3 {
+    font-size: 14px;
+    font-weight: 700;
+    margin: 0 0 4px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.tb-detalle-tabla {
+    max-height: 340px;
+    overflow: auto;
+    border: 1px solid var(--mx-borde);
+    border-radius: 8px;
+}
+
+/* Adaptable -------------------------------------------------------------------------------------- */
+@media (max-width: 1400px) {
+    .tb-fila-3,
+    .tb-fila-3b {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* En dos columnas la tercera tarjeta ocupa la fila completa */
+    .tb-fila > .tb-tarjeta:nth-child(3) {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 1100px) {
+    .tb-fila-2,
+    .tb-fila-2.unica .tb-gauss-cuerpo {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .tb-kpis {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 760px) {
+    .tb-filtros,
+    .tb-kpis,
+    .tb-fila-3,
+    .tb-fila-3b {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .tb-fila > .tb-tarjeta:nth-child(3) {
+        grid-column: auto;
+    }
+
+    .tb-cabecera {
+        flex-direction: column;
+    }
+
+    .tb-dona-bloque {
+        flex-direction: column;
+    }
+}

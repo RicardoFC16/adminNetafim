@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- Propuesta 3 "Trayectoria" (fondo oscuro) -->
+  <rect width="512" height="512" rx="112" fill="#13213c"/>
+  <g fill="#ffffff" fill-opacity=".22">
+    <circle cx="136" cy="136" r="34"/><circle cx="256" cy="136" r="34"/>
+    <circle cx="136" cy="256" r="34"/><circle cx="376" cy="256" r="34"/>
+    <circle cx="256" cy="376" r="34"/><circle cx="376" cy="376" r="34"/>
+  </g>
+  <path d="M136 376 L320 192" fill="none" stroke="#5b9cf6" stroke-width="52" stroke-linecap="round"/>
+  <circle cx="136" cy="376" r="44" fill="#5b9cf6"/>
+  <circle cx="256" cy="256" r="44" fill="#5b9cf6"/>
+  <path d="M408 104 V244 L268 104 Z" fill="#22c55e" stroke="#22c55e" stroke-width="24" stroke-linejoin="round"/>
+</svg>

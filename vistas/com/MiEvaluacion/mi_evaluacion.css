@@ -1,0 +1,210 @@
+/* Mi evaluación (Ev. Desempeño > Mi evaluación). Prefijo me-. Las tarjetas de competencias y funciones usan los estilos
+   de los visores (vc-: visor_competencias.css, ef-: visor_funcion.css). */
+
+.me-cabecera {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 0 16px;
+}
+
+.me-cabecera > div:first-child {
+    flex: 1 1 320px;
+}
+
+.me-periodo {
+    min-width: 220px;
+    margin-bottom: 16px;
+}
+
+/* Estado general: finalizada (verde) o en curso (mx-aviso) */
+.me-finalizada {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid #b7e4c7;
+    background: #effaf3;
+    color: #1d6b43;
+    border-radius: 12px;
+    padding: 12px 16px;
+    margin-bottom: 14px;
+}
+
+.me-finalizada > i {
+    font-size: 24px;
+}
+
+.me-finalizada b {
+    display: block;
+    font-size: 14px;
+}
+
+#estadoGeneral .mx-aviso {
+    margin-bottom: 14px;
+}
+
+/* Avance de cada evaluador */
+.me-pasos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 2px 0 12px;
+}
+
+.me-paso {
+    flex: 1 1 240px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid var(--mx-borde);
+    border-radius: 10px;
+    padding: 8px 12px;
+    background: #fff;
+}
+
+.me-paso > i {
+    font-size: 20px;
+    color: var(--mx-tenue);
+}
+
+.me-paso.hecho > i {
+    color: var(--mx-verde);
+}
+
+.me-paso b {
+    display: block;
+    font-size: 12.5px;
+    color: var(--mx-texto);
+}
+
+.me-paso small {
+    color: var(--mx-tenue);
+}
+
+.me-indicacion {
+    font-size: 12.5px;
+    color: var(--mx-texto-2);
+    margin: 0 0 10px;
+}
+
+.me-indicacion > i {
+    color: var(--mx-primario);
+}
+
+/* Calificación de cada evaluador en una competencia */
+.me-calificaciones {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 8px;
+    margin: 10px 0 0 36px;
+}
+
+.me-calificacion {
+    border: 1px solid var(--mx-borde);
+    border-radius: 10px;
+    padding: 8px 10px;
+    background: #fafbfd;
+}
+
+.me-evaluador {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 11.5px;
+    font-weight: 600;
+    color: var(--mx-tenue);
+}
+
+.me-significado {
+    margin-top: 6px;
+    font-size: 12.5px;
+    line-height: 1.45;
+    color: var(--mx-texto);
+}
+
+.me-calificacion .vc-comentario-competencia {
+    margin-left: 0;
+}
+
+/* Lo que significa cada nivel en la competencia */
+.me-niveles {
+    margin: 8px 0 0 36px;
+    font-size: 12.5px;
+}
+
+.me-niveles summary {
+    cursor: pointer;
+    color: var(--mx-primario);
+}
+
+.me-niveles ul {
+    list-style: none;
+    padding: 0;
+    margin: 6px 0 0;
+}
+
+.me-niveles li {
+    padding: 5px 0;
+    border-bottom: 1px solid #eef1f6;
+    line-height: 1.45;
+}
+
+.me-niveles li:last-child {
+    border-bottom: 0;
+}
+
+.me-niveles .vc-punto {
+    margin-right: 6px;
+}
+
+/* Resultado de funciones */
+.me-resumen-funciones {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 16px;
+    margin-bottom: 12px;
+}
+
+.me-cumplimiento {
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 1.1;
+    color: var(--mx-texto);
+}
+
+.me-cumplimiento small {
+    display: block;
+    font-size: 11.5px;
+    font-weight: 400;
+    color: var(--mx-tenue);
+}
+
+.me-escala {
+    margin-top: 10px;
+    font-size: 12.5px;
+}
+
+.me-escala summary {
+    cursor: pointer;
+    color: var(--mx-primario);
+}
+
+.me-escala .ef-leyenda {
+    margin-top: 6px;
+}
+
+/* Celular ----------------------------------------------------------------------------------------- */
+@media (max-width: 767px) {
+    .me-periodo {
+        flex: 1 1 100%;
+    }
+
+    .me-calificaciones,
+    .me-niveles {
+        margin-left: 0;
+    }
+
+    .me-finalizada {
+        align-items: flex-start;
+    }
+}

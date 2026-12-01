@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- Propuesta 3 "Trayectoria" (fondo claro): la matriz como puntos y una flecha de crecimiento hacia el cuadrante superior derecho -->
+  <rect width="512" height="512" rx="112" fill="#eaf2fe"/>
+  <g fill="#1d6ae5" fill-opacity=".26">
+    <circle cx="136" cy="136" r="34"/><circle cx="256" cy="136" r="34"/>
+    <circle cx="136" cy="256" r="34"/><circle cx="376" cy="256" r="34"/>
+    <circle cx="256" cy="376" r="34"/><circle cx="376" cy="376" r="34"/>
+  </g>
+  <path d="M136 376 L320 192" fill="none" stroke="#1d6ae5" stroke-width="52" stroke-linecap="round"/>
+  <circle cx="136" cy="376" r="44" fill="#1d6ae5"/>
+  <circle cx="256" cy="256" r="44" fill="#1d6ae5"/>
+  <path d="M408 104 V244 L268 104 Z" fill="#16a34a" stroke="#16a34a" stroke-width="24" stroke-linejoin="round"/>
+</svg>

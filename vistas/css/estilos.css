@@ -1,0 +1,91 @@
+.alignRight {
+    text-align: right;
+}
+
+.alignCenter {
+    text-align: center;
+}
+
+.alignVerticalCenter {
+    vertical-align: middle;
+}
+
+.alignLeft {
+    text-align: left;
+}
+.fondoHeaderTable {
+    background-color: #244061;
+    color: #fff;
+}
+.accionEditar{
+    font-size:16px;
+    /*color:#1ca8dd;*/
+    color:#E8BA2F;
+}
+.accionEliminar{
+    font-size:16px;
+    /*    color:#cb2a2a;*/
+    color:#ef3e3e;
+}
+
+.accionVisualizar{
+    font-size:16px;
+    color:#1ca8dd;
+}
+.accionComentar{
+    /*    font-size:16px;*/
+    color:#615ca8;
+}
+
+.datatable-reducido{
+    width: 850px !important;
+}
+
+.datatable-ampliado{
+    width: 1100px !important;
+}
+
+/* Fondo oscuro de los modales. El de Bootstrap (.modal-backdrop) se deja en z-index 0 para que nunca tape al modal,
+   que se carga dentro de la pagina; pero en z-index 0 los elementos posicionados (combos Tom Select y select2, tarjetas)
+   se pintaban encima sin oscurecerse. Por eso queda transparente y el oscurecido lo pinta el propio modal, que ocupa toda
+   la pantalla por encima de la pagina. */
+body.modal-open div.modal-backdrop {
+    z-index: 0 !important;
+    opacity: 0 !important;
+}
+
+.modal {
+    transition: background-color .15s linear;
+}
+
+.modal.in {
+    background-color: rgba(0, 0, 0, .5);
+}
+
+
+@media  (min-width: 300px) and (max-width: 1030px) {
+    #scroll{
+        min-width: 300px;
+    }
+    #muestrascroll{
+        overflow-x:scroll;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    #scroll{
+        min-width: 300px;
+    }
+    #muestrascroll{
+        overflow-x:scroll;
+    }
+}
+
+.custom-dt-cell-center{
+    text-align: center;
+    vertical-align: middle !important;
+}
+
+.custom-dt-cell-accion-width{
+    width: 20%;
+}

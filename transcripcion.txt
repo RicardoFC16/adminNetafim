@@ -1,0 +1,2560 @@
+Christopher Heredia Lozada
+0 30:03
+Christopher Heredia Lozada 0 minutos 3 segundos
+también lo que hemos realizado es la configuración del ninebox por periodo, que también es otra parte y las competencias y demás y hemos avanzado también con parte de feedback y PDI y todo lo que son pantallas que tendríamos.
+Christopher Heredia Lozada 0 minutos 23 segundos
+También ya hemos culminado, no este entonces la integración de los indicadores, eso sí nos nos está faltando. Hemos visto sí parte de no. O sea, como por ejemplo este el dashboard, tenemos ya una propuesta de dashboard para presentarles.
+Christopher Heredia Lozada 0 minutos 42 segundos
+Que lo vamos a ver también en lo que va de la reunión. Y bueno, pues luego ya tendríamos las pruebas e implementaciones. Entonces, si bien es cierto, nosotros deberíamos en esta semana tener este hasta la tema de configuraciones nada más, pero ya hemos ido avanzando un poquito lo que es este feedback y PDI. sí, este.
+Christopher Heredia Lozada 1 minuto 2 segundos
+Bueno, ahora quería ya mostrarles un poco este nuestro diagrama de flujo. Sí, a ver, pero antes de eso, no sé si es que tienen alguna consulta hasta acá.
+MM
+
+Martin Montero
+1 221:22
+Martin Montero 1 minuto 22 segundos
+No, por mi parte está claro.
+R
+
+Renzo Francisco Morey Requejo
+1 251:25
+Renzo Francisco Morey Requejo 1 minuto 25 segundos
+Yeah.
+
+Christopher Heredia Lozada
+1 251:25
+Christopher Heredia Lozada 1 minuto 25 segundos
+De acuerdo, perfecto. Entonces, bueno, el proyecto en realidad lo estamos dividiendo en una parte de configuración, no, y otra parte ya que es el proceso transaccional que realizaría pues este cada uno de los usuarios participantes del ninebox. no?
+Christopher Heredia Lozada 1 minuto 44 segundos
+Como usuarios participantes entendemos pues a toda tu población también de colaboradores este incluidos pues este los jefes, los líderes, no los gerentes evaluadores no este y las personas que van a ser evaluadas, no entonces y lo más importante que el seguimiento y todo lo que.
+Christopher Heredia Lozada 2 minutos 5 segundos
+El resultado que va a tener esta plataforma va a ser para el área de talento humano, ¿no? Entonces, como tal, la configuración está basada este en talento humano, no talento humano es quien da los lineamientos para que esto pueda funcionar y de qué forma puede funcionar.
+Christopher Heredia Lozada 2 minutos 26 segundos
+Hasta donde tengo entendido, no, en el 2026 la evaluación va a ser por funciones, no. O sea, cambiamos la parte de objetivos, no que este por el tema de las funciones. Entonces este eso va a ser configurativo por periodo, no, si es que en el 2027 aún deseas tener.
+Christopher Heredia Lozada 2 minutos 45 segundos
+El tema de funciones también lo vas a poder hacer, sino también te cambias objetivos y así sucesivamente en todos los años. ¿Correcto? Entonces, este bueno, para tener un poquito más claro este qué es lo que comprende el proyecto, no todo inicia con.
+Christopher Heredia Lozada 3 minutos 4 segundos
+El ciclo de evaluación. Entonces, acá hay una actualización de la estructura organizacional y colaboradores. ¿Cómo es que se va a hacer esta actualización de la estructura organizacional y colaboradores? Como ven, acá hay un simbolito que es automático. ¿Por qué? Porque nos conectamos este al saccess factor, no a través de una tabla que lo estamos coordinando con.
+Christopher Heredia Lozada 3 minutos 24 segundos
+Juan Carlos Chero para que nos pueda pasar esa información este y con ello automáticamente toda la información del colaborador con su puesto y demás este vamos a tenerlo ya activo y actualizado, no este igual como estructura organizacional también vamos a tenerlo.
+Christopher Heredia Lozada 3 minutos 46 segundos
+Este como tal, o sea, la gerencia, las áreas y cosas por el estilo. Entonces toda esa información la vamos a tener automatizada. Sin embargo, el aplicativo también va a tener una opción para que se pueda actualizar manualmente. Sí, entonces tenemos las 2 opciones. Posteriormente a ello tenemos lo que son el mantenedor de funciones por puesto y escala de evaluación.
+Christopher Heredia Lozada 4 minutos 10 segundos
+No, entonces esto es importante porque justamente era uno de los requerimientos del proyecto que ahora vamos a hacer las funciones, pero va a ser por puesto, ¿no? Y según una escala que también ya lo tenemos definida, ¿cómo es que se va a configurar?
+Christopher Heredia Lozada 4 minutos 29 segundos
+¿Y ahora mismo también lo les vamos a mostrar terminando esta parte, no? Luego está la el mantenimiento de las competencias que va a ser por niveles, no? Y las categorías que debería tener cada puesto también las tenemos como tal. Y luego está la creación de nuevos periodos, como por ejemplo lo que te comentaba.
+Christopher Heredia Lozada 4 minutos 50 segundos
+Que en el 2026 con el modelo de funciones más competencias, pero este en el 2027 lo que está planificado, según lo que tengo entendido, es que va a ir este los objetivos más competencias, ¿no? Entonces eso también la lo vas a poder seleccionar, ¿no? Y posteriormente tenemos la configuración de los ejes, ¿no?
+Christopher Heredia Lozada 5 minutos 11 segundos
+¿Este ¿Cuánto va a valer, por ejemplo, el eje X o el eje Y en función a las competencias y funciones o a las competencias y objetivos que también está configurable, no? Y luego tenemos la configuración de evaluaciones y preguntas de feedback.
+Christopher Heredia Lozada 5 minutos 30 segundos
+Que es algo nuevo que se está incorporando también el feedback para este esta plataforma, no también que se va a realizar por periodo. Tú vas a decidir si es que quieres aplicar en ese periodo el feedback o no quieres aplicarlo y qué tipo de preguntas vas a aplicar, si van a hacer preguntas abiertas, preguntas cerradas este y vas a.
+Christopher Heredia Lozada 5 minutos 49 segundos
+Poder orquestar lo que quieres que también tu gente llene, ¿no? Posteriormente tenemos la publicación y configuración este para poder abrir el periodo y para poder iniciar el periodo donde se va a enviar este notificaciones a todo mundo de que el periodo ya está abierto, ya se pueden iniciar.
+Christopher Heredia Lozada 6 minutos 9 segundos
+La etapa de evaluaciones no con el registro de participantes, que eso ya lo habíamos visto anteriormente y prácticamente lo que te comentaba acá, que es la notificación a todo el mundo. no? Entonces, parte de esta configuración es la que me gustaría ver ya en vivo y para eso le voy a pedir ayuda a Richard que nos comparta su pantalla.
+Christopher Heredia Lozada 6 minutos 30 segundos
+Para poder verlo, cómo es que lo tenemos sintetizado ya en la plataforma, sí, y posteriormente ya vemos este la parte del registro, cómo va a ser realizado en la misma plataforma para que ya pueda podamos este evidenciar el flujo, pero de la parte este transaccional.
+Christopher Heredia Lozada 6 minutos 53 segundos
+Correcto.
+Christopher Heredia Lozada 6 minutos 55 segundos
+Hasta ahí, de repente tenemos alguna consulta.
+MM
+Martin Montero
+6 minutos 59 segundos6:59
+Martin Montero 6 minutos 59 segundos
+No está claro el flujo, Cristian.
+Martin Montero 7 minutos 2 segundos
+Christopher.
+
+Christopher Heredia Lozada
+7 minutos 2 segundos7:02
+Christopher Heredia Lozada 7 minutos 2 segundos
+Ya correcto. Entonces, Richard, por favor, nos puedes compartir tu pantalla, por favor.
+Christopher Heredia Lozada 7 minutos 19 segundos
+Bueno.
+RF
+Richard Fernández
+7 minutos 20 segundos7:20
+Richard Fernández 7 minutos 20 segundos
+Sí se lo si se logra visualizar.
+
+Christopher Heredia Lozada
+7 minutos 22 segundos7:22
+Christopher Heredia Lozada 7 minutos 22 segundos
+Sí, lo visualizamos. Entonces, lo que tenemos en esta parte básicamente son los usuarios y roles, ¿no? Acá está el consolidado de todos los usuarios este y los roles que vamos a tener como parte de seguridad son los usuarios activos y los roles que les estamos asignando.
+RF
+Richard Fernández
+7 minutos 23 segundos7:23
+Richard Fernández 7 minutos 23 segundos
+Hello.
+A
+Anais del Pilar Mendoza Cordova
+7 minutos 24 segundos7:24
+Anais del Pilar Mendoza Cordova 7 minutos 24 segundos
+Sí.
+
+A
+Ariadna Victoria Ramos Garcia
+9 minutos 54 segundos9:54
+Ariadna Victoria Ramos Garcia 9 minutos 54 segundos
+O K, lo quería aclarar.
+
+Christopher Heredia Lozada
+9 minutos 57 segundos9:57
+Christopher Heredia Lozada 9 minutos 57 segundos
+Sí, este igual acá, o sea, como le digo, va, vamos a tener este la oportunidad también de poder visualizar qué es lo que se está sincronizando y si es que algo no se sincronizó, correcto, también vamos a tener la posibilidad de actualizarlo desde esta plataforma, ¿no?
+Christopher Heredia Lozada 10 minutos 16 segundos
+Entonces, bueno, ahí justamente está mostrando cómo podríamos actualizar a algún colaborador, no si es que, por ejemplo, no llené el correo por el success factor, entonces acá puedo agregar el correo, puedo este ingresar también su usuario, etc, no el puesto de repente, si es que no estaba cargado, sí, yo.
+J
+JOHN FREDDY PACHECO POZO
+10 minutos 40 segundos10:40
+JOHN FREDDY PACHECO POZO 10 minutos 40 segundos
+¿Si una consulta, hay alguna posibilidad de que se puedan duplicar los usuarios en esta plataforma?
+
+Christopher Heredia Lozada
+10 minutos 46 segundos10:46
+Christopher Heredia Lozada 10 minutos 46 segundos
+Duplicarlos con el mismo número de documento de identidad.
+J
+JOHN FREDDY PACHECO POZO
+10 minutos 49 segundos10:49
+JOHN FREDDY PACHECO POZO 10 minutos 49 segundos
+O sea, o sea, por error se pueda generar 222 este 2 colaboradores y lo puede identificar el sistema algo así.
+
+Christopher Heredia Lozada
+10 minutos 55 segundos10:55
+Christopher Heredia Lozada 10 minutos 55 segundos
+Ah.
+Christopher Heredia Lozada 10 minutos 57 segundos
+No.
+Christopher Heredia Lozada 10 minutos 59 segundos
+¿Lo valida, no? Si es que tienes el mismo número de documento de identidad, este te va a validar que ya está duplicado, no ya no te va a dejar ingresarlo.
+J
+JOHN FREDDY PACHECO POZO
+11 minutos 10 segundos11:10
+JOHN FREDDY PACHECO POZO 11 minutos 10 segundos
+Okay, thanks.
+
+Christopher Heredia Lozada
+11 minutos 12 segundos11:12
+Christopher Heredia Lozada 11 minutos 12 segundos
+Sí, de acuerdo, este bueno, esto esto sería lo que son colaboradores, no este a ver, no sé si podemos cerrar esta ventana, Richard, porfa.
+Christopher Heredia Lozada 11 minutos 29 segundos
+O K, entonces tenemos ahí algunos filtros también como tal, ¿no? Y básicamente, luego de tener ya los colaboradores, podemos ingresar ya a las otras pantallas. Por ejemplo, a ver Richard, no sé si sigues con ellos, las competencias y niveles.
+Christopher Heredia Lozada 11 minutos 47 segundos
+No, entonces, por ejemplo, acá también igual en todas las pantallas hemos agregado indicadores para que podamos ver de manera más rápida qué es lo que tenemos registrado. Ya no, entonces en competencias activas, por ejemplo, tenemos 34 competencias, los niveles configurados son 5, ahora antes eran cuatro nada más, no, pero ahora hemos configurado ya este 5 también.
+Christopher Heredia Lozada 12 minutos 10 segundos
+Este Colaboradores con nivel asignado también, que son 717 colaboradores asignados de 908 colaboradores activos. Entonces ahí tenemos un 79% que están ya correctamente asignados, ¿no? Entonces hay que preocuparnos por los pendientes, ¿no?
+Christopher Heredia Lozada 12 minutos 29 segundos
+Bueno, acá lo que tenemos son los diccionarios de competencias, ¿no? Entonces en las competencias prácticamente son las que nos nos han compartido también a través de del Excel, ¿no? Y acá tenemos como primera competencia, por ejemplo, a la adaptabilidad y gestión del cambio, y acá están los niveles, no la del nivel uno, que es para el técnico auxiliar.
+Christopher Heredia Lozada 12 minutos 51 segundos
+Este que sería el básico, no que comprende el nivel 2, nivel 3, nivel cuatro y nivel 5, que cada uno representa pues a este a un nivel de la organización y así mismo también representa este qué tipo de calificación debería tener cada uno de los niveles.
+Christopher Heredia Lozada 13 minutos 11 segundos
+No, entonces ahí está esa información, ¿no? Y también como un diccionario para poder ubicarnos dentro de la plataforma. Toda esta información es editable, ¿no? Si es que se dan cuenta al costado derecho cada vez que selecciono un una fila.
+Christopher Heredia Lozada 13 minutos 30 segundos
+¿Tengo para poder editar, no? O sea, tengo la posibilidad de editar, no de desactivar también, no o de activar, no. Entonces, a ver, no sé si le das a editar ahí, Richard, por favor.
+Christopher Heredia Lozada 13 minutos 46 segundos
+Perfecto, entonces desde ahí, si es que de repente hay algo que corregir, algo que adicionar, desde acá lo podamos, lo podemos hacer, no para que luego se pueda visualizar también dentro de la evaluación correspondiente. No, eso sería la configuración nueva.
+Christopher Heredia Lozada 14 minutos 5 segundos
+¿Que se tiene con respecto a las competencias? Sí, este igual, a ver, hay una parte de niveles y categorías, Richard.
+Christopher Heredia Lozada 14 minutos 16 segundos
+Acá, por ejemplo, el tema de los niveles, si es que luego se quieren agregar o reducir los niveles, también tenemos la posibilidad de realizarlos, no este y en el tema de categorías también. Entonces, por ejemplo, ahí tenemos el asistente analista, qué nivel debería tener, el gerente, qué nivel debería tener la jefatura.
+Christopher Heredia Lozada 14 minutos 39 segundos
+¿Operaciones supervisor también este ya se relaciona, no? Y luego lo más importante, creería yo que lo que estábamos viendo es la asignación de los niveles por puesto, no, entonces esto es a donde tenemos que echarle ojo, porque si bien es cierto, toda la información anterior.
+Christopher Heredia Lozada 15 minutos
+Es simplemente traducirla, no de lo que tenían en su Excel hacia el sistema, pero acá prácticamente lo que estamos haciendo es asignarle a cada puesto una categoría correspondiente y según eso es este la evaluación que va a tener los colaboradores que pertenecen.
+Christopher Heredia Lozada 15 minutos 19 segundos
+A ese puesto, no a nivel de competencias, sí, bueno, luego de competencias también lo otro que se ha agregado son las funciones por puesto, ¿no? Entonces esto también es importante, ¿no? Y está.
+Christopher Heredia Lozada 15 minutos 39 segundos
+De la siguiente manera, no, o sea, acá tenemos puestos con funciones que son 184, no, que o sea, solamente me representa el 49% de 379 puestos activos, no, entonces este hay que trabajar las siguientes funciones para que también tengámoslo todo completo ya este como parte de configuración.
+Christopher Heredia Lozada 16 minutos 1 segundo
+Las funciones registradas que son 727 no y que en promedio son cuatro por puesto. Acá lo hemos puesto dinámico, pero según lo que hemos quedado es que siempre van a ser cuatro por puesto, no a no ser que lo cambien. no este pendientes de carga. También ahí está mostrando Richard que también se puede modificar el límite por puesto.
+Christopher Heredia Lozada 16 minutos 23 segundos
+No podemos también poner ahí de repente 3 o 5 funciones por puesto. Ese es el tope, ¿no? Luego tenemos los pendientes de carga, ¿no? Y la última importación. Entonces acá, como vemos este o lo podemos hacer mediante el mismo sistema, no toda la administración, como crear una nueva.
+Christopher Heredia Lozada 16 minutos 47 segundos
+Un o sea, una nueva función para el puesto correspondiente. O también podemos hacer la carga masiva, no entonces la carga masiva y se se descarga una plantilla y desde ahí puedo también cargar la información de mi Excel, no como para hacerlo de repente más rápido, si es que ya lo tengo en un Excel.
+Christopher Heredia Lozada 17 minutos 8 segundos
+Ay, John, disculpa, no había visto que había levantado la mano.
+MM
+Martin Montero
+18 minutos 34 segundos18:34
+Martin Montero 18 minutos 34 segundos
+Okay, justo es.
+
+Christopher Heredia Lozada
+18 minutos 35 segundos18:35
+Christopher Heredia Lozada 18 minutos 35 segundos
+Sí.
+Christopher Heredia Lozada 18 minutos 37 segundos
+Sí, de acuerdo, este bueno, acá también ya hemos cargado la información que nos han pasado, no como para poder este visualizar de una manera más cómoda también y poder este opinar sobre algo que ya este está más sentado, ¿no?
+Christopher Heredia Lozada 19 minutos
+Luego, bueno, tenemos el tema de las configuraciones por periodo, a ver Richard, si es que de repente lo explicas esa parte.
+RF
+Richard Fernández
+19 minutos 9 segundos19:09
+Richard Fernández 19 minutos 9 segundos
+Ya continuando sobre la configuración por periodo, en esta parte es donde es la configuración por el tipo de evaluación, no que tenemos lo que es las funciones con competencias o sin objetivos con competencias. En este caso tenemos 3 periodos configurados, tenemos acá los indicadores en la parte de arriba.
+Richard Fernández 19 minutos 28 segundos
+En este caso he creado uno de prueba que es el de 2026, que está con lo de funciones y competencias. Por eso nos comenta acá modelo activo, funciones y competencias, periodo 2026 activos. Acá no va a aparecer que periodo es activo, los ejes configurados, la última publicación de la de los cambios.
+Richard Fernández 19 minutos 48 segundos
+Ahorita le voy a pasar a explicar más o menos cómo es la configuración por periodo, el modelo de evaluación, la configuración de los ejes y la regla del periodo. No, por ejemplo, tenemos la parte de configuración de periodo donde elegimos el periodo que queremos ubicarnos, la vigencia, el modelo de evaluación.
+Richard Fernández 20 minutos 8 segundos
+Pero este ya está un periodo configurado. Me dirán, ahora quiero configurar un nuevo periodo con este botón en la parte de arriba, dice nuevo periodo, nos vamos aquí, nos va a lanzar un modal donde vamos a poder elegir la fecha de inicio y fecha fin, y acá muy importante porque nos va a elegir lo que es el modelo de evaluación tanto como de objetivos o lo que es funciones por competencias.
+Richard Fernández 20 minutos 29 segundos
+También podemos dejarlo programado para los siguientes años o lo podemos abrir en este momento. El periodo no, pero se cierra el periodo anterior, el que esté activo. Esto es más que todo por la parte de programación de periodos, no para agregar y dejarlo programado. Luego, bueno, acá tenemos el listado de periodos en la parte derecha.
+Richard Fernández 20 minutos 49 segundos
+Modelo de evaluación por periodo no vale, no va a dar como una pequeña información no sobre que el 2026 está abierto, el 2025 está cerrado y el 2024 está cerrado, no, y el modelo de evaluación.
+Richard Fernández 21 minutos 1 segundo
+En este caso, que son de funciones más competencias, y es la parte de configuración del periodo, agregar un periodo, modificar el la vigencia, el modelo de evaluación y la parte de aquí abajo es muy importante que esto va a servir para la parte de reportería, que son la configuración de los ejes, no de lo que estamos hablando en el eje Xy eje Y.
+Richard Fernández 21 minutos 21 segundos
+Donde estamos en el eje X podemos agregarle el lo que es en el desempeño, el resultado, la una pequeña descripción que es el resultado de la evaluación de periodo. Y aquí es donde viene los rangos, no de dónde se va a tomar cada cuadrante, que en este caso el medio, el bueno está configurado. Luego nos pasa en la configuración ideal.
+Richard Fernández 21 minutos 42 segundos
+Para ustedes que mejor se les adapte, que en este caso le hemos agregado uno de prueba que es de en medio, es 41, alto ya viene a ser de 71 y el tope máximo que viene a ser de 100, lo que es aquí en el tope bajo ya sería menos de 41, ¿no? Y aquí es donde viene la composición. ¿A qué nos referimos con composición aquí en esta parte?
+Richard Fernández 22 minutos 4 segundos
+Es cuando si bien es configurado por puesto o por objetivos. En este caso como va a ser por puesto, lo hemos ingresado solamente que sea de 100% y no va a contar lo que son los objetivos y también se hizo obligatorio o no obligatorio. También es configurable. Igualmente pasa con la parte del eje Y no que en este caso lo teníamos que.
+Richard Fernández 22 minutos 23 segundos
+Con el potencial competencias y lo habíamos tenido con la configuración anterior, no que entiendo que ahora en este periodo va a ser hasta base de sí. También es configurable esto al momento de realizar cualquier modificación para la parte de reportería y esta parte de que tenemos en la en las evaluaciones de competencias que son la evaluación de jefe y la evaluación del.
+Richard Fernández 22 minutos 44 segundos
+Del evaluador asignado, no donde podemos darle su peso, no que en este vale 75 o este vale 25 también esa base de 100 y más que todo esto es de los cuadrantes de las configuraciones de los ejes, no? y todos los rangos que tenemos aquí. Por ejemplo, el donde tenemos una vista previa también nos da esta parte de configuración de periodo. ¿Cuántos?
+Richard Fernández 23 minutos 6 segundos
+Usuarios están en cada cuadrante, no lo que es en el B Uno, B 2, atención especial en o si está en el líder futuro. Más que todo, acá nos da una previsualización y el conteo actual no de los usuarios que se encuentran en cada cuadrante como para tener un resumen. Y aquí también podemos hacer una comparativa.
+Richard Fernández 23 minutos 26 segundos
+De entre periodos, no donde estamos, acá podemos elegir el periodo que nosotros deseamos comparar, no. O sea, qué es lo que cuál, qué podemos comparar acá, el modelo de evaluación, su estado, cómo ha sido configurado sus ejes, tanto como xy, si estuvo activado el feedback, el PDI, el feedback con la evaluación completa.
+Richard Fernández 23 minutos 47 segundos
+Activar el PDI después del feedback y la configuración que si puede estar, como ya había mencionado antes, puede estar solamente programada o puede ser ya como que en esta parte dejarlo programado o ya quedaría abierto el privado para que tengan una configuración, no si en caso ya quieren.
+Richard Fernández 24 minutos 7 segundos
+Pronosticarse más que más que todo para la para el año siguiente, más que todo esto es para una comparativa entre periodos. ¿Tienen alguna duda o consulta sobre ello, Ariana?
+
+RF
+Richard Fernández
+29 minutos 26 segundos29:26
+Richard Fernández 29 minutos 26 segundos
+Ya genial entonces.
+MM
+Martin Montero
+29 minutos 29 segundos29:29
+Martin Montero 29 minutos 29 segundos
+De un solo blocking.
+RF
+Richard Fernández
+29 minutos 34 segundos29:34
+Richard Fernández 29 minutos 34 segundos
+Ya, sí, normal.
+A
+Ariadna Victoria Ramos Garcia
+29 minutos 36 segundos29:36
+Ariadna Victoria Ramos Garcia 29 minutos 36 segundos
+Gracias.
+RF
+Richard Fernández
+29 minutos 37 segundos29:37
+Richard Fernández 29 minutos 37 segundos
+Listo entonces más que todo eso las evaluaciones que hemos tenido antes y se le aplica un nuevo diseño también.
+MM
+Martin Montero
+29 minutos 44 segundos29:44
+Martin Montero 29 minutos 44 segundos
+Quedaría en el histórico, no para cualquier revisión.
+RF
+Richard Fernández
+29 minutos 46 segundos29:46
+Richard Fernández 29 minutos 46 segundos
+Sí que queda en el histórico, queda como inactivas estas evaluaciones indicando qué indicamos aquí el código, la evaluación del nombre que en este caso evaluación de potencial y aplicar a qué aplicar a quién es al puesto no en específico. Y también tenemos aquí lo que más importante para diferenciar en qué periodo está aplicada esa evaluación.
+MM
+Martin Montero
+29 minutos 52 segundos29:52
+Martin Montero 29 minutos 52 segundos
+Está un poco de local.
+Martin Montero 30 minutos 3 segundos
+Para que ya ves.
+RF
+Richard Fernández
+30 minutos 5 segundos30:05
+Richard Fernández 30 minutos 5 segundos
+También podemos activarla o editar, no la evaluación también como tal competencia. Si queremos agregar nueva evaluación, es la misma clasuística que anteriormente lo podemos hacer tanto como categoría o tanto como puesto, y aquí le asignamos lo que son los periodos, ¿no? Y lo mismo podemos agregar lo que son las competencias.
+MM
+Martin Montero
+30 minutos 8 segundos30:08
+Martin Montero 30 minutos 8 segundos
+Yes.
+
+Christopher Heredia Lozada
+30 minutos 11 segundos30:11
+Christopher Heredia Lozada 30 minutos 11 segundos
+No.
+MM
+Martin Montero
+30 minutos 11 segundos30:11
+Martin Montero 30 minutos 11 segundos
+I hope.
+Martin Montero 30 minutos 16 segundos
+Te.
+RF
+Richard Fernández
+30 minutos 25 segundos30:25
+Richard Fernández 30 minutos 25 segundos
+En este caso, bueno, vamos a inactivar las que del año 2024 y vamos a dejar solamente las activas.
+MM
+Martin Montero
+30 minutos 26 segundos30:26
+Martin Montero 30 minutos 26 segundos
+What is that?
+Martin Montero 30 minutos 28 segundos
+Re.
+Martin Montero 30 minutos 30 segundos
+Okay.
+Martin Montero 30 minutos 32 segundos
+Bien.
+RF
+Richard Fernández
+30 minutos 33 segundos30:33
+Richard Fernández 30 minutos 33 segundos
+Luego seguimos con las preguntas del feedback, esta parte es configurable.
+Richard Fernández 30 minutos 38 segundos
+Al momento que se que se va a realizar el feedback al colaborador, no más que todo, bueno, tenemos acá los indicadores, cuántas preguntas activas, preguntas de periodo en que en este caso tenemos 2 feedback registrado en el periodo. Tenemos 2 usuarios que ya están con feedback registrados.
+MM
+Martin Montero
+30 minutos 38 segundos30:38
+Martin Montero 30 minutos 38 segundos
+E.
+Martin Montero 30 minutos 39 segundos
+That's that.
+Martin Montero 30 minutos 44 segundos
+I don't.
+Martin Montero 30 minutos 46 segundos
+What's the young girl?
+Martin Montero 30 minutos 49 segundos
+Say myself.
+Martin Montero 30 minutos 55 segundos
+It.
+RF
+Richard Fernández
+30 minutos 57 segundos30:57
+Richard Fernández 30 minutos 57 segundos
+Podemos esta parte es configurable, no es que se queda solamente con ciertas preguntas y en caso ustedes en un periodo específico quieran agregar más preguntas, el tienen la posibilidad no y no solamente cerrarse a 2 o 3 preguntas. Por ejemplo, ingresamos el nombre de la pregunta o algo que sea también.
+Richard Fernández 31 minutos 16 segundos
+¿Qué tenemos aquí? Tenemos preguntas abiertas, tenemos preguntas de que son de la escala de uno de 5 o también opción múltiple, no más que todo es para tener los tipos de respuesta, no, y no quedarnos cerrados en una sola. También podemos ver lo que son la configuración, que en este caso tenemos 3 ingresadas, podemos editar una de ellas o eliminarlas.
+Richard Fernández 31 minutos 39 segundos
+También podemos inactivar las preguntas y en esta parte derecha es donde se va a mostrar para el periodo, que es muy importante, ¿no? ¿Y aquí qué tenemos? Tenemos la parte de periodo, la parte de periodo que vamos a seleccionar qué periodo está asignado. En este caso ya hemos ingresado para el periodo 2026.
+Richard Fernández 31 minutos 58 segundos
+Tenemos la primera pregunta, describa los principales acuerdos durante el feedback indicando compromisos asumidos y también tenemos la opción múltiple, ¿no? ¿Qué acciones se acordaron? Puede podemos incluir que si es obligatoria o no. También podemos quitarla de periodo y aquí es en la parte donde podemos agregar otra pregunta más al feedback.
+Richard Fernández 32 minutos 18 segundos
+Y también acá el sistema nos da una previsualización, cómo lo ve el colaborador, no como para tener idea de cómo lo va a ver esas preguntas. El colaborador es de la siguiente manera, así lo va, se va a ver más o menos el la visualización de esas preguntas tanto como por cada tipo de preguntas, no que son de opciones, si es abierta o de una escala.
+Richard Fernández 32 minutos 39 segundos
+Hasta ahí está todo correcto.
+Richard Fernández 32 minutos 42 segundos
+¿Alguna duda o consulta sobre las preguntas del feedback?
+
+
+MM
+Martin Montero
+34 minutos 21 segundos34:21
+Martin Montero 34 minutos 21 segundos
+Te.
+A
+Anais del Pilar Mendoza Cordova
+34 minutos 28 segundos34:28
+Anais del Pilar Mendoza Cordova 34 minutos 28 segundos
+O K o K, está bien, de acuerdo.
+MM
+Martin Montero
+34 minutos 29 segundos34:29
+Martin Montero 34 minutos 29 segundos
+Para que estés para la foto para la prevención para Anais que ha ganado este y ya.
+
+Christopher Heredia Lozada
+34 minutos 29 segundos34:29
+Christopher Heredia Lozada 34 minutos 29 segundos
+Mhm.
+RF
+Richard Fernández
+34 minutos 32 segundos34:32
+Richard Fernández 34 minutos 32 segundos
+Ya entonces continuando.
+Richard Fernández 34 minutos 41 segundos
+Ya entonces, continuando con la parte de configuración del PDI.
+Richard Fernández 34 minutos 46 segundos
+Tenemos aquí skin es lo que se va a activar, no su PDI. En este caso tenemos 2 opciones, primero tenemos que elegir el periodo en la configuración de PDI 702010. Lo podemos hacer tanto como por los cuadrantes del ninebot o el bien lo podemos hacer por los niveles de funciones, no que en este caso los cuadrantes de ninebot serán lo del B 7, B 8 y B 9, no que es.
+Richard Fernández 35 minutos 9 segundos
+El alto potencial, el líder futuro y el high performance, que es el B 7. Luego tenemos lo que es el dar seguimiento al plan, o sea, en ciertos, por ejemplo, en este caso, los días máximos de entre seguimiento son 90 días y no se vale realizar un seguimiento, no es configurar esta parte también.
+Richard Fernández 35 minutos 28 segundos
+Y aquí son las dimensiones de 7020 para que puedan configurar la descripción. Si en caso en cierto periodo necesitan agregar más información como que de ayuda para los usuarios, también podemos cambiarlo acá. También pues se puede configurar los pesos. En este caso le hemos dejado configurado que es 7020 y 1070 de experiencia, 20 de exposición y relacionamiento y 10 de capacitaciones técnicas.
+Richard Fernández 35 minutos 51 segundos
+Que ahí da una suma del 100% aquí en la parte de documentos del PDI. ¿A qué nos hacemos referencia de que podemos el área de talento humano, que en caso es Ariana, puede subir como documentación de ayuda, no para que el colaborador o el jefe lo pueda, lo pueda leer y lo pueda descargar del su mismo sistema, no?
+Richard Fernández 36 minutos 12 segundos
+Y lo tenga la mano ahí el momento de realizar el PDI.
+
+Christopher Heredia Lozada
+36 minutos 17 segundos36:17
+Christopher Heredia Lozada 36 minutos 17 segundos
+Ahí solamente mencionar de que podríamos agregar de repente un tipo manual para las preguntas, no para que las personas puedan entender un poquito mejor cómo pueden formular sus preguntas. No, pero es opcional, no ustedes pueden realizar el manual, pueden adjuntarlo ahí y todos los usuarios van a tener la posibilidad también de.
+Christopher Heredia Lozada 36 minutos 39 segundos
+De revisar cuando cuando están realizando este el feedback correspondiente, sí.
+Christopher Heredia Lozada 36 minutos 48 segundos
+Young.
+RF
+Richard Fernández
+36 minutos 48 segundos36:48
+Richard Fernández 36 minutos 48 segundos
+Si no.
+J
+JOHN FREDDY PACHECO POZO
+36 minutos 50 segundos36:50
+JOHN FREDDY PACHECO POZO 36 minutos 50 segundos
+Sí, 2 consultas nada más. este.
+JOHN FREDDY PACHECO POZO 36 minutos 54 segundos
+¿Ahí, con respecto a la evaluación de las competencias, se puede adjuntar algún sustento?
+JOHN FREDDY PACHECO POZO 37 minutos 2 segundos
+Ese era uno y lo otro era con respecto a las notificaciones. No sé si lo tocastes, pero bueno, si bien es cierto, TH debe de garantizar el cumplimiento tanto de la oración, no esta autoevaluación, feedback, calibración, todo ello, pero hay alguna forma de repente quizás que antes que se cumpla la fecha.
+JOHN FREDDY PACHECO POZO 37 minutos 23 segundos
+Notificar a los responsables, no de que hay ciertas, hay ciertos pendientes, no, porque lo otro es de que de parte nuestra vayamos entrando al sistema, no identificando quiénes son, llamando, enviando correos, pero no sé si se podría de repente considerar eso.
+
+Christopher Heredia Lozada
+37 minutos 26 segundos37:26
+Christopher Heredia Lozada 37 minutos 26 segundos
+Hola.
+Christopher Heredia Lozada 37 minutos 42 segundos
+Sí, efectivamente está considerado, no entendamos que esta parte solamente es la de configuración, no o sea, de cómo estamos como área de talento humano. Estamos definiendo no este las configuraciones para que esto pueda pueda pasar, no, por ejemplo, en el tema de las descripciones.
+Christopher Heredia Lozada 38 minutos 3 segundos
+Que ustedes pueden este manipularlas, si es que por ahí para sus colaboradores este le resulta más sencillo entenderlo con otro texto, no, pero lo que indicas es bastante importante porque también hemos considerado las notificaciones que se van a realizar.
+Christopher Heredia Lozada 38 minutos 22 segundos
+Para cuando tengamos ya el PDI, no, porque recordemos que el PDI tenemos una fase de planificación, no? y otra fase de ejecución, no? Entonces en la fase de ejecución, obviamente que van a estar las fechas, no que de cumplimiento y en esas fechas automáticamente el sistema va a enviar una notificación, no a al usuario, al jefe para que.
+Christopher Heredia Lozada 38 minutos 47 segundos
+Puedan este visualizar, si es que ustedes consideran que todas esas notificaciones también se le copia talento humano, también se le puede realizar, ¿no? Entonces para que eso ya se haga de manera automática, sí.
+Richard Fernández
+39 minutos 2 segundos39:02
+Richard Fernández 39 minutos 2 segundos
+E.
+
+Christopher Heredia Lozada
+39 minutos 4 segundos39:04
+Christopher Heredia Lozada 39 minutos 4 segundos
+De acuerdo, yo entonces esa es la parte de configuración, ¿no? Hasta acá cerramos configuración y luego ya vemos la parte transaccional. no? Entonces, este antes de pasar ahí a la parte transaccional, quería presentarles este la las dinámicas, el flujo que también hemos elaborado.
+Christopher Heredia Lozada 39 minutos 24 segundos
+No, este, pero quería ver si es que hasta acá de repente hay alguna sugerencia, alguna pregunta, observación.
+Christopher Heredia Lozada 39 minutos 36 segundos
+De acuerdo.
+J
+JOHN FREDDY PACHECO POZO
+39 minutos 36 segundos39:36
+JOHN FREDDY PACHECO POZO 39 minutos 36 segundos
+Está claro por mi parte.
+R
+Renzo Francisco Morey Requejo
+39 minutos 37 segundos39:37
+Renzo Francisco Morey Requejo 39 minutos 37 segundos
+Está claro, mi parte de una.
+
+Christopher Heredia Lozada
+39 minutos 40 segundos39:40
+Christopher Heredia Lozada 39 minutos 40 segundos
+O K o K o K, entonces ahora voy a voy a proceder a compartir el flujo. Esto sí va a ser bastante importante, ¿no? Porque de repente es un poquito extenso, no, pero sí es bastante importante para todos poder tener claro cómo es que se va a realizar la evaluación, ¿correcto?
+Christopher Heredia Lozada 40 minutos
+Entonces, este, por ejemplo, acá hemos definido ya más actores. No solamente está el sistema ninebox y talento humano, sino que ya está el líder directo, que es el jefe, el colaborador, no y el evaluador asignado. No nos hemos concentrado en el 2026. Sí.
+Christopher Heredia Lozada 40 minutos 19 segundos
+Que es lo que está más cercano, pero igual solamente el flujo con los objetivos. Ya lo hemos realizado, ya ya saben cómo trabaja también, no, pero a ver, este una vez que se apertura el periodo ya todo está configurado. Entonces ya tenemos las evaluaciones habilitadas y los participantes de las evaluaciones.
+Christopher Heredia Lozada 40 minutos 38 segundos
+Entonces, prácticamente nos vamos a realizar ya las evaluaciones correspondientes, ¿no? En este caso, el líder directo de la persona, ya sea su jefe, gerente, este va a calificar las funciones del puesto, no de en la escala de 5 niveles que ya se ha configurado, ¿no?
+Christopher Heredia Lozada 40 minutos 57 segundos
+Y también va a poder evaluar las competencias del colaborador, no. Entonces, este acá en el nivel de funciones, ahí solamente finaliza la evaluación con el jefe, no, pero en el caso de las competencias se designa un evaluador, no que el evaluador designado que siempre lo configurábamos anteriormente.
+Christopher Heredia Lozada 41 minutos 20 segundos
+Y ese evaluador designado también va a realizar esa evaluación de competencias, no de quien este se le ha asignado. Y posteriormente, ya con toda esta información completa, recién vamos a poder calcular la posición del cuadrante en el ninebox, no donde vamos a tener.
+Christopher Heredia Lozada 41 minutos 39 segundos
+Por un lado, el desempeño, no si es que estás en bajo, medio, alto y por otro lado, el potencial igual también bajo, medio, alto, ¿no? Y de ahí va a salir tu posición en el cuadrante ninebox y vamos a tener el gráfico correspondiente de toda la organización de cada una de las áreas, etc.
+Christopher Heredia Lozada 41 minutos 58 segundos
+No, entonces eso es lo que tenemos como tal, ¿no? Y una vez que tengamos ya este esta parte de la evaluación de ninebox, finalizamos el ninebox y comenzaríamos ya con el feedback, no con el feedback y el PDI, no, porque acá si vemos es prácticamente una.
+Christopher Heredia Lozada 42 minutos 18 segundos
+Una inclusión donde decimos o puedes ir en frente al feedback también igual ya tenemos como ya tenemos el cálculo de ninebox, ya sabemos qué cuadrantes van a participar dentro de nuestro plan de desarrollo individual de nuestro PDI. no? Entonces, bueno, para efectos de del flujo, vamos a ver primero lo del feedback.
+Christopher Heredia Lozada 42 minutos 40 segundos
+El jefe directo va a ser el encargado de poder registrar y enviar feedback, no, esto va a ser notificado al colaborador para que el colaborador pueda revisar el feedback y pueda darle confirmar que también ha sido informado y sabe lo que su jefe.
+Christopher Heredia Lozada 42 minutos 59 segundos
+Pues a rellenado, no como tal.
+Christopher Heredia Lozada 43 minutos 3 segundos
+Y posteriormente tenemos lo que es el plan de desarrollo individual, el 702010, no, y en ese 702010 prácticamente lo que se tiene, si es que el periodo está habilitado para que se ejecute el PDI. Si es que está habilitado, entonces este se propone el PDI según los resultados de ninebox que les comentaba.
+Christopher Heredia Lozada 43 minutos 24 segundos
+Se elabora el PDI, no este con los con el colaborador, la va a ingresar las acciones este responsables y plazos. Entonces acá el 70% que habíamos ya visto que es este la experiencia, el 20% que es la exposición y relacionamiento y el 10% las capacitaciones técnicas.
+Christopher Heredia Lozada 43 minutos 43 segundos
+Que se tengan, no este y posteriormente el colaborador también va a tener la posibilidad de revisar y aceptar ese PDI. Entonces, si es que acepta ese PDI, pues prácticamente va a ir a continuar ya con el proceso. Sin embargo, si no lo acepta, puede también este modificarlo.
+Christopher Heredia Lozada 44 minutos 3 segundos
+Conjuntamente con su jefe, no, y posteriormente se valida el PDI, no este y el presupuesto de capacitación. Una vez que ya está aceptado, entonces se notifica prácticamente a talento humano para que pueda validar el PDI, el presupuesto no de la capacitación y una vez que se tenga eso y se apruebe.
+Christopher Heredia Lozada 44 minutos 24 segundos
+Entonces, este prácticamente lo que va a pasar es de que se va a ejecutar las acciones de desarrollo y se registra los avances. Esto en lo hemos hecho para que el colaborador pueda registrar esos avances, ¿no? Y que pueda dar seguimiento también el jefe, el jefe y talento humano.
+Christopher Heredia Lozada 44 minutos 44 segundos
+No sé si es que hasta ahí estamos de acuerdo con el flujo, hay algo que modificar.
+Christopher Heredia Lozada 44 minutos 59 segundos
+Sí, todos estamos de acuerdo.
+A
+Ariadna Victoria Ramos Garcia
+45 minutos45:00
+Ariadna Victoria Ramos Garcia 45 minutos
+Sí.
+Ariadna Victoria Ramos Garcia 45 minutos 2 segundos
+Sí.
+Christopher Heredia Lozada
+45 minutos 3 segundos45:03
+Christopher Heredia Lozada 45 minutos 3 segundos
+De acuerdo, entonces ahora este la parte más divertida, pues este la parte del sistema, no a ver que nos comparta Richard este para no para no dormirnos. A Richard, por favor, nos comparte ya para ver cómo está quedando también las pantallas el sistema.
+RF
+Richard Fernández
+45 minutos 29 segundos45:29
+Richard Fernández 45 minutos 29 segundos
+E iniciamos con el registro de participantes o no vamos con las a ver, con esta competencia personales, población de funciones.
+
+Christopher Heredia Lozada
+45 minutos 36 segundos45:36
+Christopher Heredia Lozada 45 minutos 36 segundos
+La evaluación de funciones, Richard Locke, hemos avanzado y está dentro del alcance. Si es que hay consultas, igual chicos, este de que tenemos consultas con alguna parte del proceso, igual levantan la mano nada más como para poder absorber este las dudas, correcto.
+RF
+Richard Fernández
+45 minutos 40 segundos45:40
+Richard Fernández 45 minutos 40 segundos
+Yeah.
+Richard Fernández 45 minutos 59 segundos
+Ya entonces seguimos con la parte de evaluación de funciones, que en este caso estoy ingresando con Cynthia, que es una jefa y lo tiene a cargo a Marlon. Y bueno, en este caso tenemos su data todavía anterior que está Henry. No tenemos indicadores de evaluación de funciones, tenemos cuántas han sido finalizadas, en proceso, sin calificar.
+Richard Fernández 46 minutos 21 segundos
+Cumplimiento del promedio, podemos exportar también este reporte, pero para hacer realizar un ejemplo, ahorita voy a registrar un participante para más o menos llenar la evaluación y seguir en la correlatividad. Por ejemplo, a ver, vamos a Juan Carlos, Juan Carlos está aquí, por ejemplo, ya se activó su evaluación para Juan Carlos y se le va a notificar por correo electrónico también.
+Richard Fernández 46 minutos 46 segundos
+En este caso, para Cynthia, la evaluación de funciones también se le va a ingresar a lo que es el colaborador con Carlos Chero Moscol, que en este caso es de analista funcional, y le va a aparecer de la siguiente manera: acá va a aparecer todos sus subordinados, no, pero como esto ya están completados, nos aparece lo que es en el estado, no que es finalizado.
+Richard Fernández 47 minutos 6 segundos
+Cumplimiento, el avance de cuántas funciones tuvo su líder directo, en este caso es Cynthia con el usuario ingresado. Estamos con Cynthia, hay que recordar y el colaborador, no para iniciar la evaluación de funciones, le damos aquí a evaluar y no va a lanzar este modal, no que en este modal ya está configurado, como ya vimos de conversar anteriormente.
+Richard Fernández 47 minutos 28 segundos
+Las funciones de acuerdo a su puesto, no, y ya están ingresadas las 4:00 funciones donde tenemos para poder marcar, no, o sea, la escala que no cumple, cumple parcialmente, cumple totalmente, sede expectativas, excelencia y así cada uno de ellas, no de las 4:00 funciones que tenemos también podemos como que.
+Richard Fernández 47 minutos 47 segundos
+Configurarlas en caso en un periodo después se necesita 5 funciones, no que ya también se había demostrado. Por ejemplo, aquí tenemos que Cynthia va a calificar a lo que es el usuario Juan, le vamos a dar, por ejemplo, quien la primera sea la primera función, este expectativas, la segunda que tenga excelencia de que es una mantener una buena constancia de comunicación con los proveedores de aplicaciones y sus servicios, garantizando la.
+Richard Fernández 48 minutos 12 segundos
+Detención oportuna, en caso se requiera lo que es soporte remoto o presencial, ¿no? Y así con cada una de ellas vamos ingresando, no sea sus calificaciones de las 4:00 funciones y muy importante es ingresar un comentario, ¿no? Por ejemplo, comenta excelente colaborador.
+Richard Fernández 48 minutos 32 segundos
+Y podemos aquí como que si solamente queremos guardar un avance y no tenemos mapeadas las 4:00, podemos bordar solamente un avance o podemos finalizar evaluación. No podemos darle guardar avance y el avance se ha borrado, como podemos ver y en el listado nos aparece en proceso, solamente que está en estado de como que borrador se podría decir o guardado el avance.
+Richard Fernández 48 minutos 56 segundos
+Si queremos, ahí ya llega lo que es Cintia a terminar su evaluación de Juan Carlos. Podemos ver acá, nos lanza nuevamente el modal con lo el avance que se tuvo de Cintia y también podemos ver la auditoría de aquí de la evaluación, ¿no? ¿Qué es lo que hizo Cintia? Inició la evaluación con su fecha y hora.
+Richard Fernández 49 minutos 19 segundos
+¿Pasó del estado pendiente a proceso y qué es lo que ingresó? ¿Cuáles son sus puntajes? No, también se ve todo lo que es el auditoría, Ariana.
+A
+Ariadna Victoria Ramos Garcia
+49 minutos 30 segundos49:30
+Ariadna Victoria Ramos Garcia 49 minutos 30 segundos
+Sí, disculpa que te corté, Richard. 2 cositas. Cuando se le notifica al colaborador es a su correo corporativo, vamos a tener personal que tiene correo solo personal. También le puede llegar la notificación.
+RF
+Richard Fernández
+49 minutos 47 segundos49:47
+Richard Fernández 49 minutos 47 segundos
+Claro, si es que está configurado en colaborador, sí le llega la información al correo.
+
+Ariadna Victoria Ramos Garcia 50 minutos 40 segundos
+Es un doble check, por ejemplo, el en la función 2 no le has puesto excelencia, susténtame siempre porque le has puesto excelencia. No, que no sé qué, no bajemos la excede expectativas. Consideramos que o k ajustamos a exceden. Entonces podríamos tener un como que.
+R
+Renzo Francisco Morey Requejo
+50 minutos 41 segundos50:41
+Renzo Francisco Morey Requejo 50 minutos 41 segundos
+Correcto.
+A
+Ariadna Victoria Ramos Garcia
+50 minutos 59 segundos50:59
+Ariadna Victoria Ramos Garcia 50 minutos 59 segundos
+Un cuadrante adicional solo en funciones en que ya pasó por la calibración de talento humano.
+RF
+Richard Fernández
+51 minutos 8 segundos51:08
+Richard Fernández 51 minutos 8 segundos
+¿Ya deseas cómo se llaman las funciones, o sea, por ejemplo, por una, 2 o específico o todo uno solo, la todas las cuatro?
+A
+Ariadna Victoria Ramos Garcia
+51 minutos 16 segundos51:16
+Ariadna Victoria Ramos Garcia 51 minutos 16 segundos
+No, uno por función.
+RF
+Richard Fernández
+51 minutos 19 segundos51:19
+Richard Fernández 51 minutos 19 segundos
+1:1 por función.
+A
+Ariadna Victoria Ramos Garcia
+51 minutos 20 segundos51:20
+Ariadna Victoria Ramos Garcia 51 minutos 20 segundos
+Sí.
+RF
+Richard Fernández
+51 minutos 22 segundos51:22
+Richard Fernández 51 minutos 22 segundos
+Yeah.
+
+Christopher Heredia Lozada
+51 minutos 23 segundos51:23
+Christopher Heredia Lozada 51 minutos 23 segundos
+¿Una consulta, Ariana, de este eso van a pasar todos los colaboradores o solamente algunos? Entiendo que algunos, todos, todos, todos pasan por la calibración, de acuerdo. Entonces sería interesante verlo, este, o sea, tener igual el dato preciso de cómo lo hizo el líder.
+A
+Ariadna Victoria Ramos Garcia
+51 minutos 30 segundos51:30
+Ariadna Victoria Ramos Garcia 51 minutos 30 segundos
+No son, no todos, todos, sí.
+Ariadna Victoria Ramos Garcia 51 minutos 34 segundos
+Sí, con emociones.
+
+Christopher Heredia Lozada
+51 minutos 44 segundos51:44
+Christopher Heredia Lozada 51 minutos 44 segundos
+¿No o el jefe y al costadito cómo es que se calibró? ¿No? Entonces podríamos ponerlo en tipo tap, no un tap para ver cómo se se lo ha registrado el jefe y el otro tap de calibración para que tengas igual el histórico, este cómo es que ha quedado al final.
+A
+Ariadna Victoria Ramos Garcia
+52 minutos 3 segundos52:03
+Ariadna Victoria Ramos Garcia 52 minutos 3 segundos
+Correcto, sí, correcto.
+
+Christopher Heredia Lozada
+52 minutos 4 segundos52:04
+Christopher Heredia Lozada 52 minutos 4 segundos
+Ajá.
+Christopher Heredia Lozada 52 minutos 6 segundos
+Ya, okey.
+A
+Ariadna Victoria Ramos Garcia
+52 minutos 8 segundos52:08
+Ariadna Victoria Ramos Garcia 52 minutos 8 segundos
+Gracias.
+RF
+Richard Fernández
+52 minutos 9 segundos52:09
+Richard Fernández 52 minutos 9 segundos
+Ya.
+Richard Fernández 52 minutos 10 segundos
+Correcto, está bien. Entonces, ¿alguna duda o consulta aparte del a ver de Ariana, todo correcto?
+R
+Renzo Francisco Morey Requejo
+52 minutos 21 segundos52:21
+Renzo Francisco Morey Requejo 52 minutos 21 segundos
+Sí.
+A
+Ariadna Victoria Ramos Garcia
+52 minutos 22 segundos52:22
+Ariadna Victoria Ramos Garcia 52 minutos 22 segundos
+Sí, al final, a ver, sale como que después de tus cuatro funciones.
+A
+Anais del Pilar Mendoza Cordova
+52 minutos 22 segundos52:22
+Anais del Pilar Mendoza Cordova 52 minutos 22 segundos
+Sí, por mi parte, sí.
+A
+Ariadna Victoria Ramos Garcia
+52 minutos 29 segundos52:29
+Ariadna Victoria Ramos Garcia 52 minutos 29 segundos
+¿Cuál es el promedio excelente, no? ¿Dónde te aparece? Ya arriba, el resultado sale arriba, o k.
+RF
+Richard Fernández
+52 minutos 33 segundos52:33
+Richard Fernández 52 minutos 33 segundos
+Aquí.
+Richard Fernández 52 minutos 35 segundos
+Again.
+Richard Fernández 52 minutos 37 segundos
+Sí.
+A
+Ariadna Victoria Ramos Garcia
+52 minutos 38 segundos52:38
+Ariadna Victoria Ramos Garcia 52 minutos 38 segundos
+Solo en porcentaje, no es que menciona, salió excedente o excelencia.
+RF
+Richard Fernández
+52 minutos 46 segundos52:46
+Richard Fernández 52 minutos 46 segundos
+Es que acá ahorita se ve solamente está en borrado, si le doy finalizar la evaluación, ahí me va a arrojar también.
+A
+Ariadna Victoria Ramos Garcia
+52 minutos 51 segundos52:51
+Ariadna Victoria Ramos Garcia 52 minutos 51 segundos
+Good.
+Ariadna Victoria Ramos Garcia 52 minutos 53 segundos
+Yep.
+RF
+Richard Fer
+A
+Ariadna Victoria Ramos Garcia
+53 minutos 33 segundos53:33
+Ariadna Victoria Ramos Garcia 53 minutos 33 segundos
+De acuerdo, sí, eso creo que les tengo que compartir. No les compartí las escalas, no. O sea, de tal porcentaje hasta tanto es no cumple, cumple parcialmente. Bueno, pero es que ahí está, no es que ahí está, porque a partir entonces de 81% debería ser excelencia.
+
+Christopher Heredia Lozada
+53 minutos 43 segundos53:43
+Christopher Heredia Lozada 53 minutos 43 segundos
+Sí, eso falta.
+Christopher Heredia Lozada 53 minutos 47 segundos
+O sea, este.
+RF
+Richard Fernández
+53 minutos 51 segundos53:51
+Richard Fernández 53 minutos 51 segundos
+Bueno, si se le puso la escala de en 20 de cada uno, como eran 5.
+
+Christopher Heredia Lozada
+53 minutos 54 segundos53:54
+Christopher Heredia Lozada 53 minutos 54 segundos
+¿Que excede expectativas, no? O sea, en este caso, como tiene 90, está en el rango, no después de 80, entonces debería ser excede expectativas o no.
+A
+Ariadna Victoria Ramos Garcia
+53 minutos 55 segundos53:55
+Ariadna Victoria Ramos Garcia 53 minutos 55 segundos
+I do it.
+RF
+Richard Fernández
+53 minutos 58 segundos53:58
+Richard Fernández 53 minutos 58 segundos
+Claro.
+A
+Ariadna Victoria Ramos Garcia
+54 minutos54:00
+Ariadna Victoria Ramos Garcia 54 minutos
+Thank you.
+Ariadna Victoria Ramos Garcia 54 minutos 2 segundos
+Thank Miriam.
+Ariadna Victoria Ramos Garcia 54 minutos 11 segundos
+Es que ese 80 es tu máximo o tu mínimo, debería ser tu máximo.
+
+Christopher Heredia Lozada
+54 minutos 15 segundos54:15
+Christopher Heredia Lozada 54 minutos 15 segundos
+Hey.
+Christopher Heredia Lozada 54 minutos 17 segundos
+ya o k sí, tienes, tienes razón.
+RF
+Richard Fernández
+54 minutos 18 segundos54:18
+Richard Fernández 54 minutos 18 segundos
+Letter.
+
+Christopher Heredia Lozada
+54 minutos 22 segundos54:22
+Christopher Heredia Lozada 54 minutos 22 segundos
+Claro, excelencia debería ser excelencia en este caso.
+RF
+Richard Fernández
+54 minutos 28 segundos54:28
+Richard Fernández 54 minutos 28 segundos
+Ya entonces le agregaremos un indicador ahí para ver en cuál, en cuál escala se encuentra nomás, ¿no?
+A
+Ariadna Victoria Ramos Garcia
+54 minutos 36 segundos54:36
+Ariadna Victoria Ramos Garcia 54 minutos 36 segundos
+Yo voy, Yo voy a buscar esa esas escalas para estar alineados en los porcentajes, no les he compartido eso.
+RF
+Richard Fernández
+54 minutos 41 segundos54:41
+Richard Fernández 54 minutos 41 segundos
+Yeah.
+Richard Fernández 54 minutos 44 segundos
+Ya, genial.
+
+Christopher Heredia Lozada
+54 minutos 46 segundos54:46
+Christopher Heredia Lozada 54 minutos 46 segundos
+Bueno, acá se ha repartido o como son 5 y ese 100% entonces se ha repartido proporcionalmente, ¿no?
+RF
+Richard Fernández
+54 minutos 50 segundos54:50
+Richard Fernández 54 minutos 50 segundos
+Sí, y aquí.
+
+Christopher Heredia Lozada
+54 minutos 54 segundos54:54
+Christopher Heredia Lozada 54 minutos 54 segundos
+Es como lo veníamos manejando antes también, no, pero podríamos igual actualizarlo. A ver, ahí nos nos comentas, voy a anotarlo también ya.
+A
+Ariadna Victoria Ramos Garcia
+55 minutos 2 segundos55:02
+Ariadna Victoria Ramos Garcia 55 minutos 2 segundos
+Sí.
+RF
+Richard Fernández
+55 minutos 11 segundos55:11
+Richard Fernández 55 minutos 11 segundos
+Ya.
+
+Christopher Heredia Lozada
+55 minutos 11 segundos55:11
+Christopher Heredia Lozada 55 minutos 11 segundos
+El promedio y evaluación.
+RF
+Richard Fernández
+55 minutos 15 segundos55:15
+Richard Fernández 55 minutos 15 segundos
+Se nota en la escala.
+
+Christopher Heredia Lozada
+55 minutos 18 segundos55:18
+Christopher Heredia Lozada 55 minutos 18 segundos
+Ya, perfecto, okey.
+RF
+Richard Fernández
+55 minutos 21 segundos55:21
+Richard Fernández 55 minutos 21 segundos
+Ya entonces continuamos.
+
+Christopher Heredia Lozada
+55 minutos 22 segundos55:22
+Christopher Heredia Lozada 55 minutos 22 segundos
+No tal.
+Christopher Heredia Lozada 55 minutos 24 segundos
+Mhm.
+RF
+Richard Fernández
+55 minutos 25 segundos55:25
+Richard Fernández 55 minutos 25 segundos
+Ya vamos acá a cerrar.
+Richard Fernández 55 minutos 29 segundos
+Nos vamos a las competencias personales como para completar el flujo, por ejemplo, aquí de Juan Carlos, todavía está pendiente su evaluación de Cynthia, le podemos dar a evaluar, le damos a evaluar y aquí nos aparece toda la evaluación asignada. En este caso vamos a ponerle de manera rápida a todos referente, sobreferente también para que haya una diferencia.
+Richard Fernández 55 minutos 50 segundos
+De la evolución configurada que habíamos hecho anteriormente.
+Richard Fernández 55 minutos 55 segundos
+¿También se puede agregar las capacitaciones como se tenía antes, no?
+JOHN FREDDY PACHECO POZO
+56 minutos56:00
+JOHN FREDDY PACHECO POZO 56 minutos
+Una consulta ahí.
+RF
+Richard Fernández
+56 minutos 2 segundos56:02
+Richard Fernández 56 minutos 2 segundos
+Sí, dime, John.
+J
+JOHN FREDDY PACHECO POZO
+56 minutos 3 segundos56:03
+JOHN FREDDY PACHECO POZO 56 minutos 3 segundos
+Este, sí, sí, sí, en caso, no sé, supongamos, no quiero hacer una duración rápida y por ahí no marca uno y sería un 9 de 10, no le va a permitir continuar el proceso o le va a mandar un mensaje. O sea, es que te falta uno, ¿no? O sea, son, o sea, es necesario que lo termine, o sea, si no, no pasa la siguiente ventana.
+RF
+Richard Fernández
+56 minutos 21 segundos56:21
+Richard Fernández 56 minutos 21 segundos
+Sí.
+Richard Fernández 56 minutos 26 segundos
+Clear up.
+J
+JOHN FREDDY PACHECO POZO
+56 minutos 27 segundos56:27
+JOHN FREDDY PACHECO POZO 56 minutos 27 segundos
+ya, okay, okay.
+RF
+Richard Fernández
+56 minutos 30 segundos56:30
+Richard Fernández 56 minutos 30 segundos
+Por ejemplo, en este caso podemos enviar la evaluación que ya se guardaría y nos quedaría el evaluador asignado, que en este caso voy a asignarle al usuario de Ariana para que lo también lo evalúe. No le vamos a asignar, le damos, nos aparece una advertencia tipo informativo, le vamos a ir a asignar.
+Richard Fernández 56 minutos 50 segundos
+Y ya quedaría asignado, no está pendiente de evaluación asignado el la evaluación de Juan Carlos. Nos dirigimos al usuario de Ariana, estamos ahorita con el usuario de Ariana, nos vamos a evaluación de competencias personales y aquí nos va a aparecer lo que es de Juan Carlos, que solamente quedaría pendiente de evaluación asignado, es del asignado, le damos a evaluar.
+Richard Fernández 57 minutos 9 segundos
+¿Le damos sí y no va a cargarlo nuevamente para poder que Ariana lo evalúe, no?
+Richard Fernández 57 minutos 16 segundos
+¿Y le vamos a dar sobresaliente y referente, no?
+Richard Fernández 57 minutos 21 segundos
+O sea, Anais.
+A
+Anais del Pilar Mendoza Cordova
+57 minutos 24 segundos57:24
+Anais del Pilar Mendoza Cordova 57 minutos 24 segundos
+¿Una consulta, hay algún alguna forma de que sea, por ejemplo, visión estratégica del negocio, pero para nosotros como Olympic o empresas, qué significa esa competencia, o sea, como algún concepto o algo?
+RF
+Richard Fernández
+57 minutos 41 segundos57:41
+Richard Fernández 57 minutos 41 segundos
+Ah.
+Richard Fernández 57 minutos 44 segundos
+Sí.
+A
+Anais del Pilar Mendoza Cordova
+57 minutos 47 segundos57:47
+Anais del Pilar Mendoza Cordova 57 minutos 47 segundos
+O K, sí, eso igual me lo llevo para hacer consultas al interno con el equipo, si es que vamos a considerar eso parte del de cómo es que se va a visualizar para el evaluador.
+MM
+Martin Montero
+57 minutos 58 segundos57:58
+Martin Montero 57 minutos 58 segundos
+Para el este Anais es correcto, justo en esta misma línea debería aparecer incluso como, no sé, como un mensajito al.
+Martin Montero 58 minutos 8 segundos
+Profesionarte encima que dé la definición de pensamiento analítico. Si lo sería genial si cuando coloco en básico te dé lo que hemos trabajado dentro del diccionario, o sea, que te dé el espacio para colocar el texto y sea más fácil de orientar al de orientar objetivamente al evaluador.
+A
+Anais del Pilar Mendoza Cordova
+58 minutos 12 segundos58:12
+Anais del Pilar Mendoza Cordova 58 minutos 12 segundos
+Mhm.
+Anais del Pilar Mendoza Cordova 58 minutos 25 segundos
+Mhm, sí.
+RF
+Richard Fernández
+58 minutos 25 segundos58:25
+Richard Fernández 58 minutos 25 segundos
+Ya, sí, correcto.
+
+Christopher Heredia Lozada
+58 minutos 26 segundos58:26
+Christopher Heredia Lozada 58 minutos 26 segundos
+Yeah.
+Christopher Heredia Lozada 58 minutos 27 segundos
+No.
+MM
+Martin Montero
+58 minutos 28 segundos58:28
+Martin Montero 58 minutos 28 segundos
+Como un pop up.
+
+Christopher Heredia Lozada
+58 minutos 33 segundos58:33
+Christopher Heredia Lozada 58 minutos 33 segundos
+Sí, algo parecido a lo que vimos en Funciones, no, mira, no sé si puede regresar ahí Richard a Funciones para poder mostrarles nada más esa parte, aunque ya está ahí, por ejemplo.
+RF
+Richard Fernández
+58 minutos 34 segundos58:34
+Richard Fernández 58 minutos 34 segundos
+Yeah.
+Richard Fernández 58 minutos 41 segundos
+Sí, ahorita me voy para comer.
+Richard Fernández 58 minutos 46 segundos
+No, pero acá aparece, pues aparece su significado aquí ojito.
+
+Christopher Heredia Lozada
+58 minutos 48 segundos58:48
+Christopher Heredia Lozada 58 minutos 48 segundos
+That.
+Christopher Heredia Lozada 58 minutos 50 segundos
+O sea, por ejemplo, está la pregunta configurada, pero el significado es lo que está subrayando o resaltando Richard, no algo parecido, ¿no?
+MM
+Martin Montero
+59 minutos 1 segundo59:01
+Martin Montero 59 minutos 1 segundo
+Algo parecido, de hecho, este el texto yo lo dejaría y para que pueda quedar claro.
+
+Christopher Heredia Lozada
+59 minutos 7 segundos59:07
+Christopher Heredia Lozada 59 minutos 7 segundos
+Ya perfecto, sí, y igual el tooltip en los botones no de básico en desarrollo. Eso también sí lo tenemos, no este.
+MM
+Martin Montero
+59 minutos 9 segundos59:09
+Martin Montero 59 minutos 9 segundos
+A.
+A
+Anais del Pilar Mendoza Cordova
+59 minutos 9 segundos59:09
+Anais del Pilar Mendoza Cordova 59 minutos 9 segundos
+Sí, eso sí, okay.
+Martin Montero
+59 minutos 15 segundos59:15
+Martin Montero 59 minutos 15 segundos
+Bing Ainder's Will Bagh.
+Martin Montero 59 minutos 18 segundos
+Ay, sí está, ahí se puede editar.
+
+Christopher Heredia Lozada
+59 minutos 20 segundos59:20
+Christopher Heredia Lozada 59 minutos 20 segundos
+Mhm.
+MM
+Martin Montero
+59 minutos 21 segundos59:21
+Martin Montero 59 minutos 21 segundos
+Así que perfecto.
+RF
+Richard Fernández
+59 minutos 24 segundos59:24
+Richard Fernández 59 minutos 24 segundos
+Ya, genial, John.
+
+Christopher Heredia Lozada
+59 minutos 25 segundos59:25
+Christopher Heredia Lozada 59 minutos 25 segundos
+No.
+J
+JOHN FREDDY PACHECO POZO
+59 minutos 27 segundos59:27
+JOHN FREDDY PACHECO POZO 59 minutos 27 segundos
+Parece que en funciones también habías considerado un comentario en cada competencia. Acá también podría ser, no sé, ahí.
+
+Christopher Heredia Lozada
+59 minutos 37 segundos59:37
+Christopher Heredia Lozada 59 minutos 37 segundos
+Voy a regresar a funciones.
+Christopher Heredia Lozada 59 minutos 43 segundos
+No tenemos el comentario, pero.
+MM
+Martin Montero
+59 minutos 44 segundos59:44
+Martin Montero 59 minutos 44 segundos
+Gracias a seguir o bien.
+Martin Montero 59 minutos 47 segundos
+¿Y cómo se llama, hora en tu firma?
+
+Christopher Heredia Lozada
+59 minutos 49 segundos59:49
+Christopher Heredia Lozada 59 minutos 49 segundos
+Lo que sí habíamos a agredir, ajá, como comentario general, sí está.
+RF
+Richard Fernández
+59 minutos 49 segundos59:49
+Richard Fernández 59 minutos 49 segundos
+Al comentario general.
+J
+JOHN FREDDY PACHECO POZO
+59 minutos 53 segundos59:53
+JOHN FREDDY PACHECO POZO 59 minutos 53 segundos
+No, en cada competencia me parece que vi, bueno, no sé, fue una percepción.
+MM
+Martin Montero
+59 minutos 54 segundos59:54
+Martin Montero 59 minutos 54 segundos
+No.
+Martin Montero 59 minutos 58 segundos
+Thank you.
+
+Christopher Heredia Lozada
+59 minutos 59 segundos59:59
+Christopher Heredia Lozada 59 minutos 59 segundos
+Había la opción de agregar agregar capacitaciones.
+MM
+Martin Montero
+1 hora1:00:00
+Martin Montero 1 hora
+Thank you.
+RF
+Richard Fernández
+1 hora1:00:00
+Richard Fernández 1 hora
+sí.
+MM
+Martin Montero
+1 hora 4 segundos1:00:04
+Martin Montero 1 hora 4 segundos
+Pero te voy a gustar.
+RF
+Richard Fernández
+1 hora 5 segundos1:00:05
+Richard Fernández 1 hora 5 segundos
+Bueno, es la evaluación de competencias aquí.
+
+Christopher Heredia Lozada
+1 hora 5 segundos1:00:05
+Christopher Heredia Lozada 1 hora 5 segundos
+Are you?
+RF
+Richard Fernández
+1 hora 9 segundos1:00:09
+Richard Fernández 1 hora 9 segundos
+Población de funciones.
+MM
+Martin Montero
+1 hora 10 segundos1:00:10
+Martin Montero 1 hora 10 segundos
+O.
+J
+JOHN FREDDY PACHECO POZO
+1 hora 11 segundos1:00:11
+JOHN FREDDY PACHECO POZO 1 hora 11 segundos
+Claro, como bueno, no sé, no, yo diría como un tema de sustentar porque es un cuatro, ¿no? Y ya de primera mano poder tener un sustento.
+
+Christopher Heredia Lozada
+1 hora 11 segundos1:00:11
+Christopher Heredia Lozada 1 hora 11 segundos
+No.
+MM
+Martin Montero
+1 hora 12 segundos1:00:12
+Martin Montero 1 hora 12 segundos
+Singh Christopher Time.
+Martin Montero 1 hora 16 segundos
+Good.
+
+Christopher Heredia Lozada
+1 hora 22 segundos1:00:22
+Christopher Heredia Lozada 1 hora 22 segundos
+Okay.
+RF
+Richard Fernández
+1 hora 22 segundos1:00:22
+Richard Fernández 1 hora 22 segundos
+¿Ya hay en competencia en donde sea, no?
+J
+JOHN FREDDY PACHECO POZO
+1 hora 23 segundos1:00:23
+JOHN FREDDY PACHECO POZO 1 hora 23 segundos
+No sé qué dice el equipo ahí también que lo considere.
+
+Christopher Heredia Lozada
+1 hora 28 segundos1:00:28
+Christopher Heredia Lozada 1 hora 28 segundos
+Comentario.
+MM
+Martin Montero
+1 hora 29 segundos1:00:29
+Martin Montero 1 hora 29 segundos
+I.
+RF
+Richard Fernández
+1 hora 29 segundos1:00:29
+Richard Fernández 1 hora 29 segundos
+Anais.
+MM
+Martin Montero
+1 hora 30 segundos1:00:30
+Martin Montero 1 hora 30 segundos
+Read it.
+A
+Anais del Pilar Mendoza Cordova
+1 hora 32 segundos1:00:32
+Anais del Pilar Mendoza Cordova 1 hora 32 segundos
+Yo tengo una consulta, ¿puedes por favor ubicar con tu mouse cuando presionas básico que dice?
+Anais del Pilar Mendoza Cordova 1 hora 40 segundos
+Dice nivel esperado en técnico, operativo y auxiliar. o K Ari, eso era lo que te decía que debería decir, o sea, qué significa estar en básico más que el nivel que es de manera interna. No, eso es interno, exacto.
+MM
+Martin Montero
+1 hora 41 segundos1:00:41
+Martin Montero 1 hora 41 segundos
+Cuatro.
+
+Christopher Heredia Lozada
+1 hora 54 segundos1:00:54
+Christopher Heredia Lozada 1 hora 54 segundos
+Esperado.
+A
+Ariadna Victoria Ramos Garcia
+1 hora 56 segundos1:00:56
+Ariadna Victoria Ramos Garcia 1 hora 56 segundos
+Claro, la definición, la definición de cada nivel.
+
+Christopher Heredia Lozada
+1 hora 56 segundos1:00:56
+Christopher Heredia Lozada 1 hora 56 segundos
+Back.
+Christopher Heredia Lozada 1 hora 1 minuto
+Cambiarlo por la definición, no ya.
+A
+Ariadna Victoria Ramos Garcia
+1 hora 1 minuto 2 segundos1:01:02
+Ariadna Victoria Ramos Garcia 1 hora 1 minuto 2 segundos
+Sí, porque.
+A
+Anais del Pilar Mendoza Cordova
+1 hora 1 minuto 2 segundos1:01:02
+Anais del Pilar Mendoza Cordova 1 hora 1 minuto 2 segundos
+Sí, porque es en eso de que dice técnico operativo, eso es interno para nosotros.
+MM
+Martin Montero
+1 hora 1 minuto 4 segundos1:01:04
+Martin Montero 1 hora 1 minuto 4 segundos
+Per.
+
+Christopher Heredia Lozada
+1 hora 1 minuto 8 segundos1:01:08
+Christopher Heredia Lozada 1 hora 1 minuto 8 segundos
+Ya perfecto, está bien.
+RF
+Richard Fernández
+1 hora 1 minuto 10 segundos1:01:10
+Richard Fernández 1 hora 1 minuto 10 segundos
+Yeah.
+A
+Anais del Pilar Mendoza Cordova
+1 hora 1 minuto 11 segundos1:01:11
+Anais del Pilar Mendoza Cordova 1 hora 1 minuto 11 segundos
+Ok, ok, está bien.
+RF
+Richard Fernández
+1 hora 1 minuto 15 segundos1:01:15
+Richard Fernández 1 hora 1 minuto 15 segundos
+Yep.
+Richard Fernández 1 hora 1 minuto 19 segundos
+Sí, ya entonces continuamos, lo vamos a enviar evaluación, vamos a enviar y ya quedaría Juan Carlos con sus evaluaciones de funciones y de competencias completadas. No, si queremos visualizar lo que es el resultado, nos vamos aquí a reportes en su reporte inmediato.
+Martin Montero
+1 hora 1 minuto 25 segundos1:01:25
+Martin Montero 1 hora 1 minuto 25 segundos
+Thank you.
+Martin Montero 1 hora 1 minuto 26 segundos
+****!
+Martin Montero 1 hora 1 minuto 28 segundos
+Google.
+Martin Montero 1 hora 1 minuto 30 segundos
+No.
+Martin Montero 1 hora 1 minuto 38 segundos
+A.
+RF
+Richard Fernández
+1 hora 1 minuto 39 segundos1:01:39
+Richard Fernández 1 hora 1 minuto 39 segundos
+Aquí no va a arrojar lo que es de Juan Carlos, no podemos ver su cuadrante donde se encuentra en B 9 en este caso, y también podemos ver su formato PDF del colaborador Juan Carlos.
+MM
+Martin Montero
+1 hora 1 minuto 42 segundos1:01:42
+Martin Montero 1 hora 1 minuto 42 segundos
+E.
+Martin Montero 1 hora 1 minuto 44 segundos
+No.
+RF
+Richard Fernández
+1 hora 1 minuto 52 segundos1:01:52
+Richard Fernández 1 hora 1 minuto 52 segundos
+Correcto, cuando ahí nos va a dar el detalle los cuadrantes y en dónde está ubicado su cuadrante, el colaborador.
+Richard Fernández 1 hora 2 minutos 3 segundos
+Luego continuamos con la parte del feedback, que esta parte del feedback ya lo tiene lo que es aquí el jefe. En este caso estoy con Cynthia, nos dirigimos a proceso de feedback y ya no va a aparecer lo que es el inicio, ¿no? Y el listado de los colaboradores. También tenemos los indicadores.
+MM
+Martin Montero
+1 hora 2 minutos 12 segundos1:02:12
+Martin Montero 1 hora 2 minutos 12 segundos
+A.
+RF
+Richard Fernández
+1 hora 2 minutos 23 segundos1:02:23
+Richard Fernández 1 hora 2 minutos 23 segundos
+Que ya hay feedback programados, que son 2, pero todavía están sin registrar el que de Juan Carlos. No hay 2 completados también que ya podemos ver que el Estado está con lectura confirmada, que están al 100% pendientes por jefe, todavía aún no, porque no, ni siquiera lo registran como borrador.
+MM
+Martin Montero
+1 hora 2 minutos 25 segundos1:02:25
+Martin Montero 1 hora 2 minutos 25 segundos
+Thank you.
+RF
+Richard Fernández
+1 hora 2 minutos 42 segundos1:02:42
+Richard Fernández 1 hora 2 minutos 42 segundos
+Y las preguntas activas del feedback, que son 2, una abierta y una cerrada, que está en la configuración de feedback que ya habíamos mostrado. También si podemos registrar un feedback, lo hacemos desde aquí o también nos nos da este listado, no donde qué usuario está pendiente de su feedback. En este caso le vamos a dar a registrar.
+Richard Fernández 1 hora 3 minutos 2 segundos
+La parte del feedback, aquí es donde nos va a aparecer toda la información del registro, que en este caso se encuentra en el estado de borrador. Nos aparece la fecha enviado al colaborador y visto por el colaborador.
+Richard Fernández 1 hora 3 minutos 15 segundos
+La información aquí es muy importante que va a haber del colaborador, que en este caso es de Cherom Moscol Juan Carlos, que acá nos aparece su puesto, su documento, el puesto que nos que tiene el área que pertenece, quién es su líder, que en este caso es su jefa, que es Cynthia, en qué periodo estamos y la resultado de la evaluación, en qué cuadrantes está, no que en este caso es de líder futuro.
+MM
+Martin Montero
+1 hora 3 minutos 28 segundos1:03:28
+Martin Montero 1 hora 3 minutos 28 segundos
+6 y.
+RF
+Richard Fernández
+1 hora 3 minutos 38 segundos1:03:38
+Richard Fernández 1 hora 3 minutos 38 segundos
+Aquí donde habíamos mencionado, ya que bueno, Christopher mencionó sobre la fecha sobre los campos fijos, no son dinámicos los de parte de acá, que en este caso son la fecha de reunión, que por default se va a ingresar la fecha del día de hoy, no, y aquí es para ingresar la fecha de la reunión.
+Richard Fernández 1 hora 3 minutos 55 segundos
+Y estos son las preguntas donde habíamos configurado en el periodo, que en este caso son preguntas del feedback donde estábamos ingresados. Si volvemos a la página anterior, en la parte de configuración, en la parte de pregunta de feedback, tenemos aquí habíamos ingresado estos 2 del periodo, ¿no? Y nos volvemos nuevamente a la al proceso feedback.
+Christopher Heredia Lozada
+1 hora 3 minutos 56 segundos1:03:56
+Christopher Heredia Lozada 1 hora 3 minutos 56 segundos
+De seguimiento.
+MM
+Martin Montero
+1 hora 4 minutos 17 segundos1:04:17
+Martin Montero 1 hora 4 minutos 17 segundos
+Sí.
+RF
+Richard Fernández
+1 hora 4 minutos 17 segundos1:04:17
+Richard Fernández 1 hora 4 minutos 17 segundos
+Podemos ver de que está configurado estas 2 preguntas, no también.
+MM
+Martin Montero
+1 hora 4 minutos 22 segundos1:04:22
+Martin Montero 1 hora 4 minutos 22 segundos
+Y.
+RF
+Richard Fernández
+1 hora 4 minutos 22 segundos1:04:22
+Richard Fernández 1 hora 4 minutos 22 segundos
+Podemos guardar como borrador, también podemos enviar al colaborador y también podemos ir llenando, ¿no? O también podemos darle eliminar el borrador. Aquí tenemos un estado de notificaciones. ¿A qué nos referimos con esto? Es el feedback enviado por el colaborador que cuando ya el jefe lo envía.
+MM
+Martin Montero
+1 hora 4 minutos 34 segundos1:04:34
+Martin Montero 1 hora 4 minutos 34 segundos
+What?
+Martin Montero 1 hora 4 minutos 38 segundos
+Dad.
+RF
+Richard Fernández
+1 hora 4 minutos 41 segundos1:04:41
+Richard Fernández 1 hora 4 minutos 41 segundos
+Ya se tiene esto con un check y no está pendiente, como están podemos ver acá. También se le notifica por correo y cuando ya se le notifica por correo y el usuario ingresa a ver el feedback, se va a marcar. No aquí como ya está visto por el color, como acá ahorita está pendiente y su configuración de lectura.
+MM
+Martin Montero
+1 hora 4 minutos 41 segundos1:04:41
+Martin Montero 1 hora 4 minutos 41 segundos
+Y.
+Martin Montero 1 hora 4 minutos 43 segundos
+Sí.
+Martin Montero 1 hora 4 minutos 46 segundos
+Yeah.
+Martin Montero 1 hora 5 minutos 1 segundo
+A.
+RF
+Richard Fernández
+1 hora 5 minutos 2 segundos1:05:02
+Richard Fernández 1 hora 5 minutos 2 segundos
+Que tanto es un visto y también es configuración de lectura del colaborador. Vamos a ingresar, por ejemplo, a ver.
+Richard Fernández 1 hora 5 minutos 10 segundos
+Tenemos por aquí una ya ingresado de feedback, cómo lo cómo se va a ver un.
+Richard Fernández 1 hora 5 minutos 16 segundos
+Un feedback ya ingresado en este caso es Henry, vamos a ingresar con el de Marlon a ver.
+Richard Fernández 1 hora 5 minutos 23 segundos
+Tenemos, por ejemplo, acá vamos a copiar esto para ingresarlo, describa los principales acuerdos. Tenemos un espacio de 1000 caracteres para poder ingresar de manera rápida. He copiado, pero no alargar mucho durante el feedback se reconoció el alto nivel, desempeño, colaboradores, de cada su compromiso, responsabilidad y calidad en cumplimiento de sus actividades. no?
+Richard Fernández 1 hora 5 minutos 45 segundos
+¿Y pueden ir agregando su demás texto, no la que para que puedan ir detallando poco a poco de sobre esta pregunta de fitback, no? ¿Qué acciones de desarrollo se acordaron con el colaborador? Acá puede decir capacitaciones técnicas, taller de habilitaciones. Ahora me dirá cómo configuro esta parte en la parte de aquí, no donde tenemos esta parte que es.
+Richard Fernández 1 hora 6 minutos 5 segundos
+De la del catálogo de preguntas del feedback también podemos configurarlo, ¿no?
+Richard Fernández 1 hora 6 minutos 11 segundos
+En este caso es ya es esto, qué acciones podemos hacer las opciones múltiples y aquí lo podemos ingresar las opciones, no capacitación técnica, talleres de blandas. Es lo mismo de que estamos viendo aquí. Como pueden ver, no podemos guardarlo como borrador, como obtener un avance y no queremos enviarlo aún al colaborador y tener como que.
+Richard Fernández 1 hora 6 minutos 31 segundos
+El avance, un 2150 y cuando ya esté todo terminado lo puede enviar al colaborador. No le vamos a dar guardar como colaborador y ya se se queda guardado, ¿no? Y podemos ver aquí en el listado.
+MM
+Martin Montero
+1 hora 6 minutos 33 segundos1:06:33
+Martin Montero 1 hora 6 minutos 33 segundos
+Sí.
+RF
+Richard Fernández
+1 hora 6 minutos 45 segundos1:06:45
+Richard Fernández 1 hora 6 minutos 45 segundos
+Ya está como estado borrador y no está como que pendiente. Aún no podemos enviarlo también al colaborador, le enviamos, recibir a un acá nos avisa no enviar el feedback y recibir un correo en este caso que es Juan Carlos, ¿no?
+MM
+Martin Montero
+1 hora 6 minutos 53 segundos1:06:53
+Martin Montero 1 hora 6 minutos 53 segundos
+Hello.
+RF
+Richard Fernández
+1 hora 7 minutos 1 segundo1:07:01
+Richard Fernández 1 hora 7 minutos 1 segundo
+Le damos y enviar y ya está enviado al colaborador. El modelo de que le va a llegar al correo al colaborador es el siguiente.
+Richard Fernández 1 hora 7 minutos 12 segundos
+Está aquí, por ejemplo, tienes en este caso, bueno, lees de Marlon, vas a decir el feedback, el periodo, el año que tienes un feedback disponible, estimado en este caso sería Juan Carlos, que ya su líder ya ingresó lo que es el feedback de la reunión, no que es la reunión, el seguimiento y confirmación del lector.
+Richard Fernández 1 hora 7 minutos 32 segundos
+Más o menos así es el formato de que le va a llegar al usuario, no cuando ya el líder complete su feedback. Luego tenemos cómo es que lo va a visualizar el usuario, el feedback, no, en este caso, por ejemplo, voy a ingresar con estoy con el usuario de Henry, que cómo es que lo va a visualizar esto. Él va a tener en este caso Henry se le asignó lo que también es de talento humano.
+Richard Fernández 1 hora 7 minutos 55 segundos
+Pero es un usuario.
+Richard Fernández 1 hora 7 minutos 57 segundos
+Es y va a ingresar que en este caso que Marlon va a ingresar o Juan Carlos va a ingresar. Le va a aparecer esto no que es feedback por periodo, le va a aparecer en lo que es del año, la lectura confirmada que bueno, ya lo confirmó lo que es el líder, la reunión y va a poder ver no los resultados. En este caso voy a ingresar a ver con Juan Carlos para poder ver cómo es el proceso, no porque ahí está un feedback ya con.
+Richard Fernández 1 hora 8 minutos 21 segundos
+Con confirmación de lectura, voy a ingresar con Juan Carlos.
+Richard Fernández 1 hora 8 minutos 28 segundos
+Carrochero porque es.
+Richard Fernández 1 hora 8 minutos 32 segundos
+Cero, es que.
+Richard Fernández 1 hora 8 minutos 35 segundos
+Carlos Juan.com.
+Richard Fernández 1 hora 8 minutos 42 segundos
+Ya, a ver, espérame.
+
+Christopher Heredia Lozada
+1 hora 8 minutos 42 segundos1:08:42
+Christopher Heredia Lozada 1 hora 8 minutos 42 segundos
+¿Juan Carlos, cuál es tu usuario?
+RF
+Richard Fernández
+1 hora 8 minutos 44 segundos1:08:44
+Richard Fernández 1 hora 8 minutos 44 segundos
+¿Cuál es tu usuario Juan Carlos?
+J
+JUAN CARLOS CHERO MOSCOL
+1 hora 8 minutos 49 segundos1:08:49
+JUAN CARLOS CHERO MOSCOL 1 hora 8 minutos 49 segundos
+Con.
+Christopher Heredia Lozada
+1 hora 8 minutos 51 segundos1:08:51
+Christopher Heredia Lozada 1 hora 8 minutos 51 segundos
+Juan punto cero.
+J
+JUAN CARLOS CHERO MOSCOL
+1 hora 8 minutos 52 segundos1:08:52
+JUAN CARLOS CHERO MOSCOL 1 hora 8 minutos 52 segundos
+Sí.
+RF
+Richard Fernández
+1 hora 8 minutos 53 segundos1:08:53
+Richard Fernández 1 hora 8 minutos 53 segundos
+Okay.
+
+Christopher Heredia Lozada
+1 hora 8 minutos 53 segundos1:08:53
+Christopher Heredia Lozada 1 hora 8 minutos 53 segundos
+Yeah.
+RF
+Richard Fernández
+1 hora 8 minutos 56 segundos1:08:56
+Richard Fernández 1 hora 8 minutos 56 segundos
+No deja ingresar aún.
+Richard Fernández 1 hora 8 minutos 59 segundos
+A ver un momento, quiero configurarlo a ver para que lo deje ingresar.
+J
+JUAN CARLOS CHERO MOSCOL
+1 hora 9 minutos 3 segundos1:09:03
+JUAN CARLOS CHERO MOSCOL 1 hora 9 minutos 3 segundos
+Mhm.
+
+Christopher Heredia Lozada
+1 hora 9 minutos 7 segundos1:09:07
+Christopher Heredia Lozada 1 hora 9 minutos 7 segundos
+¿Hasta ahí cómo vamos, qué les está apareciendo la plataforma?
+MM
+Martin Montero
+1 hora 9 minutos 14 segundos1:09:14
+Martin Montero 1 hora 9 minutos 14 segundos
+No está bastante bien a lo que estamos solamente buscando este y no con buenas expectativas. Ya de hecho, cuando carguemos alguna data e información podremos validar bien este su idoneidad, pero para mí está acorde a lo que estábamos necesitando, sí.
+Martin Montero 1 hora 9 minutos 34 segundos
+Sí.
+
+Christopher Heredia Lozada
+1 hora 9 minutos 36 segundos1:09:36
+Christopher Heredia Lozada 1 hora 9 minutos 36 segundos
+Perfecto, gracias Martín por el comentario. Ahí nada más aprovechar mientras este a Richard continúa viendo la habilitación, este coordinar sobre todo fechas para el tema de la entrega de la tabla, no este, que es un punto que tenemos pendiente no para poder este sincronizar la información con el Sexfactor.
+MM
+Martin Montero
+1 hora 9 minutos 55 segundos1:09:55
+Martin Montero 1 hora 9 minutos 55 segundos
+Thank you.
+
+Christopher Heredia Lozada
+1 hora 10 minutos1:10:00
+Christopher Heredia Lozada 1 hora 10 minutos
+No sé si es que tendríamos alguna fecha tentativa para eso.
+J
+JUAN CARLOS CHERO MOSCOL
+1 hora 10 minutos 6 segundos1:10:06
+JUAN CARLOS CHERO MOSCOL 1 hora 10 minutos 6 segundos
+Ay, Christopher podría ser ya la próxima semana porque justamente el ticket está creado. Hay que esperar respuesta de del consultor es ax el factor.
+RF
+Richard Fernández
+1 hora 10 minutos 7 segundos1:10:07
+Richard Fernández 1 hora 10 minutos 7 segundos
+No.
+
+Christopher Heredia Lozada
+1 hora 10 minutos 12 segundos1:10:12
+Christopher Heredia Lozada 1 hora 10 minutos 12 segundos
+No.
+Christopher Heredia Lozada 1 hora 10 minutos 17 segundos
+Yeah.
+J
+JUAN CARLOS CHERO MOSCOL
+1 hora 10 minutos 17 segundos1:10:17
+JUAN CARLOS CHERO MOSCOL 1 hora 10 minutos 17 segundos
+Yo creería que así a máximo máximo el miércoles podría ser.
+
+Christopher Heredia Lozada
+1 hora 10 minutos 22 segundos1:10:22
+Christopher Heredia Lozada 1 hora 10 minutos 22 segundos
+Miércoles 21.
+J
+JUAN CARLOS CHERO MOSCOL
+1 hora 10 minutos 24 segundos1:10:24
+JUAN CARLOS CHERO MOSCOL 1 hora 10 minutos 24 segundos
+Sí, pero tengo la estructura, o sea, igual te puedo pasar la estructura.
+
+Christopher Heredia Lozada
+1 hora 10 minutos 28 segundos1:10:28
+Christopher Heredia Lozada 1 hora 10 minutos 28 segundos
+Ya genial con eso para poder visualizar toda esa información ya actualizada, sí, y por el otro lado, como para apoyarles también, este disculpa ahí Richard, este para poder apoyarles con la carga de la información inicial, este también necesitamos ya que todos los.
+RF
+Richard Fernández
+1 hora 10 minutos 31 segundos1:10:31
+Richard Fernández 1 hora 10 minutos 31 segundos
+Equi.
+J
+JUAN CARLOS CHERO MOSCOL
+1 hora 10 minutos 32 segundos1:10:32
+JUAN CARLOS CHERO MOSCOL 1 hora 10 minutos 32 segundos
+Ajá, sí.
+RF
+Richard Fernández
+1 hora 10 minutos 35 segundos1:10:35
+Richard Fernández 1 hora 10 minutos 35 segundos
+Ya.
+
+Christopher Heredia Lozada
+1 hora 10 minutos 46 segundos1:10:46
+Christopher Heredia Lozada 1 hora 10 minutos 46 segundos
+Todas las funciones, todas las competencias de todos los puestos ya estén trabajadas. Te quería coordinar también más o menos las fechas como para tenerlo nosotros este ahí como un pendiente y podamos realizarlo, no para programarlo.
+Christopher Heredia Lozada 1 hora 11 minutos 40 segundos
+Igual, este bueno, si es que de repente van a demorar con eso, tenemos también la opción de carga masiva por Excel, no como les habíamos mostrado este y bueno, solamente sería cuestión de tener la base de datos previa. que.
+Christopher Heredia Lozada 1 hora 12 minutos
+Que de hecho ya está cargada como para ir avanzando también de repente con algunas pruebas de lo ya avanzado que podría ser la próxima semana. no? Entonces quería coordinar más o menos hechas como para de repente no ir de este a la última semana del proyecto este con toda la carga, sino ya ir haciéndola.
+Christopher Heredia Lozada 1 hora 12 minutos 21 segundos
+¿Este previamente y poder ir ajustando también en beneficio de Olympic, no?
+Christopher Heredia Lozada 1 hora 12 minutos 28 segundos
+No sé si les parece bien.
+J
+JUAN CARLOS CHERO MOSCOL
+1 hora 12 minutos 35 segundos1:12:35
+JUAN CARLOS CHERO MOSCOL 1 hora 12 minutos 35 segundos
+Sí, estaría bien Christopher.
+
+Christopher Heredia Lozada
+1 hora 12 minutos 37 segundos1:12:37
+Christopher Heredia Lozada 1 hora 12 minutos 37 segundos
+Ya perfecto, Juan Carlos.
+J
+JUAN CARLOS CHERO MOSCOL
+1 hora 12 minutos 38 segundos1:12:38
+JUAN CARLOS CHERO MOSCOL 1 hora 12 minutos 38 segundos
+Y lo vamos coordinando en el grupo de WhatsApp que tenemos.
+
+Christopher Heredia Lozada
+1 hora 12 minutos 42 segundos1:12:42
+Christopher Heredia Lozada 1 hora 12 minutos 42 segundos
+Ya, genial, está bien, perfecto.
+JUAN CARLOS CHERO MOSCOL
+1 hora 12 minutos 43 segundos1:12:43
+JUAN CARLOS CHERO MOSCOL 1 hora 12 minutos 43 segundos
+Mhm.
+
+Christopher Heredia Lozada
+1 hora 12 minutos 45 segundos1:12:45
+Christopher Heredia Lozada 1 hora 12 minutos 45 segundos
+O K Richard, entonces a ver, seguimos por favor.
+RF
+Richard Fernández
+1 hora 12 minutos 49 segundos1:12:49
+Richard Fernández 1 hora 12 minutos 49 segundos
+Ya continuando con el usuario de Juan, va a solamente va a tener esta opción de mi feedback y va a poder ver no lo que se registrado por Cynthia. Ingresamos acá, le va a dar la visualización, ya está visto por el colaborador, ya se realizó el estado también, y también una confirmación de lectura. no? Esta confirmación de lectura también puede agregar un comentario para su líder del feedback no realizado.
+Richard Fernández 1 hora 13 minutos 13 segundos
+Puede contestar en ese en esa misma plataforma. Es opcional el comentario. No sé qué les parece si lo dejamos opcional o le dejamos un comentario obligatorio. No, si es obligatorio nos indican no también como para tenerlo mapeado y configurarlo.
+Richard Fernández 1 hora 13 minutos 35 segundos
+Si no, en todo caso, lo dejaremos así nomás que de manera por default opcional, ¿no?
+
+Christopher Heredia Lozada
+1 hora 13 minutos 43 segundos1:13:43
+Christopher Heredia Lozada 1 hora 13 minutos 43 segundos
+Y confirmemos la lectura.
+A
+Ariadna Victoria Ramos Garcia
+1 hora 13 minutos 43 segundos1:13:43
+Ariadna Victoria Ramos Garcia 1 hora 13 minutos 43 segundos
+Sí, eso es lo que va a visualizar.
+MM
+Martin Montero
+1 hora 13 minutos 44 segundos1:13:44
+Martin Montero 1 hora 13 minutos 44 segundos
+No, opcional.
+A
+Ariadna Victoria Ramos Garcia
+1 hora 13 minutos 45 segundos1:13:45
+Ariadna Victoria Ramos Garcia 1 hora 13 minutos 45 segundos
+Eso es lo que va a visualizar el colaborador, ¿no?
+MM
+Martin Montero
+1 hora 13 minutos 46 segundos1:13:46
+Martin Montero 1 hora 13 minutos 46 segundos
+Así lo voy a visualizar.
+Martin Montero 1 hora 13 minutos 51 segundos
+Sí, deja el comentario abierto del líder.
+RF
+Richard Fernández
+1 hora 13 minutos 51 segundos1:13:51
+Richard Fernández 1 hora 13 minutos 51 segundos
+Disculpa.
+Richard Fernández 1 hora 13 minutos 53 segundos
+Yeah.
+Richard Fernández 1 hora 13 minutos 55 segundos
+Ya genial, entonces lo dejamos así comentario abierto.
+MM
+Martin Montero
+1 hora 13 minutos 56 segundos1:13:56
+Martin Montero 1 hora 13 minutos 56 segundos
+Sí.
+RF
+Richard Fernández
+1 hora 13 minutos 59 segundos1:13:59
+Richard Fernández 1 hora 13 minutos 59 segundos
+Le damos confirmar lectura, tu libro de edad que ya revisaste si el feedback nos nos comenta aquí la validación, la información del modal del SWAL. Le damos sí confirmar y ya está confirmado la lectura de feedback. Ahora ingresamos con lo que es Cynthia, vamos a proceso de feedback y ya pueden ver de que ya se cambió su estado, no que ya está confirmado.
+Richard Fernández 1 hora 14 minutos 21 segundos
+Y ya está en finalizado, se podría decir, no con la confirmación de lectura y ya están todos los estados, ya pasaron todos los estados y ya está el día. Ahora continuamos con la parte del PDI que el PDI puede ingresar a lo que es el Cynthia, que es la el líder, no el.
+Richard Fernández 1 hora 14 minutos 40 segundos
+En este, En este caso, en este caso, no que de Juan Carlos es la misma casuística. Tenemos el plan de desarrollo individual, tenemos los PDI activos, colaboradores elegibles con seguimiento, cumplimiento promedio. ¿Aún por qué no se arroja a PDI activo cero? Porque aún está en revisión de talento humano, no está.
+Richard Fernández 1 hora 15 minutos 2 segundos
+Activo todavía ese PDI está como que en la parte de aprobación vamos a ingresar con Juan Carlos, por ejemplo, para poder ingresar en su plan, se podría decir o bueno, en este caso el líder que es Cintia, le damos registrar. Nos va a aparecer un listado de colaboradores donde va a aparecer el nombre, su código de identificación, que en este caso su DNI.
+Richard Fernández 1 hora 15 minutos 23 segundos
+El puesto o área que pertenece, su líder, el resultado de cada de cada usuario, que es muy importante, visualizarlo aquí el estado del PDIY si tuvo un avance, no, y sus acciones que después podemos abrir o podemos registrar, no. En este caso, por ejemplo, podemos registrar, vamos a darle registrar en para ver cómo es que se inicia el PDI. No tenemos el peso total del PDI.
+Richard Fernández 1 hora 15 minutos 47 segundos
+Tenemos lo que es el estado general del PDI, tenemos 2 aprobaciones que de tanto como colaborador y tanto como la aprobación del líder. Ahorita se encuentra en borrador, tenemos la información del colaborador que está el documento, el periodo que es muy importante, su área y quién es su líder, no, y su resultado de la evaluación, que en este caso es del resultado del nightbox, no, que en este caso está en el B9.
+Richard Fernández 1 hora 16 minutos 11 segundos
+Acá está el 70% de experiencia. También se agregó lo que es el la descripción, su peso, que esta parte de esta parte es configurable. Como ya le había mencionado anteriormente, como pasé a recordar, es en la parte de aquí configuración del PDI, nos regimos en la parte de abajo y esta parte es donde podemos configurar. No es una forma que esté estática, sino que es de manera escalable para que ustedes lo configuren en cierto periodo.
+Richard Fernández 1 hora 16 minutos 34 segundos
+No.
+Richard Fernández 1 hora 16 minutos 36 segundos
+Seguimos en esa parte de volvemos aquí, podemos ver que ya está todo configurado, solamente quedaría lo que es agregar las actividades, la exposición, las capacitaciones técnicas. Por cada uno de ellas podemos agregar, podemos agregar una competencia, el peso, la fecha de cumplimiento. ¿En qué estado se encuentra? Se inicia en un estado de planificado.
+Christopher Heredia Lozada
+1 hora 16 minutos 57 segundos1:16:57
+Christopher Heredia Lozada 1 hora 16 minutos 57 segundos
+Sí, está ahí.
+RF
+Richard Fernández
+1 hora 16 minutos 57 segundos1:16:57
+Richard Fernández 1 hora 16 minutos 57 segundos
+Estamos en estado de planificación.
+Richard Fernández 1 hora 17 minutos
+Sí.
+
+Christopher Heredia Lozada
+1 hora 17 minutos1:17:00
+Christopher Heredia Lozada 1 hora 17 minutos
+Richard, un ratito, disculpa, ¿puedes abrir el Excel que nos compartieron con respecto al PDI?
+RF
+Richard Fernández
+1 hora 17 minutos 7 segundos1:17:07
+Richard Fernández 1 hora 17 minutos 7 segundos
+Sí, María de la barra.
+
+Christopher Heredia Lozada
+1 hora 17 minutos 9 segundos1:17:09
+Christopher Heredia Lozada 1 hora 17 minutos 9 segundos
+Sí, ahí solamente queríamos hacer una consulta este en el Excel. Nosotros, por ejemplo, para PDI, tenemos este formato, no donde en 70% de experiencia, no este ahí solamente está el lineamiento que nos dice, pues qué significa la experiencia, pero luego tenemos también este las actividades. no?
+Christopher Heredia Lozada 1 hora 17 minutos 31 segundos
+Actividades, fórmula, indicador, peso y cumplimiento, no entonces, pero nosotros hemos agregado un campo más que es competencia, no. O sea, si es esta actividad o estas actividades que están relacionadas a una competencia en específico, desean que siga así la forma.
+Christopher Heredia Lozada 1 hora 17 minutos 51 segundos
+O quitamos de repente lo que es la competencia. A ver, a Richard, un ratito, primero concentrémonos en las actividades a la derecha, no Richard, te quedas en una pantallita ya ahí, perfecto. O sea, tenemos la actividad, tenemos la fórmula indicador.
+Christopher Heredia Lozada 1 hora 18 minutos 11 segundos
+Tenemos el peso y la fecha de cumplimiento, esos cuatro campos, no, esos mismos cuatro campos también tenemos en la pantalla este del sistema. Ahora puede regresar al sistema ya de acuerdo entonces, pero adicionalmente a esos cuatro campos que está el peso, la fecha de cumplimiento, la actividad y el indicador.
+Christopher Heredia Lozada 1 hora 18 minutos 31 segundos
+Tenemos 1/5 campo que es la competencia a desarrollar. ¿Este ¿Les parece bien que vaya a esa competencia o la quitamos y la dejamos conforme está el Excel?
+A
+Ariadna Victoria Ramos Garcia
+1 hora 18 minutos 56 segundos1:18:56
+Ariadna Victoria Ramos Garcia 1 hora 18 minutos 56 segundos
+Mira, actualmente no la no la tenemos, solo tú lo estás mirando. Sería interesante tener ese historial, no en función a las 5:00 competencias que vamos a manejar. No sé qué opina Martín Renzo.
+Ariadna Victoria Ramos Garcia 1 hora 19 minutos 16 segundos
+¿Porque qué pasa si ocupabas, no sé, en algún una actividad?
+MM
+Martin Montero
+1 hora 19 minutos 17 segundos1:19:17
+Martin Montero 1 hora 19 minutos 17 segundos
+Claro.
+Martin Montero 1 hora 19 minutos 20 segundos
+Momento, habríamos para.
+Martin Montero 1 hora 19 minutos 23 segundos
+Confiamos a operario.
+Martin Montero 1 hora 19 minutos 27 segundos
+¿No te serviría ahí?
+A
+Ariadna Victoria Ramos Garcia
+1 hora 19 minutos 27 segundos1:19:27
+Ariadna Victoria Ramos Garcia 1 hora 19 minutos 27 segundos
+Uh-huh.
+R
+Renzo Francisco Morey Requejo
+1 hora 19 minutos 28 segundos1:19:28
+Renzo Francisco Morey Requejo 1 hora 19 minutos 28 segundos
+Sí.
+Renzo Francisco Morey Requejo 1 hora 19 minutos 30 segundos
+O.
+A
+Ariadna Victoria Ramos Garcia
+1 hora 19 minutos 30 segundos1:19:30
+Ariadna Victoria Ramos Garcia 1 hora 19 minutos 30 segundos
+Sí, porque las competencias se van a evaluar a todo nivel.
+Ariadna Victoria Ramos Garcia 1 hora 19 minutos 37 segundos
+Que tu mínimo esperado sea para el operario básico.
+Ariadna Victoria Ramos Garcia 1 hora 19 minutos 43 segundos
+¿Es diferente, no?
+MM
+Martin Montero
+1 hora 19 minutos 45 segundos1:19:45
+Martin Montero 1 hora 19 minutos 45 segundos
+Sí, es la mantención, no sé, sí.
+A
+Ariadna Victoria Ramos Garcia
+1 hora 19 minutos 47 segundos1:19:47
+Ariadna Victoria Ramos Garcia 1 hora 19 minutos 47 segundos
+Two.
+Ariadna Victoria Ramos Garcia 1 hora 19 minutos 48 segundos
+Yo creo que podríamos dejarlo.
+MM
+Martin Montero
+1 hora 19 minutos 50 segundos1:19:50
+Martin Montero 1 hora 19 minutos 50 segundos
+Sí, déjamelo ahí.
+
+Christopher Heredia Lozada
+1 hora 19 minutos 53 segundos1:19:53
+Christopher Heredia Lozada 1 hora 19 minutos 53 segundos
+Podríamos dejarlo, pero sí, culpa, amor.
+MM
+Martin Montero
+1 hora 19 minutos 53 segundos1:19:53
+Martin Montero 1 hora 19 minutos 53 segundos
+Y web.
+Martin Montero 1 hora 19 minutos 55 segundos
+Pero condiciona la evaluación, o sea, tengo que asignarle peso, o sea, si yo le pongo cero, lo redistribuye.
+RF
+Richard Fernández
+1 hora 20 minutos 5 segundos1:20:05
+Richard Fernández 1 hora 20 minutos 5 segundos
+Claro, se puede agregar varias actividades aquí.
+Richard Fernández 1 hora 20 minutos 8 segundos
+Yo me pongo 10 años.
+Richard Fernández 1 hora 20 minutos 11 segundos
+bueno, 5 en ese caso.
+Richard Fernández 1 hora 20 minutos 14 segundos
+¿Se va este como esta parte, esta capacidad técnica vale 10%, no?
+Richard Fernández 1 hora 20 minutos 19 segundos
+Podemos agregar más actividades y completando el 10% y lo redistribuye este el peso.
+A
+Ariadna Victoria Ramos Garcia
+1 hora 20 minutos 24 segundos1:20:24
+Ariadna Victoria Ramos Garcia 1 hora 20 minutos 24 segundos
+Yo creo que se refieren a ti a la evaluación anterior de competencias. Creo que no, eso es individual, porque ¿qué pasa si no me sirve o no me suma competencia a desarrollar en la asignación de mi PDI? Lo puedo dejar inhabilitado como en otros, en otros este apartados.
+Richard Fernández
+1 hora 20 minutos 28 segundos1:20:28
+Richard Fernández 1 hora 20 minutos 28 segundos
+Oh.
+RF
+Richard Fernández
+1 hora 21 minutos 54 segundos1:21:54
+Richard Fernández 1 hora 21 minutos 54 segundos
+Sí.
+Richard Fernández 1 hora 21 minutos 56 segundos
+De Marlon para mí.
+
+Christopher Heredia Lozada
+1 hora 22 minutos 2 segundos1:22:02
+Christopher Heredia Lozada 1 hora 22 minutos 2 segundos
+Por ejemplo, lo que estábamos este preguntando ahí, Martín, este es que ustedes tienen en el Excel desde la actividad hacia la derecha, ¿no?
+Christopher Heredia Lozada 1 hora 22 minutos 17 segundos
+Eso de actividad, fórmula, indicador, peso y fecha de cumplimiento. No, eso mismo nosotros también lo tenemos en esta parte, a ver en la pantalla, no, pero hemos agregado un campo más que es competencia a desarrollar para que esté esté relacionada esa competencia a desarrollar.
+MM
+Martin Montero
+1 hora 22 minutos 18 segundos1:22:18
+Martin Montero 1 hora 22 minutos 18 segundos
+But.
+Martin Montero 1 hora 22 minutos 21 segundos
+No.
+Martin Montero 1 hora 22 minutos 24 segundos
+Mhm.
+Martin Montero 1 hora 22 minutos 28 segundos
+It.
+Martin Montero 1 hora 22 minutos 36 segundos
+Yeah.
+
+Christopher Heredia Lozada
+1 hora 22 minutos 37 segundos1:22:37
+Christopher Heredia Lozada 1 hora 22 minutos 37 segundos
+¿Desean tenerla ahí también o no? Sí, ya y que sea opcional o este, o sea, obligatoria.
+MM
+Martin Montero
+1 hora 22 minutos 39 segundos1:22:39
+Martin Montero 1 hora 22 minutos 39 segundos
+Sí, claro que sí, exacto, sí.
+Martin Montero 1 hora 22 minutos 48 segundos
+No que sea visible, está correcto, está bien.
+
+Christopher Heredia Lozada
+1 hora 22 minutos 50 segundos1:22:50
+Christopher Heredia Lozada 1 hora 22 minutos 50 segundos
+ya que esté que sea visible y siempre tienen que llenar la competencia.
+MM
+Martin Montero
+1 hora 22 minutos 51 segundos1:22:51
+Martin Montero 1 hora 22 minutos 51 segundos
+Sí.
+Martin Montero 1 hora 22 minutos 55 segundos
+Exacto.
+
+Christopher Heredia Lozada
+1 hora 22 minutos 55 segundos1:22:55
+Christopher Heredia Lozada 1 hora 22 minutos 55 segundos
+Ya correcto, correcto, está bien. Entonces este bueno, es eso es básicamente el un PDI, no este que se tiene como tal. Entonces por una fase, como le estaba comentando, es la planificación, que es prácticamente el registro, no la aprobación tanto por el.
+MM
+Martin Montero
+1 hora 23 minutos 3 segundos1:23:03
+Martin Montero 1 hora 23 minutos 3 segundos
+Yes.
+
+Christopher Heredia Lozada
+1 hora 23 minutos 15 segundos1:23:15
+Christopher Heredia Lozada 1 hora 23 minutos 15 segundos
+Colaborador como por el jefe y una vez que se tenga ya este esa fase terminada, viene ya la fase del seguimiento. No, entonces no sé si ahí Richard tienes algo para dar seguimiento.
+RF
+Richard Fernández
+1 hora 23 minutos 29 segundos1:23:29
+Richard Fernández 1 hora 23 minutos 29 segundos
+Sí, por ejemplo, acá tenemos este de Marlon.
+MM
+Martin Montero
+1 hora 23 minutos 32 segundos1:23:32
+Martin Montero 1 hora 23 minutos 32 segundos
+Ohh, but boy remember me.
+RF
+Richard Fernández
+1 hora 23 minutos 34 segundos1:23:34
+Richard Fernández 1 hora 23 minutos 34 segundos
+En este ya está pendiente de aprobación de talento humano, no a qué nos referimos con eso, que primero tiene que pasar la aprobación del colaborador que es Marlon y luego su aprobación de Cincha, no, y ahora se creía en manos de talento humano, que talento humano va a ingresar acá a la parte de PDI, que estoy ahorita con el usuario de Ariana, nos vamos a PDI, buscamos lo que es de.
+MM
+Martin Montero
+1 hora 23 minutos 37 segundos1:23:37
+Martin Montero 1 hora 23 minutos 37 segundos
+Hey.
+RF
+Richard Fernández
+1 hora 23 minutos 55 segundos1:23:55
+Richard Fernández 1 hora 23 minutos 55 segundos
+De Marlon, que sería, le damos aquí, está en pendiente de revisión del talento humano, le damos abrir, le damos revisar y aprobar plan. También tenemos la opción no solamente de aprobar, sino también la tenemos la opción de observar que nos recibimos conservar, que lo va a en un tipo rechazo, no que lo va a enviar de nuevamente la aprobación para el colaborador y para el jefe, para que lo puedan nuevamente ajustar. o.
+MM
+Martin Montero
+1 hora 24 minutos 2 segundos1:24:02
+Martin Montero 1 hora 24 minutos 2 segundos
+I don't like.
+Martin Montero 1 hora 24 minutos 10 segundos
+Hello.
+Martin Montero 1 hora 24 minutos 12 segundos
+Pero.
+Martin Montero 1 hora 24 minutos 13 segundos
+Eres un 3 por aquí.
+Martin Montero 1 hora 24 minutos 19 segundos
+E.
+RF
+Richard Fernández
+1 hora 24 minutos 20 segundos1:24:20
+Richard Fernández 1 hora 24 minutos 20 segundos
+O enviar aprobación nuevamente, no si es que tuvo una observación sobre cada cierto punto, sobre cada actividad o si necesita un reajuste, no, en este caso vamos a darle a probar para ir lo que es en cambiando el estado, no, y realizar un seguimiento, no bien cuerpo es este.
+Martin Montero
+1 hora 24 minutos 20 segundos1:24:20
+Martin Montero 1 hora 24 minutos 20 segundos
+Yeah.
+Martin Montero 1 hora 24 minutos 33 segundos
+Yeah.
+RF
+Richard Fernández
+1 hora 24 minutos 41 segundos1:24:41
+Richard Fernández 1 hora 24 minutos 41 segundos
+Ya el procedimiento, ya en este caso, por ejemplo, vamos a darle aquí con el usuario, estoy tuvieron un problema con el con los correos de configurado. Tenemos la parte de, por ejemplo, en este caso de Cynthia, no vamos a darle con el de Juan Carlos, por ejemplo, vamos a llenar de Juan Carlos.
+
+Christopher Heredia Lozada
+1 hora 24 minutos 51 segundos1:24:51
+Christopher Heredia Lozada 1 hora 24 minutos 51 segundos
+No.
+RF
+Richard Fernández
+1 hora 25 minutos 2 segundos1:25:02
+Richard Fernández 1 hora 25 minutos 2 segundos
+Vamos a abrir, por ejemplo, aquí está en pendiente, ¿no? Por ejemplo, necesitamos agregar una actividad, un peso, una fecha de cumplimiento, el indicador fórmula, la exposición y también tenemos un eliminado borrador. También tenemos lo que es guardar avances, no como un.
+MM
+Martin Montero
+1 hora 25 minutos 16 segundos1:25:16
+Martin Montero 1 hora 25 minutos 16 segundos
+No.
+Martin Montero 1 hora 25 minutos 18 segundos
+Yeah.
+Martin Montero 1 hora 25 minutos 19 segundos
+The programmer.
+Martin Montero 1 hora 25 minutos 21 segundos
+The problem.
+RF
+Richard Fernández
+1 hora 25 minutos 23 segundos1:25:23
+Richard Fernández 1 hora 25 minutos 23 segundos
+Un formato de que pueden ir cumpliendo con ciertas actividades y luego pueden ser lo que es el registro del seguimiento. Tengo aquí, creo, a ver, espérame, tengo un usuario donde ya había llenado todo, creo para mi borrador, Henry Maira, por ejemplo, Henry Maira, tenemos a esta.
+Richard Fernández 1 hora 25 minutos 44 segundos
+Se se probar ya que sería uno para realizar es entrar con Lucero de Marlon.
+Richard Fernández 1 hora 25 minutos 59 segundos
+Para ver su PDI.
+Richard Fernández 1 hora 26 minutos 2 segundos
+No.
+Richard Fernández 1 hora 26 minutos 3 segundos
+Ya somos una cerca.
+Richard Fernández 1 hora 26 minutos 9 segundos
+El presidente de Marlon, por ejemplo, ya ese de Marlon que habíamos ingresado anteriormente, ya ingresó todo lo que son sus pesos, en este caso de 70%, 20% de su peso, también su 10%. Ya se completó lo que son las competencias, las actividades, su indicador de fórmulas.
+Richard Fernández 1 hora 26 minutos 27 segundos
+Peso y acá le va a aparecer pequeños recordatorios que lo va a revisar lo que es tal en tu mano.
+Richard Fernández 1 hora 26 minutos 34 segundos
+También tenemos un historial de PDI que en esta parte es cuando recién lo crean el plan en borrador. También se puede ver plan guardado a que nos referimos cuando le mencioné la parte del botón de guardar como borrador. También se se guarda aquí quién hizo modificaciones, también quién es que ha dado el registro, no en este caso, quién lo pasó a pendiente de aprobación también es.
+Richard Fernández 1 hora 26 minutos 58 segundos
+Cynthia no, en este caso que primero hizo la aprobación Cynthia, luego lo hizo Marlon y ahorita ya quedaría por revisión lo que es de talento humano, no al momento de aprobar y cuando ya se registra el talento humano ya tendríamos la opción de poder ir cambiando los estados, no para que haya un avance.
+
+Christopher Heredia Lozada
+1 hora 27 minutos 11 segundos1:27:11
+Christopher Heredia Lozada 1 hora 27 minutos 11 segundos
+Pick up.
+Christopher Heredia Lozada 1 hora 27 minutos 20 segundos
+Sí, acá solamente confirmar no lo la pregunta que teníamos también anteriormente por parte de John, que tenemos fechas, no este esas fechas que son de cumplimiento. Entonces, en base a estas fechas de cumplimiento, es que van a recibir notificaciones de manera automática.
+Christopher Heredia Lozada 1 hora 27 minutos 42 segundos
+Este los colaboradores, ahora la consulta en que les quería hacer es que si es que esperamos que sea la fecha de cumplimiento o le avisamos una semana antes de repente, no como para que este estén avisados que se han comprometido este realizar esas actividades hasta el 15 de diciembre, por ejemplo. no.
+Christopher Heredia Lozada 1 hora 28 minutos 2 segundos
+Entonces el 7 ya les estoy enviando una alerta, una notificación, no sé si les parece bien.
+MM
+Martin Montero
+1 hora 28 minutos 6 segundos1:28:06
+Martin Montero 1 hora 28 minutos 6 segundos
+Yeah.
+Martin Montero 1 hora 28 minutos 9 segundos
+Y se puede hacer progresiva, o sea, que sea a no sé, un mes y 15 días, un mes, una semana y al día.
+
+Christopher Heredia Lozada
+1 hora 28 minutos 18 segundos1:28:18
+Christopher Heredia Lozada 1 hora 28 minutos 18 segundos
+Claro que sí, claro que sí. Entonces quedamos a un mes, una semana, este 3 días y el día o k ya.
+MM
+Martin Montero
+1 hora 28 minutos 19 segundos1:28:19
+Martin Montero 1 hora 28 minutos 19 segundos
+Entonces.
+Martin Montero 1 hora 28 minutos 24 segundos
+Y el día.
+Martin Montero 1 hora 28 minutos 26 segundos
+Y el día ya aprendí, es suficiente 3.
+
+Christopher Heredia Lozada
+1 hora 28 minutos 30 segundos1:28:30
+Christopher Heredia Lozada 1 hora 28 minutos 30 segundos
+Perfecto, y los copiados van a ser el colaborador y su jefe, correcto.
+MM
+Martin Montero
+1 hora 28 minutos 34 segundos1:28:34
+Martin Montero 1 hora 28 minutos 34 segundos
+Sí, es correcto.
+
+Christopher Heredia Lozada
+1 hora 28 minutos 35 segundos1:28:35
+Christopher Heredia Lozada 1 hora 28 minutos 35 segundos
+Yeah, yeah, better think.
+Christopher Heredia Lozada 1 hora 28 minutos 39 segundos
+Vale, jefe.
+MM
+Martin Montero
+1 hora 28 minutos 40 segundos1:28:40
+Martin Montero 1 hora 28 minutos 40 segundos
+Una pregunta, y esta es forma, digamos, este programa va a enviar un correo a un colaborador y este correo va a salir de un arroba olímpica, sí.
+
+Christopher Heredia Lozada
+1 hora 28 minutos 55 segundos1:28:55
+Christopher Heredia Lozada 1 hora 28 minutos 55 segundos
+Así vos, una rola olímpica.
+MM
+Martin Montero
+1 hora 28 minutos 59 segundos1:28:59
+Martin Montero 1 hora 28 minutos 59 segundos
+Se puede configurar para que el de Ariana salga como arroba Olympic, el de Lorenzo salga como arroba Zeus, el de el de Anais como arroba Sad.
+
+Christopher Heredia Lozada
+1 hora 29 minutos 10 segundos1:29:10
+Christopher Heredia Lozada 1 hora 29 minutos 10 segundos
+sí, es.
+MM
+Martin Montero
+1 hora 29 minutos 11 segundos1:29:11
+Martin Montero 1 hora 29 minutos 11 segundos
+De correo origen, de correo así.
+
+Christopher Heredia Lozada
+1 hora 29 minutos 14 segundos1:29:14
+Christopher Heredia Lozada 1 hora 29 minutos 14 segundos
+O sea, a la empresa a la que pertenece el colaborador, no a eso te refieres. Ahí, Juan Carlos, este tienen disponibles cuentas de correo para poder enviar este desde cada una de las empresas.
+MM
+Martin Montero
+1 hora 29 minutos 17 segundos1:29:17
+Martin Montero 1 hora 29 minutos 17 segundos
+C.
+J
+JUAN CARLOS CHERO MOSCOL
+1 hora 29 minutos 29 segundos1:29:29
+JUAN CARLOS CHERO MOSCOL 1 hora 29 minutos 29 segundos
+Sí, tenemos porque es una de las empresas. Cuando enviamos comunicados internos, enviamos a Limpi, a Zeus, a SDS a SAT.
+MM
+Martin Montero
+1 hora 29 minutos 36 segundos1:29:36
+Martin Montero 1 hora 29 minutos 36 segundos
+Si.
+Christopher Heredia Lozada
+1 hora 29 minutos 38 segundos1:29:38
+Christopher Heredia Lozada 1 hora 29 minutos 38 segundos
+Ya perfecto, entonces.
+J
+JUAN CARLOS CHERO MOSCOL
+1 hora 29 minutos 39 segundos1:29:39
+JUAN CARLOS CHERO MOSCOL 1 hora 29 minutos 39 segundos
+El coordinado también.
+MM
+Martin Montero
+1 hora 29 minutos 41 segundos1:29:41
+Martin Montero 1 hora 29 minutos 41 segundos
+¿Yo tendría que decirte a quién, con quién?
+J
+JUAN CARLOS CHERO MOSCOL
+1 hora 29 minutos 43 segundos1:29:43
+JUAN CARLOS CHERO MOSCOL 1 hora 29 minutos 43 segundos
+Mhm.
+
+Christopher Heredia Lozada
+1 hora 29 minutos 44 segundos1:29:44
+Christopher Heredia Lozada 1 hora 29 minutos 44 segundos
+Sí, en realidad ya desde el Saxes Factor ya sale la empresa. Entonces con eso nosotros lo relacionamos ya el correo y va a salir todas las notificaciones, por ejemplo, de Ariana, si es de Olympic, este a Olympic, no, este si Anais está en Zeus le va a salir siempre de Zeus, ¿no?
+MM
+Martin Montero
+1 hora 29 minutos 48 segundos1:29:48
+Martin Montero 1 hora 29 minutos 48 segundos
+Okay.
+J
+JUAN CARLOS CHERO MOSCOL
+1 hora 29 minutos 49 segundos1:29:49
+JUAN CARLOS CHERO MOSCOL 1 hora 29 minutos 49 segundos
+Think.
+
+Christopher Heredia Lozada
+1 hora 30 minutos 3 segundos1:30:03
+Christopher Heredia Lozada 1 hora 30 minutos 3 segundos
+Ya sea para la evaluación de competencias, de funciones de PDI, de feedback, todo con ese correo, ya entonces correo por empresa.
+MM
+Martin Montero
+1 hora 30 minutos 3 segundos1:30:03
+Martin Montero 1 hora 30 minutos 3 segundos
+Okay.
+
+Christopher Heredia Lozada
+1 hora 30 minutos 15 segundos1:30:15
+Christopher Heredia Lozada 1 hora 30 minutos 15 segundos
+Correcto, entonces este para contarles un poquito nada más, porque acá hemos tenido un problemita técnico para poder visualizar el seguimiento en la opción de seguimiento. También nosotros tenemos este la posibilidad de adjuntar, no que justamente nos estaba comentando por ahí John, entonces de adjuntar, por ejemplo, evidencia.
+Christopher Heredia Lozada 1 hora 30 minutos 36 segundos
+De que la actividad se realizó, no, y modificar también el estatus correspondiente, no, entonces ahí estamos mostrando el tema de evidencias que ahí se va a mostrar. Ahorita no se está mostrando justamente, pero sí vamos a tener eso disponible este para que se pueda mostrar como tal, sí.
+MM
+Martin Montero
+1 hora 30 minutos 53 segundos1:30:53
+Martin Montero 1 hora 30 minutos 53 segundos
+Yes.
+Martin Montero 1 hora 30 minutos 56 segundos
+De acuerdo.
+
+Christopher Heredia Lozada
+1 hora 30 minutos 56 segundos1:30:56
+Christopher Heredia Lozada 1 hora 30 minutos 56 segundos
+Bueno, eso es lo que tendríamos como PDI, ¿no? Lo único que nos faltaría ver, no sé si es que también se dispone del tiempo pertinente, es el tema de del dashboard, no donde vamos a poder ver ya este a nivel gerencial, ¿no?
+RF
+Richard Fernández
+1 hora 31 minutos 3 segundos1:31:03
+Richard Fernández 1 hora 31 minutos 3 segundos
+Yeah.
+
+Christopher Heredia Lozada
+1 hora 31 minutos 15 segundos1:31:15
+Christopher Heredia Lozada 1 hora 31 minutos 15 segundos
+¿Este ¿Cómo es que ha ido evolucionando el tema de del desarrollo de la de las evaluaciones del feedback y del plan de desarrollo individual?
+A
+Ariadna Victoria Ramos Garcia
+1 hora 31 minutos 23 segundos1:31:23
+Ariadna Victoria Ramos Garcia 1 hora 31 minutos 23 segundos
+I.
+Ariadna Victoria Ramos Garcia 1 hora 31 minutos 25 segundos
+Si lo hacemos en 4 minutos.
+
+Christopher Heredia Lozada
+1 hora 31 minutos 28 segundos1:31:28
+Christopher Heredia Lozada 1 hora 31 minutos 28 segundos
+Ya perfecto, sí, lo vemos. Mira, por ejemplo, acá tenemos los indicadores y tableros de seguimiento donde vamos a tener los filtros en la primera línea que está el periodo. Por defecto nos va a mostrar el periodo abierto. Luego puedo filtrar también por gerencia o el área, por el puesto, por el por el estado de evaluación.
+A
+Ariadna Victoria Ramos Garcia
+1 hora 31 minutos 28 segundos1:31:28
+Ariadna Victoria Ramos Garcia 1 hora 31 minutos 28 segundos
+Sí.
+MM
+Martin Montero
+1 hora 31 minutos 31 segundos1:31:31
+Martin Montero 1 hora 31 minutos 31 segundos
+Sí.
+A
+Ariadna Victoria Ramos Garcia
+1 hora 31 minutos 31 segundos1:31:31
+Ariadna Victoria Ramos Garcia 1 hora 31 minutos 31 segundos
+No.
+MM
+Martin Montero
+1 hora 31 minutos 38 segundos1:31:38
+Martin Montero 1 hora 31 minutos 38 segundos
+In.
+
+Christopher Heredia Lozada
+1 hora 31 minutos 49 segundos1:31:49
+Christopher Heredia Lozada 1 hora 31 minutos 49 segundos
+Y por nivel, no, entonces ahí si ven el primer indicador es el avance de las evaluaciones, no, sí, John.
+MM
+Martin Montero
+1 hora 31 minutos 56 segundos1:31:56
+Martin Montero 1 hora 31 minutos 56 segundos
+Time.
+J
+JOHN FREDDY PACHECO POZO
+1 hora 31 minutos 57 segundos1:31:57
+JOHN FREDDY PACHECO POZO 1 hora 31 minutos 57 segundos
+Este han considerado por empresa porque entiendo que va a ser no a nivel de todas las empresas también.
+MM
+Martin Montero
+1 hora 31 minutos 59 segundos1:31:59
+Martin Montero 1 hora 31 minutos 59 segundos
+He's trying to hold on.
+
+Christopher Heredia Lozada
+1 hora 32 minutos 1 segundo1:32:01
+Christopher Heredia Lozada 1 hora 32 minutos 1 segundo
+Yeah.
+Christopher Heredia Lozada 1 hora 32 minutos 3 segundos
+Sí, eso vamos a agregarlo. Gracias por mencionarlo.
+RF
+Richard Fernández
+1 hora 32 minutos 7 segundos1:32:07
+Richard Fernández 1 hora 32 minutos 7 segundos
+I am.
+
+Christopher Heredia Lozada
+1 hora 32 minutos 8 segundos1:32:08
+Christopher Heredia Lozada 1 hora 32 minutos 8 segundos
+Por empresa en Dashway.
+MM
+Martin Montero
+1 hora 32 minutos 12 segundos1:32:12
+Martin Montero 1 hora 32 minutos 12 segundos
+O sea, un agrupador en todas y uno que pueda segmentarlo, sí, en este caso el dashboard, sí.
+
+Christopher Heredia Lozada
+1 hora 32 minutos 12 segundos1:32:12
+Christopher Heredia Lozada 1 hora 32 minutos 12 segundos
+Yeah.
+Christopher Heredia Lozada 1 hora 32 minutos 16 segundos
+Ya.
+Christopher Heredia Lozada 1 hora 32 minutos 18 segundos
+Sí, perfecto, no hay problema.
+Christopher Heredia Lozada 1 hora 32 minutos 22 segundos
+Este Entonces acá lo que tenemos son los avances de las evaluaciones, por ejemplo, que están en 100%, este como acá tenemos 3 del 3 colaboradores, nada más que ha sido este esta evaluación está al 100%, no este luego tenemos el feedback no este completados, entonces también ahí vemos el 100%.
+Christopher Heredia Lozada 1 hora 32 minutos 43 segundos
+Este el los PDI activos no que se tienen como tal. Esto solamente es una réplica. No sé si me permiten mejor este mostrarles el diseño que nosotros tenemos. Denme un segundito nada más. A ver, Richard.
+Christopher Heredia Lozada 1 hora 33 minutos 4 segundos
+I stop.
+Christopher Heredia Lozada 1 hora 33 minutos 5 segundos
+Análisis y el diseño.
+MM
+Martin Montero
+1 hora 33 minutos 9 segundos1:33:09
+Martin Montero 1 hora 33 minutos 9 segundos
+31.
+
+Christopher Heredia Lozada
+1 hora 33 minutos 12 segundos1:33:12
+Christopher Heredia Lozada 1 hora 33 minutos 12 segundos
+Este.
+MM
+Martin Montero
+1 hora 33 minutos 12 segundos1:33:12
+Martin Montero 1 hora 33 minutos 12 segundos
+Ay, hay uno que es un anticimiento.
+
+Christopher Heredia Lozada
+1 hora 33 minutos 15 segundos1:33:15
+Christopher Heredia Lozada 1 hora 33 minutos 15 segundos
+O K, a ver, voy a proceder a compartir mi pantalla rapidito, Richard, y acá les explicamos un poquito cómo va a quedar. Sí, este a ver, rápidamente.
+Martin Montero
+1 hora 33 minutos 16 segundos1:33:16
+Martin Montero 1 hora 33 minutos 16 segundos
+Google.
+Martin Montero 1 hora 33 minutos 18 segundos
+The.
+RF
+Richard Fernández
+1 hora 33 minutos 19 segundos1:33:19
+Richard Fernández 1 hora 33 minutos 19 segundos
+Yep.
+MM
+Martin Montero
+1 hora 33 minutos 22 segundos1:33:22
+Martin Montero 1 hora 33 minutos 22 segundos
+Baby.
+Martin Montero 1 hora 33 minutos 26 segundos
+A.
+
+Christopher Heredia Lozada
+1 hora 33 minutos 28 segundos1:33:28
+Christopher Heredia Lozada 1 hora 33 minutos 28 segundos
+A ver, no sé si ahí pueden visualizar mi pantalla.
+A
+Ariadna Victoria Ramos Garcia
+1 hora 33 minutos 32 segundos1:33:32
+Ariadna Victoria Ramos Garcia 1 hora 33 minutos 32 segundos
+Sí.
+RF
+Richard Fernández
+1 hora 33 minutos 33 segundos1:33:33
+Richard Fernández 1 hora 33 minutos 33 segundos
+Yeah.
+
+Christopher Heredia Lozada
+1 hora 33 minutos 33 segundos1:33:33
+Christopher Heredia Lozada 1 hora 33 minutos 33 segundos
+Sí, entonces acá, por ejemplo, tenemos el avance de evaluaciones, no este lo que estábamos viendo, pero obviamente que ahí le falta data, no nos va a poder este hacer visualizar bien lo los feedback también completados en cuánto van, no el 65%, por ejemplo, este 580 de 892 colaboradores.
+A
+Ariadna Victoria Ramos Garcia
+1 hora 33 minutos 34 segundos1:33:34
+Ariadna Victoria Ramos Garcia 1 hora 33 minutos 34 segundos
+Sí.
+
+Christopher Heredia Lozada
+1 hora 33 minutos 55 segundos1:33:55
+Christopher Heredia Lozada 1 hora 33 minutos 55 segundos
+Los PDI que están activos, por ejemplo, en este caso son 324 PDIs con el 36% total de los colaboradores, este los pendientes y críticos, no los colaboradores que están en riesgo, no este que están en rojo, no en el tablero del ninebox.
+Christopher Heredia Lozada 1 hora 34 minutos 16 segundos
+Entonces eso también los muestra y luego este mostramos la matriz ninebox de talento, ¿no? Entonces ahí vemos, por ejemplo, el potencial, el desempeño y el porcentaje cada uno de los cuadrantes con su respectivo número de colaboradores que le pertenece a cada cuadrante, sí.
+MM
+Martin Montero
+1 hora 34 minutos 19 segundos1:34:19
+Martin Montero 1 hora 34 minutos 19 segundos
+Say you **** up more.
+Martin Montero 1 hora 34 minutos 22 segundos
+It's only.
+
+Christopher Heredia Lozada
+1 hora 34 minutos 35 segundos1:34:35
+Christopher Heredia Lozada 1 hora 34 minutos 35 segundos
+Este Posteriormente vemos la distribución por nivel organizacional, no, entonces este los 5 niveles acá nos falta este modificarlos, pero prácticamente tendríamos este los niveles correspondientes que se van a visualizar en este gráfico.
+MM
+Martin Montero
+1 hora 34 minutos 40 segundos1:34:40
+Martin Montero 1 hora 34 minutos 40 segundos
+Good.
+Martin Montero 1 hora 34 minutos 44 segundos
+O.
+Martin Montero 1 hora 34 minutos 46 segundos
+And.
+
+Christopher Heredia Lozada
+1 hora 34 minutos 54 segundos1:34:54
+Christopher Heredia Lozada 1 hora 34 minutos 54 segundos
+Y luego tenemos la parte de evaluaciones por estado, por ejemplo, este cuántas están completadas, cuántas están en proceso, en pendientes y no iniciadas. Posteriormente se ve el feedback también por periodo, no este en el nivel de que hemos estado interactuando, no desde enero a diciembre. como hemos.
+Christopher Heredia Lozada 1 hora 35 minutos 17 segundos
+Hemos realizado también el feedback correspondiente, este los planes de desarrollo individual, no. Entonces también se tiene un indicador donde puedo ver 324 activos, este que me representa el 36% en seguimiento son los 198% no que me representan 22% y los completados en 40.
+Christopher Heredia Lozada 1 hora 35 minutos 42 segundos
+ciento el estado también de la integración de datos que también por ahí le hemos puesto como un indicador para ver cuándo se hizo la última actualización ¿No? De de todos los datos que estábamos hablando los colaboradores con Saxes Factor ¿No? Y acá tenemos el top cinco de las áreas con menor avance de las evaluaciones para que le echen un ojito también ¿No?
+Christopher Heredia Lozada 1 hora 36 minutos 6 segundos
+Este y luego las alertas pendientes también como críticas, como que las evaluaciones que han vencido, los feedbacks que están pendientes, los PDI sin actividades, colaboradores en riesgo y sin evaluación asignada, no este y eso y eso serían nuestros nuestros indicadores propuestos. No sé qué les parece, si es que de repente también las compartimos como para que lo vayan bien.
+Christopher Heredia Lozada 1 hora 36 minutos 31 segundos
+Y por ahí este lo vayan puliendo. John me estabas comentando algo.
+JOHN FREDDY PACHECO POZO
+1 hora 36 minutos 36 segundos1:36:36
+JOHN FREDDY PACHECO POZO 1 hora 36 minutos 36 segundos
+Sí, con respecto a la matriz del.
+MM
+Martin Montero
+1 hora 36 minutos 37 segundos1:36:37
+Martin Montero 1 hora 36 minutos 37 segundos
+Y.
+
+Christopher Heredia Lozada
+1 hora 36 minutos 40 segundos1:36:40
+Christopher Heredia Lozada 1 hora 36 minutos 40 segundos
+No.
+J
+JOHN FREDDY PACHECO POZO
+1 hora 36 minutos 41 segundos1:36:41
+JOHN FREDDY PACHECO POZO 1 hora 36 minutos 41 segundos
+O sea, entiendo que, por ejemplo, no, si yo coloco por empresa, me va a distribuir todos los colaboradores. Si lo coloco por gerencia, me distribuye toda la gerencia y si lo distribugo por área, me no de dentro de esa, a todos los trabajadores lo va a distribuir ahí. No es así funciona.
+
+Christopher Heredia Lozada
+1 hora 36 minutos 57 segundos1:36:57
+Christopher Heredia Lozada 1 hora 36 minutos 57 segundos
+¿Te refieres a los filtros, no? O sea, si solamente selecciono, por ejemplo, Zeus, me va a aparecer acá solamente la información de Zeus, ¿no?
+J
+JOHN FREDDY PACHECO POZO
+1 hora 37 minutos 1 segundo1:37:01
+JOHN FREDDY PACHECO POZO 1 hora 37 minutos 1 segundo
+Claro.
+JOHN FREDDY PACHECO POZO 1 hora 37 minutos 5 segundos
+O sea, la idea no. O sea, la idea es este, por ejemplo, y si yo quisiera evaluar por empresa, no como estamos en la matriz de Nighbox. Si yo, por ejemplo, no sé, estoy dentro de la de una gerencia, entonces yo quiero evaluar cómo está distribuido, no sé, mis áreas dentro de mis áreas. No sé si me dejo entender.
+
+Christopher Heredia Lozada
+1 hora 37 minutos 27 segundos1:37:27
+Christopher Heredia Lozada 1 hora 37 minutos 27 segundos
+Solamente que veas las gerencias, no veas los jefes, colaboradores, eso a eso te refieres.
+J
+JOHN FREDDY PACHECO POZO
+1 hora 37 minutos 33 segundos1:37:33
+JOHN FREDDY PACHECO POZO 1 hora 37 minutos 33 segundos
+Sí, claro, o sea, por ejemplo, no. O sea, por empresa, entiendo que todos los trabajadores se van a distribuir en esta matriz de Nightbox. Correcto, bueno, ya entonces, por ejemplo, no Olimpia, ya sumamos son 300, los 300 se distribuyen dentro de este cuadro. Luego quiero ver cómo estamos dentro de la gerencia de.
+
+Christopher Heredia Lozada
+1 hora 37 minutos 42 segundos1:37:42
+Christopher Heredia Lozada 1 hora 37 minutos 42 segundos
+Yeah.
+Christopher Heredia Lozada 1 hora 37 minutos 50 segundos
+No.
+J
+JOHN FREDDY PACHECO POZO
+1 hora 37 minutos 54 segundos1:37:54
+JOHN FREDDY PACHECO POZO 1 hora 37 minutos 54 segundos
+De desarrollo, entonces todas las personas que integran dentro de desarrollo se distribuirá también en esta matriz que es pueden ser 2025 o que.
+
+Christopher Heredia Lozada
+1 hora 38 minutos 3 segundos1:38:03
+Christopher Heredia Lozada 1 hora 38 minutos 3 segundos
+Sí, claro, porque sí, lo que dices es un filtro, ¿no? O sea, por ejemplo, acá vamos a tener un filtro adicional de empresa. Por ejemplo, ¿quieres ver este Olympic? ¿Ya seleccionas Olympic? Imaginemos porque no está acá el filtro dibujado, pero sí tenemos la gerencia, no o el área, entonces este luego.
+JOHN FREDDY PACHECO POZO
+1 hora 38 minutos 8 segundos1:38:08
+JOHN FREDDY PACHECO POZO 1 hora 38 minutos 8 segundos
+Mhm.
+
+Christopher Heredia Lozada
+1 hora 38 minutos 22 segundos1:38:22
+Christopher Heredia Lozada 1 hora 38 minutos 22 segundos
+Puedes ir seleccionando también cada una de las áreas, no sé, talento humano, TI, no este logística, etc. Entonces acá vas a poder también seleccionar y te va a salir la información que le pertenece a Olympic de esa área pertinente, sí.
+J
+JOHN FREDDY PACHECO POZO
+1 hora 38 minutos 38 segundos1:38:38
+JOHN FREDDY PACHECO POZO 1 hora 38 minutos 38 segundos
+Ya, ok, ok.
+
+Christopher Heredia Lozada
+1 hora 38 minutos 42 segundos1:38:42
+Christopher Heredia Lozada 1 hora 38 minutos 42 segundos
+¿Sí, alguna otra consulta? Sí, coméntame.
+A
+Ariadna Victoria Ramos Garcia
+1 hora 38 minutos 43 segundos1:38:43
+Ariadna Victoria Ramos Garcia 1 hora 38 minutos 43 segundos
+Christopher.
+Ariadna Victoria Ramos Garcia 1 hora 38 minutos 46 segundos
+Sí, nosotros hicimos en la evaluación anterior una campana de gauss. ¿Crees que se pueda agregar en tu dashboard?
+Ariadna Victoria Ramos Garcia 1 hora 38 minutos 56 segundos
+O sea, que es en realidad depende de lo que de la evaluación final de tu nightbox. Te voy a compartir la que hemos trabajado porque incluso lo distribuimos por letras A, Bcde, no donde A eran todas las personas ubicadas.
+
+Christopher Heredia Lozada
+1 hora 38 minutos 56 segundos1:38:56
+Christopher Heredia Lozada 1 hora 38 minutos 56 segundos
+Yeah.
+Christopher Heredia Lozada 1 hora 39 minutos 7 segundos
+Yeah.
+A
+Ariadna Victoria Ramos Garcia
+1 hora 39 minutos 16 segundos1:39:16
+Ariadna Victoria Ramos Garcia 1 hora 39 minutos 16 segundos
+Que habían calificado excelencia, B, excede expectativas, se cumple totalmente, de cumple parcial y no cumple. Entonces, lo ideal es que la esta campana pues este como que simétricamente distribuida, ¿no? O ahí es donde.
+Ariadna Victoria Ramos Garcia 1 hora 39 minutos 36 segundos
+Visualmente vamos a mirar dónde es que está ubicada la mayoría del personal, me dejo entender.
+MM
+Martin Montero
+1 hora 39 minutos 41 segundos1:39:41
+Martin Montero 1 hora 39 minutos 41 segundos
+Correcto.
+
+Christopher Heredia Lozada
+1 hora 39 minutos 43 segundos1:39:43
+Christopher Heredia Lozada 1 hora 39 minutos 43 segundos
+Sí, y ver si es que todo se está haciendo de manera correcta también, ¿no?
+MM
+Martin Montero
+1 hora 39 minutos 48 segundos1:39:48
+Martin Montero 1 hora 39 minutos 48 segundos
+Es correcto, existe una distribución forzada y existe una campana como la que te menciona este Ariana, pero sí es uno de los puntos que podemos adicionar. Me gustaría ver de primera. Hay varias cosas y bastante útiles aquí. este Creo que Anais, Ariana, yo lo miramos con detalle y podemos sugerirle ahí. Una de ellas es la campana.
+A
+Ariadna Victoria Ramos Garcia
+1 hora 39 minutos 49 segundos1:39:49
+Ariadna Victoria Ramos Garcia 1 hora 39 minutos 49 segundos
+Claro, y eso.
+
+Christopher Heredia Lozada
+1 hora 39 minutos 49 segundos1:39:49
+Christopher Heredia Lozada 1 hora 39 minutos 49 segundos
+Ya.
+Christopher Heredia Lozada 1 hora 39 minutos 54 segundos
+Paint.
+MM
+Martin Montero
+1 hora 40 minutos 8 segundos1:40:08
+Martin Montero 1 hora 40 minutos 8 segundos
+Done.
+
+Christopher Heredia Lozada
+1 hora 40 minutos 9 segundos1:40:09
+Christopher Heredia Lozada 1 hora 40 minutos 9 segundos
+Ya perfecto, sí, entonces este ahí está pendiente que nos lo envíen. ¿Cómo lo han trabajado? Nos serviría de mucho para poder replicarla. Sí, ya correcto. Entonces yo me comprometo también en pasarles este diagrama, no para que ustedes puedan evaluarlo y por ahí nos nos lancen también de repente las.
+A
+Ariadna Victoria Ramos Garcia
+1 hora 40 minutos 17 segundos1:40:17
+Ariadna Victoria Ramos Garcia 1 hora 40 minutos 17 segundos
+Sí.
+Ariadna Victoria Ramos Garcia 1 hora 40 minutos 19 segundos
+Sí, ahora te envío.
+MM
+Martin Montero
+1 hora 40 minutos 19 segundos1:40:19
+Martin Montero 1 hora 40 minutos 19 segundos
+Y.
+
+Christopher Heredia Lozada
+1 hora 40 minutos 31 segundos1:40:31
+Christopher Heredia Lozada 1 hora 40 minutos 31 segundos
+Este las observaciones que puedan tener o por ahí alguna sugerencia.
+A
+Ariadna Victoria Ramos Garcia
+1 hora 40 minutos 37 segundos1:40:37
+Ariadna Victoria Ramos Garcia 1 hora 40 minutos 37 segundos
+Listo.
+MM
+Martin Montero
+1 hora 40 minutos 38 segundos1:40:38
+Martin Montero 1 hora 40 minutos 38 segundos
+Listo, perfecto.
+
+Christopher Heredia Lozada
+1 hora 40 minutos 38 segundos1:40:38
+Christopher Heredia Lozada 1 hora 40 minutos 38 segundos
+Mhm.
+Christopher Heredia Lozada 1 hora 40 minutos 40 segundos
+Bueno, eso sería nuestra presentación de hoy. Espero que hayamos cubrido pues la mayoría de cosas, también la expectativa que tenían y cualquier cosa. Igual estamos en contacto. Ahí tenemos un grupo. Entiendo que ahí no está Martín ni Renzo, no, pero si gustan por ahí también nos podemos agregar para que estén este enterados de los avances o coordinaciones este y cualquier cosa.
+Anais del Pilar Mendoza Cordova
+1 hora 40 minutos 45 segundos1:40:45
+Anais del Pilar Mendoza Cordova 1 hora 40 minutos 45 segundos
+Mhm.
+MM
+Martin Montero
+1 hora 41 minutos1:41:00
+Martin Montero 1 hora 41 minutos
+Okay.
+Martin Montero 1 hora 41 minutos 3 segundos
+B.
+
+Christopher Heredia Lozada
+1 hora 41 minutos 4 segundos1:41:04
+Christopher Heredia Lozada 1 hora 41 minutos 4 segundos
+Pues estoy acá para servirles.
+MM
+Martin Montero
+1 hora 41 minutos 7 segundos1:41:07
+Martin Montero 1 hora 41 minutos 7 segundos
+Sí, por favor, nos nos incluye Christopher y nada. Ha sido un excelente avance y yo creo que vamos bastante bien. Creo que a la al final algunas cosas muy puntuales y bueno, correr con el ticket entiendo ya a la interna para tener los cosas de facto del conectado esto o k.
+Martin Montero 1 hora 41 minutos 26 segundos
+Tenemos una siguiente fecha, una semana o 2 semanas. ¿Cómo sería el solo para tenerlo ahí en recuerdo o nos tocaría revisarlo nuevamente?
+
+Christopher Heredia Lozada
+1 hora 41 minutos 26 segundos1:41:26
+Christopher Heredia Lozada 1 hora 41 minutos 26 segundos
+Perfecto.
+R
+Renzo Francisco Morey Requejo
+1 hora 41 minutos 27 segundos1:41:27
+Renzo Francisco Morey Requejo 1 hora 41 minutos 27 segundos
+Freach.
+
+Christopher Heredia Lozada
+1 hora 41 minutos 36 segundos1:41:36
+Christopher Heredia Lozada 1 hora 41 minutos 36 segundos
+Sí, teníamos planificar reuniones semanales, no este a ver, voy a proyectar por acá.
+MM
+Martin Montero
+1 hora 41 minutos 44 segundos1:41:44
+Martin Montero 1 hora 41 minutos 44 segundos
+Ya no, pero que tengamos un avance ver de esto, de lo que hemos pasado, tenemos que tenemos que enviar alguna información cuando tú ya estarías como en capacidad de mostrarnos una modificación relevante.
+
+Christopher Heredia Lozada
+1 hora 41 minutos 44 segundos1:41:44
+Christopher Heredia Lozada 1 hora 41 minutos 44 segundos
+Este.
+R
+Renzo Francisco Morey Requejo
+1 hora 41 minutos 46 segundos1:41:46
+Renzo Francisco Morey Requejo 1 hora 41 minutos 46 segundos
+That course is always in the same.
+Renzo Francisco Morey Requejo 1 hora 41 minutos 53 segundos
+Atención.
+
+Christopher Heredia Lozada
+1 hora 41 minutos 55 segundos1:41:55
+Christopher Heredia Lozada 1 hora 41 minutos 55 segundos
+De claro, depende mucho de cuando nos compartan la información, ¿no?
+A
+Ariadna Victoria Ramos Garcia
+1 hora 41 minutos 57 segundos1:41:57
+Ariadna Victoria Ramos Garcia 1 hora 41 minutos 57 segundos
+Mira, nosotros.
+Ariadna Victoria Ramos Garcia 1 hora 41 minutos 59 segundos
+Sí.
+Ariadna Victoria Ramos Garcia 1 hora 42 minutos 1 segundo
+Sí.
+
+Christopher Heredia Lozada
+1 hora 42 minutos 1 segundo1:42:01
+Christopher Heredia Lozada 1 hora 42 minutos 1 segundo
+Para poder este.
+MM
+Martin Montero
+1 hora 42 minutos 1 segundo1:42:01
+Martin Montero 1 hora 42 minutos 1 segundo
+O K, que está en nosotros, pero ahí está todo.
+A
+Ariadna Victoria Ramos Garcia
+1 hora 42 minutos 3 segundos1:42:03
+Ariadna Victoria Ramos Garcia 1 hora 42 minutos 3 segundos
+Pero sí.
+
+Christopher Heredia Lozada
+1 hora 42 minutos 4 segundos1:42:04
+Christopher Heredia Lozada 1 hora 42 minutos 4 segundos
+No.
+MM
+Martin Montero
+1 hora 42 minutos 5 segundos1:42:05
+Martin Montero 1 hora 42 minutos 5 segundos
+Ya pues, okay.
+A
+Ariadna Victoria Ramos Garcia
+1 hora 42 minutos 6 segundos1:42:06
+Ariadna Victoria Ramos Garcia 1 hora 42 minutos 6 segundos
+Sí, ahí a la interna estoy coordinando con Juan Carlos para que le de celeridad, el sick satisfactor y nosotros como TH tenemos que alimentar esa tabla con las funciones de cada colaborador, de cada puesto. En realidad, entonces eso ya estoy mapeando en la interna con Juan Carlos, a ver si.
+MM
+Martin Montero
+1 hora 42 minutos 18 segundos1:42:18
+Martin Montero 1 hora 42 minutos 18 segundos
+Y lo el futuro se pone.
+Martin Montero 1 hora 42 minutos 22 segundos
+Sí.
+A
+Ariadna Victoria Ramos Garcia
+1 hora 42 minutos 26 segundos1:42:26
+Ariadna Victoria Ramos Garcia 1 hora 42 minutos 26 segundos
+El próximo viernes, como máximo, enviarle una información.
+MM
+Martin Montero
+1 hora 42 minutos 31 segundos1:42:31
+Martin Montero 1 hora 42 minutos 31 segundos
+Ya o K, perfecto, dale que el chofer, muchas gracias a todos. Conversamos, hasta luego, gracias.
+
+Christopher Heredia Lozada
+1 hora 42 minutos 32 segundos1:42:32
+Christopher Heredia Lozada 1 hora 42 minutos 32 segundos
+Genial, quedamos entonces.
+A
+Anais del Pilar Mendoza Cordova
+1 hora 42 minutos 35 segundos1:42:35
+Anais del Pilar Mendoza Cordova 1 hora 42 minutos 35 segundos
+Dale.
+Anais del Pilar Mendoza Cordova 1 hora 42 minutos 37 segundos
+Muchas gracias, qué gusto, gracias, chao, chao, chao.
+A
+Ariadna Victoria Ramos Garcia
+1 hora 42 minutos 37 segundos1:42:37
+Ariadna Victoria Ramos Garcia 1 hora 42 minutos 37 segundos
+Gracias, chicos, gracias, hasta luego.
+Ariadna Victoria Ramos Garcia 1 hora 42 minutos 37 segundos
+Hasta luego, estamos en contacto, hasta luego.
+
+Christopher Heredia Lozada
+1 hora 42 minutos 41 segundos1:42:41
+Christopher Heredia Lozada 1 hora 42 minutos 41 segundos
+Yes.
+J
+JUAN CARLOS CHERO MOSCOL
+1 hora 42 minutos 44 segundos1:42:44
+JUAN CARLOS CHERO MOSCOL 1 hora 42 minutos 44 segundos
+Christopher, ahí no te olvides de enviarnos el acta con ese acuerdo de hoy para poder tenerlo mapeado a todos.
+
+Christopher Heredia Lozada
+1 hora 42 minutos 48 segundos1:42:48
+Christopher Heredia Lozada 1 hora 42 minutos 48 segundos
+Yeah.
+Christopher Heredia Lozada 1 hora 42 minutos 50 segundos
+sí, de acuerdo, no hay problema.
+RF
+Richard Fernández
+1 hora 42 minutos 51 segundos1:42:51
+Richard Fernández 1 hora 42 minutos 51 segundos
+Ya.
+J
+JUAN CARLOS CHERO MOSCOL
+1 hora 42 minutos 52 segundos1:42:52
+JUAN CARLOS CHERO MOSCOL 1 hora 42 minutos 52 segundos
+Gracias Christopher, gracias Richard.
+RF
+Richard Fernández
+1 hora 42 minutos 53 segundos1:42:53
+Richard Fernández 1 hora 42 minutos 53 segundos
+Listo, hasta luego.
+
+Christopher Heredia Lozada
+1 hora 42 minutos 54 segundos1:42:54
+Christopher Heredia Lozada 1 hora 42 minutos 54 segundos
+Ya hasta luego.

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- Propuesta 4 "Escalera de talento" (fondo oscuro) -->
+  <defs>
+    <linearGradient id="celda" gradientUnits="userSpaceOnUse" x1="88" y1="424" x2="424" y2="88">
+      <stop offset="0" stop-color="#1d6ae5"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#ffffff"/>
+  <g fill="#7c3aed" fill-opacity=".12">
+    <rect x="88" y="88" width="96" height="96" rx="22"/>
+    <rect x="208" y="88" width="96" height="96" rx="22"/>
+    <rect x="88" y="208" width="96" height="96" rx="22"/>
+  </g>
+  <g fill="url(#celda)">
+    <rect x="328" y="88" width="96" height="96" rx="22"/>
+    <rect x="208" y="208" width="96" height="96" rx="22"/>
+    <rect x="328" y="208" width="96" height="96" rx="22"/>
+    <rect x="88" y="328" width="96" height="96" rx="22"/>
+    <rect x="208" y="328" width="96" height="96" rx="22"/>
+    <rect x="328" y="328" width="96" height="96" rx="22"/>
+  </g>
+</svg>

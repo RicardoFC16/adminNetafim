@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- Propuesta 2 "Monograma 9" (fondo claro): un 9 de trazo geométrico cuyo ojo es una celda de la matriz -->
+  <rect width="512" height="512" rx="112" fill="#13213c"/>
+  <g fill="none" stroke="#ffffff" stroke-width="60" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="160" y="96" width="196" height="196" rx="66"/>
+    <path d="M356 194 V318 Q356 416 258 416 H196"/>
+  </g>
+  <rect x="226" y="162" width="64" height="64" rx="16" fill="#4ade80"/>
+</svg>

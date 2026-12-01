@@ -1,0 +1,26 @@
+/* Evaluacion de funciones (Ev. Desempeño > Ev. Funciones). Prefijo ef-. */
+
+.ef-composicion {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 12px;
+    font-size: 12.5px;
+    color: var(--mx-tenue);
+}
+
+.ef-avance {
+    min-width: 120px;
+}
+
+.ef-avance small {
+    display: block;
+    margin-top: 4px;
+    color: var(--mx-tenue);
+}
+
+.ef-porcentaje {
+    font-weight: 700;
+    color: var(--mx-texto);
+}
+

@@ -1,0 +1,975 @@
+/* Estilos compartidos de las pantallas de Feedback (preguntas, proceso y mi feedback). */
+
+.fb-fila {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 14px;
+    align-items: start;
+}
+
+@media (max-width: 1100px) {
+    .fb-fila {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+/* Catalogo de preguntas */
+.fb-lista {
+    padding: 4px 16px;
+}
+
+.fb-item {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    padding: 12px 0;
+    border-bottom: 1px solid #eef1f6;
+}
+
+.fb-item:last-child {
+    border-bottom: 0;
+}
+
+.fb-item-icono {
+    width: 34px;
+    height: 34px;
+    flex: 0 0 34px;
+    border-radius: 9px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--mx-primario-suave);
+    color: var(--mx-primario);
+}
+
+.fb-item-icono.escala {
+    background: var(--mx-ambar-suave);
+    color: var(--mx-ambar);
+}
+
+.fb-item-icono.opciones {
+    background: var(--mx-violeta-suave);
+    color: var(--mx-violeta);
+}
+
+.fb-item-texto {
+    flex: 1;
+    min-width: 0;
+}
+
+.fb-item-texto b {
+    display: block;
+    color: var(--mx-texto);
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.fb-item-texto small {
+    color: var(--mx-tenue);
+}
+
+.fb-item-acciones {
+    white-space: nowrap;
+}
+
+/* Preguntas del periodo (ordenables) */
+.fb-lista-periodo {
+    display: grid;
+    gap: 8px;
+}
+
+.fb-periodo-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid var(--mx-borde);
+    border-radius: 9px;
+    padding: 9px 10px;
+    background: #fff;
+}
+
+.fb-periodo-item .fb-numero {
+    width: 26px;
+    height: 26px;
+    flex: 0 0 26px;
+    border-radius: 50%;
+    background: var(--mx-primario-suave);
+    color: var(--mx-primario);
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+}
+
+.fb-periodo-item .fb-item-texto b {
+    font-size: 12.5px;
+}
+
+.fb-obligatoria {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11.5px;
+    color: var(--mx-tenue);
+    white-space: nowrap;
+    margin: 0;
+    font-weight: normal;
+}
+
+.fb-obligatoria .mx-interruptor {
+    transform: scale(.8);
+}
+
+/* Tipo de pregunta (modal) */
+.fb-tipos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+}
+
+.fb-tipo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 2px solid var(--mx-borde);
+    border-radius: 9px;
+    padding: 10px 12px;
+    cursor: pointer;
+    margin: 0;
+    font-weight: normal;
+}
+
+.fb-tipo input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.fb-tipo > i {
+    font-size: 18px;
+    color: var(--mx-primario);
+}
+
+.fb-tipo b {
+    display: block;
+    color: var(--mx-texto);
+}
+
+.fb-tipo small {
+    color: var(--mx-tenue);
+}
+
+.fb-tipo.seleccionado {
+    border-color: var(--mx-primario);
+    background: var(--mx-primario-suave);
+}
+
+/* Pregunta respondida o por responder */
+.fb-pregunta {
+    display: grid;
+    grid-template-columns: 34px minmax(0, 1fr) minmax(0, 1.2fr);
+    gap: 12px;
+    align-items: start;
+    padding: 12px;
+    border: 1px solid var(--mx-borde);
+    border-radius: 10px;
+    margin-bottom: 8px;
+    background: #fff;
+}
+
+@media (max-width: 800px) {
+    .fb-pregunta {
+        grid-template-columns: 34px minmax(0, 1fr);
+    }
+
+    .fb-pregunta .fb-respuesta {
+        grid-column: 1 / -1;
+    }
+}
+
+.fb-pregunta .fb-numero {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: var(--mx-primario-suave);
+    color: var(--mx-primario);
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.fb-pregunta .fb-enunciado {
+    font-weight: 600;
+    color: var(--mx-texto);
+    line-height: 1.4;
+}
+
+.fb-pregunta .fb-enunciado small {
+    display: block;
+    font-weight: normal;
+    color: var(--mx-tenue);
+    margin-top: 2px;
+}
+
+.fb-respuesta-texto {
+    white-space: pre-wrap;
+    color: var(--mx-texto-2);
+    line-height: 1.5;
+}
+
+/* Estrellas 1 a 5 */
+.fb-estrellas {
+    display: inline-flex;
+    gap: 4px;
+}
+
+.fb-estrella {
+    border: 0;
+    background: none;
+    padding: 0 2px;
+    font-size: 24px;
+    line-height: 1;
+    color: #c6cedb;
+    cursor: pointer;
+}
+
+.fb-estrella.activa {
+    color: #f5a524;
+}
+
+.fb-estrellas.solo-lectura .fb-estrella {
+    cursor: default;
+}
+
+.fb-estrellas-etiquetas {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    color: var(--mx-tenue);
+    max-width: 180px;
+}
+
+/* Pasos del flujo */
+.fb-pasos {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+    font-size: 12px;
+    color: var(--mx-tenue);
+}
+
+.fb-paso {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.fb-paso .fb-punto {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #cdd5e1;
+}
+
+.fb-paso.hecho .fb-punto {
+    background: var(--mx-primario);
+}
+
+.fb-paso.hecho {
+    color: var(--mx-texto);
+    font-weight: 600;
+}
+
+.fb-paso-linea {
+    width: 22px;
+    height: 2px;
+    background: #cdd5e1;
+}
+
+/* Datos del colaborador */
+.fb-persona {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    padding: 12px;
+    border: 1px solid var(--mx-borde);
+    border-radius: 10px;
+    margin-bottom: 14px;
+}
+
+.fb-avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--mx-primario);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    flex: 0 0 44px;
+}
+
+.fb-dato {
+    font-size: 11.5px;
+    color: var(--mx-tenue);
+}
+
+.fb-dato b {
+    display: block;
+    font-size: 12.5px;
+    color: var(--mx-texto);
+    font-weight: 600;
+}
+
+.fb-seccion {
+    font-weight: 700;
+    font-size: 14px;
+    color: var(--mx-texto);
+    margin: 16px 0 8px;
+}
+
+/* Detalle tal como lo ve el colaborador (Mi feedback y vista previa del proceso) */
+.mf-bloque {
+    border: 1px solid var(--mx-borde);
+    border-radius: 10px;
+    padding: 12px;
+    margin-bottom: 10px;
+}
+
+.mf-bloque b {
+    display: block;
+    color: var(--mx-texto);
+    margin-bottom: 4px;
+}
+
+.mf-bloque p {
+    margin: 0;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    color: var(--mx-texto-2);
+    line-height: 1.5;
+}
+
+.fb-contador {
+    text-align: right;
+    font-size: 11px;
+    color: var(--mx-tenue);
+    margin-top: 2px;
+}
+
+.fb-respuesta-texto {
+    overflow-wrap: anywhere;
+}
+
+.fb-chip-resultado {
+    color: #13213c;
+    border-color: transparent;
+    font-weight: 600;
+}
+
+/* Proceso de feedback: barra de acciones ------------------------------------------------------ */
+.fb-barra {
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.fb-barra-periodo {
+    margin-left: auto;
+    min-width: 220px;
+}
+
+.fb-ayuda-lista {
+    margin: -4px 16px 4px;
+    font-size: 12.5px;
+}
+
+/* Espacio de trabajo: registro + panel lateral (solo con un colaborador elegido) */
+.fb-espacio {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 330px;
+    gap: 16px;
+    align-items: start;
+    margin-bottom: 16px;
+}
+
+.fb-espacio-principal,
+.fb-espacio-lateral {
+    min-width: 0;
+}
+
+.fb-espacio-lateral .mx-tarjeta {
+    margin-bottom: 12px;
+}
+
+.fb-tarjeta-cabecera {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px 16px;
+    margin-bottom: 14px;
+}
+
+.fb-tarjeta-cabecera.fb-con-relleno {
+    padding: 14px 16px 0;
+    margin-bottom: 10px;
+}
+
+.fb-tarjeta-cabecera .fb-pasos {
+    margin-left: auto;
+}
+
+.fb-tarjeta-titulo {
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--mx-texto);
+    margin: 0;
+}
+
+.fb-tarjeta-titulo i {
+    color: var(--mx-primario);
+    margin-right: 4px;
+}
+
+.fb-nota {
+    margin-top: -4px;
+    font-size: 12px;
+}
+
+/* Datos del colaborador en columnas */
+.fb-persona {
+    display: grid;
+    grid-template-columns: minmax(200px, 1.6fr) repeat(6, minmax(0, 1fr));
+    align-items: center;
+    background: #fafbfd;
+}
+
+.fb-persona-nombre {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+}
+
+.fb-persona-nombre small {
+    display: block;
+}
+
+.fb-dato b {
+    overflow-wrap: anywhere;
+}
+
+.fb-avatar.chico {
+    width: 32px;
+    height: 32px;
+    flex-basis: 32px;
+    font-size: 12px;
+    background: var(--mx-primario-suave);
+    color: var(--mx-primario);
+}
+
+.fb-celda-persona {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Información de la reunión: fecha | acuerdos | compromisos / fecha | acciones */
+.fb-reunion {
+    display: grid;
+    grid-template-columns: 200px minmax(0, 1fr) minmax(0, 1fr);
+    gap: 4px 14px;
+}
+
+.fb-reunion-ancho {
+    grid-column: 2 / -1;
+}
+
+/* Formulario de la reunion: una pregunta por fila, como el formulario de feedback de Talento Humano */
+/* Fechas de reunión y de seguimiento en una sola línea */
+.fb-reunion-preguntas {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+@media (max-width: 767px) {
+    .fb-reunion-preguntas {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+.fb-reunion-preguntas > .mx-campo {
+    margin: 0;
+    padding: 12px 14px;
+    border: 1px solid var(--mx-borde, #e3e8f0);
+    border-radius: 10px;
+    background: #fff;
+}
+
+.fb-reunion-preguntas > .mx-campo > label {
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.fb-campo-fecha .mx-control {
+    max-width: 260px;
+}
+
+.fb-lista-acciones {
+    margin: 4px 0 0;
+    padding-left: 18px;
+}
+
+/* Preguntas de opcion multiple */
+.fb-opciones {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.fb-opciones .fb-opcion {
+    margin: 0;
+    font-weight: 400;
+    line-height: 1.35;
+}
+
+.fb-opcion-otra {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px 10px;
+}
+
+.fb-opcion-otra .mx-control {
+    flex: 1 1 220px;
+    max-width: 420px;
+}
+
+.fb-opciones-elegidas {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.fb-opciones-elegidas li {
+    padding: 2px 0;
+    overflow-wrap: anywhere;
+}
+
+.fb-opciones-elegidas .fa {
+    color: var(--mx-primario);
+}
+
+
+.fb-pie-registro {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    border-top: 1px solid var(--mx-borde);
+    padding-top: 14px;
+    margin-top: 6px;
+}
+
+.fb-espaciador {
+    flex: 1 1 auto;
+}
+
+/* Panel lateral */
+.fb-lateral-titulo {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    font-size: 14.5px;
+    font-weight: 700;
+    color: var(--mx-texto);
+    margin: 0 0 12px;
+}
+
+.fb-lateral-titulo > i {
+    color: var(--mx-primario);
+}
+
+.fb-lateral-enlace {
+    margin-left: auto;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.fb-lateral-vacio {
+    font-size: 12.5px;
+    margin: 0;
+}
+
+.fb-ancho {
+    width: 100%;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.fb-notificacion {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 0;
+    border-bottom: 1px solid #eef1f6;
+    font-size: 12.5px;
+}
+
+.fb-notificacion:last-of-type {
+    border-bottom: 0;
+}
+
+.fb-notificacion > i {
+    font-size: 18px;
+    color: #b6c0cf;
+    width: 18px;
+}
+
+.fb-notificacion.hecho > i {
+    color: #2e9e6a;
+}
+
+.fb-notificacion b {
+    display: block;
+    font-weight: 600;
+    color: var(--mx-texto);
+}
+
+.fb-notificacion small {
+    color: var(--mx-tenue);
+}
+
+.fb-notificacion .mx-chip {
+    margin-left: auto;
+    flex: 0 0 auto;
+}
+
+.fb-vista {
+    border: 1px solid var(--mx-borde);
+    border-radius: 12px;
+    padding: 12px;
+    background: #fafbfd;
+}
+
+.fb-vista-periodo {
+    margin-left: auto;
+    text-align: right;
+    flex: 0 0 auto;
+}
+
+.fb-vista-periodo small {
+    display: block;
+    color: var(--mx-tenue);
+    margin-bottom: 4px;
+}
+
+.fb-vista-mensaje {
+    display: flex;
+    gap: 10px;
+    margin-top: 12px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    background: #fff;
+    border: 1px solid var(--mx-borde);
+    font-size: 12.5px;
+}
+
+.fb-vista-mensaje > i {
+    color: var(--mx-primario);
+    font-size: 18px;
+}
+
+.fb-vista-mensaje b {
+    color: var(--mx-texto);
+}
+
+.fb-vista-mensaje p {
+    margin: 2px 0 0;
+    color: var(--mx-tenue);
+}
+
+.fb-preguntas-activas {
+    margin: 0;
+    padding-left: 18px;
+    font-size: 12.5px;
+}
+
+.fb-preguntas-activas li {
+    padding: 6px 0;
+    border-bottom: 1px solid #eef1f6;
+}
+
+.fb-preguntas-activas li.fb-sin-numero {
+    list-style: none;
+    margin-left: -18px;
+}
+
+.fb-preguntas-activas li:last-child {
+    border-bottom: 0;
+}
+
+.fb-preguntas-activas .fb-pregunta-activa {
+    display: inline-block;
+    max-width: calc(100% - 78px);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    vertical-align: middle;
+}
+
+.fb-preguntas-activas .mx-chip {
+    float: right;
+    font-size: 11px;
+}
+
+/* Responsive ------------------------------------------------------------------------------------- */
+@media (max-width: 1200px) {
+    .fb-persona {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .fb-persona-nombre {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 1100px) {
+    .fb-espacio {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 767px) {
+    .fb-barra-periodo {
+        margin-left: 0;
+        flex: 1 1 100%;
+    }
+
+    .fb-barra .mx-btn {
+        flex: 1 1 calc(50% - 8px);
+        justify-content: center;
+    }
+
+    .fb-tarjeta-cabecera .fb-pasos {
+        margin-left: 0;
+    }
+
+    .fb-persona {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .fb-reunion {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .fb-reunion-ancho {
+        grid-column: auto;
+    }
+
+    .fb-pie-registro .mx-btn {
+        flex: 1 1 100%;
+        justify-content: center;
+    }
+
+    .fb-espaciador {
+        display: none;
+    }
+}
+
+/* Reporte de feedback (Feedback > Reporte de feedback) ------------------------------------------------- */
+.fbr-filtro {
+    min-width: 200px;
+    flex: 1 1 200px;
+}
+
+.fbr-estados {
+    padding: 14px 16px 16px;
+}
+
+/* Barra apilada por estado: grande (distribución) o chica (cada líder o área) */
+.fbr-barra {
+    display: flex;
+    height: 8px;
+    border-radius: 6px;
+    overflow: hidden;
+    background: #edf1f7;
+    min-width: 120px;
+}
+
+.fbr-barra.grande {
+    height: 14px;
+}
+
+.fbr-segmento,
+.fbr-punto {
+    background: #b8c2d3;
+}
+
+.fbr-segmento.rojo, .fbr-punto.rojo { background: var(--mx-rojo); }
+.fbr-segmento.ambar, .fbr-punto.ambar { background: var(--mx-ambar); }
+.fbr-segmento.azul, .fbr-punto.azul { background: var(--mx-primario); }
+.fbr-segmento.violeta, .fbr-punto.violeta { background: var(--mx-violeta); }
+.fbr-segmento.verde, .fbr-punto.verde { background: var(--mx-verde); }
+
+.fbr-leyenda {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 18px;
+    margin-top: 10px;
+    font-size: 12.5px;
+    color: var(--mx-texto-2, #44516a);
+}
+
+.fbr-leyenda-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.fbr-punto {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.fbr-nota {
+    margin: 12px 16px 0;
+}
+
+/* Resultados de las preguntas */
+.fbr-preguntas {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    padding: 14px 16px 16px;
+}
+
+.fbr-pregunta {
+    border: 1px solid var(--mx-borde);
+    border-radius: 10px;
+    padding: 14px;
+}
+
+.fbr-pregunta-cabecera {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.fbr-pregunta-cabecera b {
+    display: block;
+    font-size: 13px;
+    color: var(--mx-texto);
+}
+
+.fbr-numero {
+    flex: 0 0 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--mx-primario-suave);
+    color: var(--mx-primario);
+    font-weight: 700;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.fbr-escala {
+    display: grid;
+    grid-template-columns: 130px minmax(0, 1fr);
+    gap: 14px;
+    align-items: center;
+}
+
+.fbr-promedio {
+    text-align: center;
+}
+
+.fbr-promedio b {
+    display: block;
+    font-size: 30px;
+    line-height: 1.1;
+    color: var(--mx-texto);
+}
+
+.fbr-promedio small {
+    display: block;
+    color: var(--mx-tenue);
+    margin-bottom: 4px;
+}
+
+.fbr-fila {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) 76px;
+    gap: 10px;
+    align-items: center;
+    padding: 4px 0;
+    font-size: 12.5px;
+}
+
+.fbr-fila-etiqueta {
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.fbr-fila-valor {
+    text-align: right;
+    white-space: nowrap;
+}
+
+.fbr-otras {
+    margin-top: 8px;
+    font-size: 12.5px;
+}
+
+.fbr-otras summary {
+    cursor: pointer;
+    color: var(--mx-primario);
+}
+
+.fbr-otras ul {
+    margin: 6px 0 0;
+    padding-left: 18px;
+}
+
+/* Feedback completo de un colaborador (detalle del reporte) */
+.fbr-datos-feedback {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    padding: 10px 12px;
+    border: 1px solid var(--mx-borde, #e3e8ef);
+    border-radius: 10px;
+}
+
+#tablaDetalle td.fbr-celda-ver {
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .fbr-datos-feedback {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 1100px) {
+    .fbr-preguntas {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .fbr-escala {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
